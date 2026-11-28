@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-11-27",
-   "nextCheck": "2026-11-28"
+   "lastChecked": "2026-11-28",
+   "nextCheck": "2026-11-29"
   }
  },
  "federal": {
@@ -482,7 +482,7 @@
    "minTax": 0,
    "name": "Colorado",
    "rate": 4.4,
-   "rateNote": "4.4% for 2026 (C.R.S. 39-22-301; 2026 DR 0112EP). Temporary TABOR-triggered reductions under 39-22-627 may apply; not confirmed for 2026. No minimum tax. Amendment 87 (voter-approved per unofficial Nov 2026 results, pending certification) would make the rate graduated from 3.7% to 8.4% starting in 2027.",
+   "rateNote": "4.4% for 2026 (C.R.S. 39-22-301; 2026 DR 0112EP). Temporary TABOR-triggered reductions under 39-22-627 may apply; not confirmed for 2026. No minimum tax. Amendment 87 (passed; results certified Nov 2026) makes the rate graduated from 3.7% to 8.4% for tax years starting in 2027; the 2027 brackets are not yet modeled here.",
    "rateSource": "https://tax.colorado.gov/sites/tax/files/documents/DR0112EP_2026.pdf",
    "rateYear": 2026,
    "sourceName": "C.R.S. 39-22-503 (Colorado Revised Statutes)",
@@ -1795,18 +1795,30 @@
    "code": "PA",
    "forms": [
     {
+     "due": "15th day of the month after the federal return due date (May 15 for calendar-year filers)",
      "form": "RCT-101",
-     "name": "PA Corporate Net Income Tax Report"
+     "name": "PA Corporate Net Income Tax Report",
+     "note": "Can be filed through IRS Modernized e-File"
+    },
+    {
+     "form": "REV-857",
+     "name": "Estimated Tax Payments coupon",
+     "note": "Estimated payments can instead be made through myPATH; payments of $1,000 or more must be electronic or by certified/cashier's check"
+    },
+    {
+     "form": "REV-853",
+     "name": "Annual Extension request",
+     "note": "A federal extension carries over automatically (attach the federal request to the report); otherwise request a 60-day PA extension by the report due date through myPATH or REV-853"
     }
    ],
-   "formsVerified": false,
-   "lastVerified": "2026-11-07",
+   "formsVerified": true,
+   "lastVerified": "2026-11-28",
    "name": "Pennsylvania",
    "rate": 7.49,
    "rateNote": "7.49% for tax years beginning in 2026, falling 0.5 point a year to 4.99% from 2031 (PA DOR). Act 45 of 2025 decouples from several 2025 federal changes (§§174/174A, 168(n), 163(j)).",
    "rateSource": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/corporation-taxes/corporate-net-income-tax",
    "rateYear": 2026,
-   "sourceName": "61 Pa. Code §153.1 (Cornell LII); PA Department of Revenue CNIT page",
+   "sourceName": "61 Pa. Code §153.1 (Cornell LII); PA Department of Revenue CNIT page; PA DOR REV-1200 CNIT instructions (forms and due dates)",
    "sourceUrl": "https://www.law.cornell.edu/regulations/pennsylvania/61-Pa-Code-SS-153-1",
    "summary": "A REIT organized as a business trust (and a qualified REIT subsidiary of one) is excluded from the definition of corporation and is not subject to Pennsylvania corporate net income tax; REITs organized as corporations are taxable. The Department has challenged corporate REITs' federal dividends-paid deduction as a special deduction; a reported Commonwealth Court case (WP Glimcher) gave the taxpayer relief, but that is from a secondary source. No captive REIT addback statute was found.",
    "treatment": "mod",
@@ -2172,24 +2184,40 @@
   "au": {
    "country": "Australia",
    "distribution": "No fixed percentage for ordinary unit trusts, which usually distribute 100% of trust income under their constitutions. A managed investment trust (MIT) must distribute at least its taxable income within three months of year-end, or the shortfall is taxed at the top rate.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-22",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-28",
    "leverage": "No REIT-specific gearing limit; thin capitalisation rules apply, including a fixed-ratio cap of debt deductions at 30% of tax EBITDA from income years starting July 1, 2023.",
    "localFilings": [
     {
-     "form": "Company tax return",
-     "name": "Income tax return for Australian-source income"
+     "form": "AMIT tax return",
+     "name": "Annual tax return of an attribution managed investment trust (MITs not electing AMIT use the trust tax return)",
+     "note": "Lodged electronically only"
     },
     {
-     "form": "FIRB",
-     "name": "Foreign investment approval and register filings for land"
+     "due": "Within 3 months after the end of the income year",
+     "form": "AMMA statement",
+     "name": "AMIT member annual statement to each member"
+    },
+    {
+     "form": "AIIR",
+     "name": "Annual investment income report to the ATO of amounts attributed to members",
+     "note": "Required for MITs and AMITs that made distributions in the year"
+    },
+    {
+     "form": "Company tax return",
+     "name": "Income tax return for Australian-source income of a foreign company"
+    },
+    {
+     "form": "Foreign ownership register notices",
+     "name": "Notices to the Register of Foreign Ownership of Australian Assets (kept by the ATO) for land interests acquired by foreign persons",
+     "note": "Lodged through the ATO's online services for foreign investors; FIRB approval may also be needed before acquisition"
     }
    ],
    "order": 8,
    "ownership": "No special formation or listing requirement. MIT/AMIT status requires an Australian connection, a registered or qualifying wholesale scheme, widely held ownership and not being closely held (for example, no foreign individual holding 10% or more).",
    "regime": "MIT / AMIT",
-   "sourceName": "EPRA Global REIT Survey 2025",
-   "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
+   "sourceName": "Australian Taxation Office: AMIT reporting requirements; Foreign Investment Review Board register guidance",
+   "sourceUrl": "https://www.ato.gov.au/businesses-and-organisations/trusts/specific-rules-for-some-trusts/managed-investment-trusts/managed-investment-trusts-overview/attribution-managed-investment-trusts/amit-reporting-requirements",
    "tests": "The trust must carry on only an eligible investment business (mainly investing in land for rent, plus certain financial instruments); a trading trust is taxed like a company. A safe harbour allows up to 25% of land-related income to be trading income and a 2% allowance for other non-eligible income.",
    "verified": true
   },
@@ -2258,24 +2286,31 @@
   "ca": {
    "country": "Canada",
    "distribution": "No statutory percentage; trusts invariably distribute all taxable income because amounts paid or payable to unitholders are deductible, so the trust usually pays no tax.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-22",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-28",
    "leverage": "No REIT-specific limit; thin capitalisation (1.5:1 on debt from specified non-residents) and EIFEL (30% of tax EBITDA) rules apply.",
    "localFilings": [
+    {
+     "due": "90 days after the trust's tax year-end",
+     "form": "T3 return and T3 slips",
+     "name": "Trust income tax and information return filed by a Canadian REIT trust",
+     "note": "T3 slips go to unitholders within the same 90 days; NR4 slips and summary for non-resident unitholders are due on the same date"
+    },
     {
      "form": "T2",
      "name": "Corporation income tax return, if carrying on business in Canada"
     },
     {
      "form": "NR4 / Section 216",
-     "name": "Non-resident withholding on rent, with an optional Section 216 return to be taxed on net rent"
+     "name": "Non-resident withholding on rent, with an optional Section 216 return to be taxed on net rent",
+     "note": "25% withheld on gross rent (or on net rent with an approved NR6), remitted by the 15th of the following month; the Section 216 return is due by June 30 of the next year with an NR6, otherwise within two years after the year-end"
     }
    ],
    "order": 10,
    "ownership": "Canadian-resident trust whose units are listed or traded on a stock exchange or other public market; mutual fund trust status also requires at least 150 unitholders each holding units worth at least CAD 500.",
    "regime": "REIT exception (SIFT rules)",
-   "sourceName": "EPRA Global REIT Survey 2025",
-   "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
+   "sourceName": "Canada Revenue Agency: T3 filing deadlines and Guide T4144 (Section 216)",
+   "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/t3-return/when-file-your-t3-return.html",
    "tests": "At least 90% of non-portfolio property is qualified REIT property; at least 90% of gross REIT revenue from rent, interest, capital property gains, dividends and similar; at least 75% from rent, mortgage interest and real property gains; at least 75% of equity value in real property, cash and government debt at all times. Canadian hotel and senior living operations generally cannot use the exception.",
    "verified": true
   },
@@ -2330,10 +2365,20 @@
   "de": {
    "country": "Germany",
    "distribution": "At least 90% of net income under German GAAP (HGB), paid by the end of the following business year; up to half of gains on real estate disposals may be placed in a reserve that must be released within two years.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-22",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-28",
    "leverage": "Equity must be at least 45% of the IAS 40 value of immovable property, which caps leverage at about 66.25% of total assets.",
    "localFilings": [
+    {
+     "form": "REIT tax return (§21 REITG)",
+     "name": "Annual return of a G-REIT showing it met the exemption conditions, asset and income tests, minimum distribution and equity ratio",
+     "note": "Late-filing surcharge is based on the distributable amount; the tax office may ask the auditor to confirm specific figures"
+    },
+    {
+     "form": "Kapitalertragsteuer-Anmeldung",
+     "name": "Withholding tax return for REIT dividends (§20 REITG)",
+     "note": "Treaty relief limited to the portfolio rate for holders of 10% or more"
+    },
     {
      "form": "KSt return",
      "name": "Corporate income tax return, including for German rental income"
@@ -2346,8 +2391,8 @@
    "order": 6,
    "ownership": "Listed stock corporation (REIT-AG) with its seat and management in Germany, EUR 15 million minimum capital and shares admitted to an organised market in the EU/EEA. At least 25% free float at IPO and 15% afterwards (held by holders under 3% each); no shareholder may directly hold 10% or more.",
    "regime": "G-REIT",
-   "sourceName": "EPRA Global REIT Survey 2025",
-   "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
+   "sourceName": "REIT-Gesetz §§20–21 (gesetze-im-internet.de)",
+   "sourceUrl": "https://www.gesetze-im-internet.de/reitg/__21.html",
    "tests": "At least 75% of total assets in immovable property and at least 75% of gross earnings from renting, leasing and selling it. Services are capped at 20% of assets and earnings and must sit in a wholly owned service company; real estate trading is prohibited. German residential property built before 2007 is excluded.",
    "verified": true
   },
@@ -3074,13 +3119,13 @@
   },
   "2026-11-15-co-amendment-87": {
    "date": "2026-11-15",
-   "effective": "Tax years beginning on or after January 1, 2027 (once certified)",
+   "effective": "Tax years beginning on or after January 1, 2027",
    "jurisdiction": "Colorado",
-   "sourceName": "Colorado Legislative Council, 2026 Blue Book analysis of Amendment 87",
-   "sourceUrl": "https://leg.colorado.gov/ballots/graduated-income-tax-2/files/blue-book",
-   "status": "proposed",
-   "summary": "Unofficial November 2026 results show Colorado voters approving Amendment 87, which replaces the flat 4.4% income tax with six graduated brackets for individuals and businesses starting in tax year 2027: 3.7% up to $25,000, 4.2%, 4.4%, 7.4%, 7.9% and 8.4% above $1 million. It is not yet officially certified, so the page keeps the 2026 rate of 4.4%.",
-   "title": "Colorado Amendment 87: graduated income tax for corporations from 2027 (voter-approved, pending certification)"
+   "sourceName": "Colorado Politics (Nov 27, 2026) on certified results; Colorado Legislative Council 2026 Blue Book analysis",
+   "sourceUrl": "https://www.coloradopolitics.com/2026/11/27/its-official-boebert-is-out-laubacher-is-in-after-results-certified/",
+   "status": "enacted",
+   "summary": "Colorado's certified 2026 general election results show Amendment 87 passed with about 51.7% of the vote. It replaces the flat 4.4% income tax with six graduated brackets for individuals and businesses starting in tax year 2027: 3.7% up to $25,000, then 4.2%, 4.4%, 7.4%, 7.9% and 8.4% above $1 million. The 2026 rate stays 4.4%.",
+   "title": "Colorado Amendment 87: graduated income tax for corporations from 2027 (voter-approved, results certified)"
   }
  },
  "reviews": {
@@ -3635,6 +3680,30 @@
     "Singapore: REIT trustee return corrected from Form C to Form UT (due 15 April with audited accounts and the REIT Distributions Tracking Schedule); added Forms A and B unitholder declarations and the 10% withholding rate to 31 Dec 2030, per the IRAS e-Tax Guide (4 Dec 2025)",
     "United Kingdom: added the quarterly CT61(Z) return for tax withheld on property income distributions, per HMRC manual IFM28065",
     "Ireland: added the monthly ROS dividend withholding tax return (due the 14th of the following month), per Irish Revenue"
+   ]
+  },
+  "2026-11-28": {
+   "added": [],
+   "attention": [
+    "Colorado: Amendment 87 is now certified; the page still uses 4.4% for 2026, but 2027 estimates should use the graduated rates (up to 8.4%) once the Department of Revenue publishes 2027 forms.",
+    "Kansas: KDOR's 2025 Form K-120 shows a 3.5% normal tax plus 3% surtax, while Tax Foundation shows 4%/7%; confirm the 2026 rate when the 2026 form is published.",
+    "Vermont: whether a REIT keeps its federal dividends-paid deduction is unconfirmed, and only the $100 minimum tax is modeled.",
+    "South Carolina: confirm with SCDOR whether a REIT's dividends-paid deduction is allowed, since S.C. Code §12-6-50 does not adopt IRC §561.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision in current statutes and returns; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (repository not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "Colorado: Amendment 87 graduated income tax (from 2027) moved from proposed to enacted after the 2026 results were certified (Colorado Politics, Nov 27, 2026)"
+   ],
+   "changesFound": 0,
+   "date": "2026-11-28",
+   "summary": "Checked federal (IRS letter rulings through Nov 20 and REIT tax news), state (Colorado election certification, KPMG This Week in State Tax, captive REIT developments) and international (UK Finance Bill 2026-27, EPRA) sources since Nov 27. No new rule changes; the existing Colorado Amendment 87 entry was updated now that results are certified, and filing lists for Pennsylvania, Canada, Australia and Germany were verified.",
+   "title": "Daily rule review",
+   "verified": [
+    "Pennsylvania: RCT-101 due date, REV-857 estimated payments and REV-853 60-day extension confirmed against the PA Department of Revenue CNIT instructions (REV-1200)",
+    "Canada: added the T3 trust return and slips (due 90 days after year-end); NR4 25% rent withholding and Section 216 deadlines confirmed against CRA",
+    "Australia: added the AMIT tax return, AMMA statement (3 months) and annual investment income report per the ATO; foreign land register notices confirmed with FIRB guidance",
+    "Germany: added the §21 REITG REIT tax return and §20 REITG dividend withholding tax return per the REIT-Gesetz"
    ]
   }
  }
