@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-11-28",
-   "nextCheck": "2026-11-29"
+   "lastChecked": "2026-11-29",
+   "nextCheck": "2026-11-30"
   }
  },
  "federal": {
@@ -2399,74 +2399,77 @@
   "es": {
    "country": "Spain",
    "distribution": "100% of dividends from qualifying entities, at least 50% of gains on qualifying property or holdings (the rest reinvested within three years or distributed) and at least 80% of other profits. The distribution must be approved within six months of year end and paid in the following month.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-23",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-29",
    "localFilings": [
     {
      "form": "Modelo 200 or 210",
      "name": "Corporate tax return (with a permanent establishment) or non-resident income tax return"
     },
     {
+     "due": "January following each 31 December accrual",
      "form": "Modelo 213",
-     "name": "Special tax on real estate held by certain non-resident entities",
-     "note": "Exemptions may apply"
+     "name": "Special 3% levy on Spanish real estate held by entities resident in non-cooperative jurisdictions",
+     "note": "Based on cadastral value; listed companies and entities with real business activity in Spain beyond holding or leasing are exempt"
     }
    ],
    "order": 7,
    "ownership": "Minimum share capital of €5 million; shares must be listed on a regulated market or multilateral trading facility (e.g. Spanish Continuous Market, BME Growth, BME Scaleup), with a two-year grace period from the election.",
    "recent": "A 15% levy applies to undistributed profits from income not taxed at the standard rate (self-assessed within two months of the profit-allocation resolution), and a 19% levy applies to dividends paid to holders of 5% or more who are exempt or taxed below 10%.",
    "regime": "SOCIMI",
-   "sourceName": "EPRA Global REIT Survey 2025 (Spain chapter)",
-   "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
+   "sourceName": "Agencia Tributaria, Gravamen especial sobre bienes inmuebles de entidades no residentes (Modelo 213)",
+   "sourceUrl": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles/gravamen-especial-sobre-bienes-inmuebles-residentes.html",
    "tests": "At least 80% of assets (consolidated balance sheet) must be qualifying urban real estate held for rent or qualifying holdings, and at least 80% of revenue must come from leasing qualifying assets or dividends from qualifying subsidiaries. Qualifying assets must be held for three years; early sales are taxed at the standard 25% rate.",
    "verified": true
   },
   "fr": {
    "country": "France",
    "distribution": "At least 95% of exempt rental profits by the end of the following tax year, 70% of capital gains by the end of the second following tax year, and 100% of dividends from electing SIIC subsidiaries by the end of the year received.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-23",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-29",
    "localFilings": [
     {
      "form": "2065",
      "name": "Corporate income tax return"
     },
     {
+     "due": "15 May",
      "form": "2746",
-     "name": "Annual 3% tax on French real estate held by certain entities",
-     "note": "Exemptions may apply"
+     "name": "Annual 3% tax on French real estate held by certain entities (filed online as 2746-SD)",
+     "note": "Entities whose shares trade significantly on a regulated market, and their wholly-owned subsidiaries, are exempt; other EU/treaty-country entities can claim exemption by filing"
     }
    ],
    "order": 5,
    "ownership": "Parent listed on an EU/EEA regulated market (or equivalent) with share capital of at least €15 million; no shareholder or group acting together may hold 60% or more, and at election at least 15% must be held by shareholders each owning under 2%.",
    "recent": "A 20% levy applies to dividends paid out of exempt income to 10%-or-more shareholders that are exempt or taxed below two-thirds of the standard rate on those dividends.",
    "regime": "SIIC",
-   "sourceName": "EPRA Global REIT Survey 2025 (France chapter)",
-   "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
+   "sourceName": "impots.gouv.fr, Taxe de 3% sur la valeur vénale des immeubles",
+   "sourceUrl": "https://www.impots.gouv.fr/portail/international-professionnel/taxe-3-sur-valeur-venale",
    "tests": "Principal activity must be acquiring or building property for rent (or holding similar partnerships or companies); ancillary activities are capped at 20% and lessor finance leasing at 50% of gross asset value, tested at mid-year and year end. Electing triggers a 19% exit tax on unrealised real estate gains, payable in four annual instalments.",
    "verified": true
   },
   "hk": {
    "country": "Hong Kong",
    "distribution": "At least 90% of audited annual net income after tax.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-22",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-29",
    "leverage": "Borrowing limit of 50% of gross asset value.",
    "localFilings": [
     {
      "form": "BIR51",
-     "name": "Profits Tax Return"
+     "name": "Profits Tax Return (corporations)"
     },
     {
-     "form": "Property tax",
-     "name": "Property tax on Hong Kong rental property, unless covered by profits tax"
+     "form": "BIR58",
+     "name": "Property Tax Return (corporations)",
+     "note": "A corporation whose rental income is chargeable to profits tax can claim exemption from property tax in Part 1 of the BIR58"
     }
    ],
    "order": 11,
    "ownership": "Unit trust authorized by the SFC with an independent trustee and a management company; listing on the Stock Exchange of Hong Kong is mandatory. No minimum capital and no restriction on foreign unitholders.",
    "regime": "HK REIT",
-   "sourceName": "EPRA Global REIT Survey 2025",
-   "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
+   "sourceName": "Hong Kong Inland Revenue Department, Profits Tax Return and Property Tax Return FAQs",
+   "sourceUrl": "https://www.ird.gov.hk/eng/faq/pty.htm",
    "tests": "Must invest primarily in income-producing real estate (Hong Kong or overseas) and generally hold each property at least two years. Non-income-producing or under-development property is capped at 25% of gross asset value, and property development at 10% (up to 25% if permitted and disclosed).",
    "verified": true
   },
@@ -2604,27 +2607,29 @@
   "lu": {
    "country": "Luxembourg",
    "distribution": "Luxembourg has no REIT regime. Real estate is usually held through a SIF (Specialised Investment Fund, CSSF-approved) or a RAIF (Reserved Alternative Investment Fund, not CSSF-approved but managed by an authorised EU/EEA AIFM), often with SARL acquisition vehicles and SCSp partnerships for investors. There is no statutory distribution requirement; distributions follow the fund documents. Withholding on fund distributions not confirmed here.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-02",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-29",
    "leverage": "No statutory leverage limit identified; limits are set in the fund documents and AIFM disclosures.",
    "localFilings": [
     {
+     "due": "20 days after each quarter-end (Apr 20, Jul 20, Oct 20, Jan 20)",
      "form": "Subscription tax return",
-     "name": "Taxe d'abonnement return (SIF/RAIF)",
-     "note": "Confirm filing frequency and format with the fund administrator"
+     "name": "Taxe d'abonnement return (UCIs, SIFs and non-exempt RAIFs)",
+     "note": "Declared and paid quarterly to the AED via MyGuichet"
     },
     {
-     "form": "Real estate levy declaration",
-     "name": "20% levy on Luxembourg real estate income and gains",
-     "note": "Applies to SIFs/RAIFs and similar vehicles holding Luxembourg property; confirm due date"
+     "due": "31 May of the following year",
+     "form": "Real estate income declaration",
+     "name": "20% levy on gross Luxembourg real estate income and gains (Part II UCIs, SIFs and RAIFs with legal personality)",
+     "note": "Filed with the ACD through MyGuichet; vehicles without such income must still notify the ACD"
     }
    ],
    "order": 16,
    "ownership": "SIFs and RAIFs are limited to well-informed investors; investors committing at least EUR 100,000 (lowered from EUR 125,000 in 2023) can qualify by self-certification.",
    "recent": "The 2023 fund law reform (Bill 8183, in force 29 July 2023) lowered the well-informed investor threshold to EUR 100,000, broadened legal forms and extended ramp-up periods. The 20% real estate levy applies from 2021.",
    "regime": "No REIT regime",
-   "sourceName": "Loyens & Loeff, Real Estate Investment Trusts 2024 – Luxembourg (Lexology GTDT)",
-   "sourceUrl": "https://www.loyensloeff.com/lexology-gtdt---real-estate-investment-trusts-2024---luxembourg.pdf",
+   "sourceName": "Guichet.lu, Investment vehicles: declaration of real estate income; Luxembourg AED, subscription tax for investment funds",
+   "sourceUrl": "https://guichet.public.lu/en/entreprises/fiscalite/declaration/vehicules-investissement/declaration-revenu-immobilier.html",
    "tests": "No asset or income tests. SIFs and RAIFs follow a risk-spreading rule: generally no more than 30% of assets or commitments in securities of the same kind from one issuer, applied on a look-through basis. SIFs and RAIFs under the default regime pay a 0.01% annual subscription tax on net assets; since 2021 certain tax-exempt vehicles pay a flat 20% real estate levy on income and gains from Luxembourg-situated property. SARL holding companies are ordinary taxpayers.",
    "verified": true
   },
@@ -2705,22 +2710,23 @@
   "pl": {
    "country": "Poland",
    "distribution": "Poland has no REIT regime; REITs cannot currently be established under Polish law. Investors usually hold property directly or through ordinary companies, and investment funds are an alternative but have little market share. There is no distribution requirement outside the regime. A Polish REIT (SINN, Spółka Inwestująca w Najem Nieruchomości) has been proposed repeatedly since 2018; the announced assumptions (proposal only) include distributing at least 90% of income as dividends.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-24",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-29",
    "leverage": "No REIT-specific limit; the proposal would cap loan-to-value at 50%.",
    "localFilings": [
     {
+     "due": "End of the third month after the tax year ends",
      "form": "CIT-8",
      "name": "Corporate income tax return",
-     "note": "For Polish companies holding property; confirm forms and due dates with a Polish adviser"
+     "note": "For Polish companies holding property; current form version CIT-8(29)"
     }
    ],
    "order": 19,
    "ownership": "Proposed SINN would have to be listed on a stock exchange (proposal only).",
    "recent": "No enacted REIT law identified as of Nov 2026. The government presented preliminary SINN assumptions in April 2024 and finished analytical work on a draft in March 2025, but no bill had been sent to the Sejm; in August 2025 the finance minister reportedly ruled out residential REITs. Real estate tax rules changed from 1 Jan 2025 with new autonomous definitions of buildings and structures, which may raise tax burdens.",
    "regime": "No REIT regime",
-   "sourceName": "KPMG Poland, Real Estate Investment Trusts in Poland (Apr 2025); BANK.pl, REIT-y w Polsce (Sep 2025); EY, The Polish Real Estate Guide 2026",
-   "sourceUrl": "https://kpmg.com/pl/en/insights/law/real-estate-investment-trusts-in-poland.html",
+   "sourceName": "Polish Ministry of Finance, CIT-8(29) form (podatki.gov.pl)",
+   "sourceUrl": "https://www.podatki.gov.pl/media/6023/cit-8_29-25.pdf",
    "tests": "No enacted asset or income tests. Proposed SINN assumptions (not enacted): KNF-supervised listed joint-stock company with PLN 100 million minimum share capital, at least 90% of income from leasing or selling Polish property (commercial or residential), maximum 50% loan-to-value, and a preferential 10% tax rate with no further tax for investors. EY said in March 2026 that the framework and timeline for a draft were still unknown.",
    "verified": true
   },
@@ -3704,6 +3710,29 @@
     "Canada: added the T3 trust return and slips (due 90 days after year-end); NR4 25% rent withholding and Section 216 deadlines confirmed against CRA",
     "Australia: added the AMIT tax return, AMMA statement (3 months) and annual investment income report per the ATO; foreign land register notices confirmed with FIRB guidance",
     "Germany: added the §21 REITG REIT tax return and §20 REITG dividend withholding tax return per the REIT-Gesetz"
+   ]
+  },
+  "2026-11-29": {
+   "added": [],
+   "attention": [
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates (up to 8.4%) once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: KDOR's 2025 Form K-120 shows a 3.5% normal tax plus 3% surtax, while Tax Foundation shows 4%/7%; confirm the 2026 rate when the 2026 form is published.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Switzerland and Sweden filing lists remain unverified: the Swiss withholding-tax exemption for separate-coupon real estate distributions and where Swedish companies report real estate tax could not be confirmed from an official source today.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (repository not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-11-29",
+   "summary": "Checked federal (IRS letter rulings through the Nov 13 release and REIT tax news), state (KPMG This Week in State Tax, captive REIT and rate developments) and international (EPRA, adviser updates) sources since Nov 28; no new REIT rule changes found. Filing lists for Luxembourg, Hong Kong, Poland, Spain and France were verified against official sources, with Spain's Modelo 213 scope corrected.",
+   "title": "Daily rule review",
+   "verified": [
+    "Luxembourg: subscription tax (quarterly, AED) and 20% real estate levy declaration (31 May, ACD) confirmed against Guichet.lu and the AED",
+    "Hong Kong: BIR51 profits tax return and BIR58 property tax return with exemption claim confirmed against the Inland Revenue Department",
+    "Poland: CIT-8(29) return and its due date (end of the third month after year-end) confirmed against the Ministry of Finance form",
+    "Spain: Modelo 213 corrected to apply only to entities in non-cooperative jurisdictions (3%, filed in January) per the Agencia Tributaria",
+    "France: Form 2746 3% tax (due 15 May, listed-entity exemption) confirmed against impots.gouv.fr"
    ]
   }
  }
