@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-11-29",
-   "nextCheck": "2026-11-30"
+   "lastChecked": "2026-11-30",
+   "nextCheck": "2026-12-01"
   }
  },
  "federal": {
@@ -523,6 +523,49 @@
    "sourceUrl": "https://portal.ct.gov/drs/publications/informational-publications/2010/ip-201021-corporation-business-tax-application-to-real-estate-investment-trusts-reits-and-owners-of",
    "summary": "REITs pay the corporation business tax on net income starting from federal Form 1120-REIT taxable income, but are exempt from the tax on capital. Non-captive REITs deduct the federal dividends-paid deduction on Form CT-1120 Schedule D; captive REITs may not. A corporate owner can deduct dividends from a captive REIT that is itself taxable in Connecticut.",
    "treatment": "strict",
+   "verified": true,
+   "wholeIncome": true
+  },
+  "DC": {
+   "captive": "No separate captive REIT statute or dividends-paid deduction addback was found; instead REITs are required members of a unitary combined group (OTR combined reporting instructions; 9 DCMR §173). How a captive REIT's deduction and the dividends it pays to group members interact in the combined report should be confirmed with OTR.",
+   "citation": "D.C. Code §§47-1803.03(a)(13), 47-1807.02; 9 DCMR §§156–176 (combined reporting, incl. §173 REITs)",
+   "code": "DC",
+   "exemption": 0,
+   "forms": [
+    {
+     "due": "April 15 for calendar-year filers (15th day of the 4th month after year end); extended due date Oct 15, or Nov 15 for combined group members",
+     "form": "D-20",
+     "name": "Corporation Franchise Tax Return"
+    },
+    {
+     "due": "Four vouchers: April 15, June 15, September 15 and December 15 for calendar-year filers",
+     "form": "D-20ES",
+     "name": "Declaration of Estimated Franchise Tax for Corporations",
+     "note": "Required if D.C. franchise tax is expected to exceed $1,000; payments over $5,000 must be made electronically"
+    },
+    {
+     "form": "FR-120",
+     "name": "Extension of Time to File Corporation Franchise Tax Return",
+     "note": "Extends time to file only; tax due must be paid with the request"
+    },
+    {
+     "form": "D-2220",
+     "name": "Underpayment of Estimated Franchise Tax by Businesses",
+     "note": "Filed with the D-20"
+    }
+   ],
+   "formsVerified": true,
+   "lastVerified": "2026-11-30",
+   "minTax": 250,
+   "name": "District of Columbia",
+   "rate": 8.25,
+   "rateNote": "Flat 8.25% of District taxable income. Minimum tax is $250 if D.C. gross receipts are $1 million or less and $1,000 if more (owed even with a loss); the estimate uses the $250 minimum. A REIT's qualifying dividends-paid deduction reduces the base.",
+   "rateSource": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2023_D-20_Book_Final_011924.pdf",
+   "rateYear": 2026,
+   "sourceName": "D.C. Code §47-1803.03 (D.C. Council); OTR Combined Reporting Instructions; OTR Corporate Franchise Tax Forms",
+   "sourceUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1803.03",
+   "summary": "D.C. taxes corporations under its franchise tax at 8.25% of District taxable income with unitary combined reporting. D.C. Code §47-1803.03(a)(13) allows a REIT that meets IRC §§856 and 857(a) to deduct dividends that qualify for the federal dividends-paid deduction (including §858 throwback dividends), limited to amounts connected with District-source income. The Office of Tax and Revenue's combined reporting instructions require a REIT to be included in a unitary combined group even without D.C. nexus.",
+   "treatment": "mod",
    "verified": true,
    "wholeIncome": true
   },
@@ -2415,7 +2458,7 @@
    ],
    "order": 7,
    "ownership": "Minimum share capital of €5 million; shares must be listed on a regulated market or multilateral trading facility (e.g. Spanish Continuous Market, BME Growth, BME Scaleup), with a two-year grace period from the election.",
-   "recent": "A 15% levy applies to undistributed profits from income not taxed at the standard rate (self-assessed within two months of the profit-allocation resolution), and a 19% levy applies to dividends paid to holders of 5% or more who are exempt or taxed below 10%.",
+   "recent": "Royal Decree-law 29/2026 (BOE 7 Oct 2026, in force 8 Oct, ratified 12 Nov 2026) raises the special levy on undistributed profits to 25% where they come from residential letting (including tourist and short-term lets), for tax periods begun in 2026 and not ended by 8 Oct 2026 onward. The levy is cut by 50% if more than 80% of the residential rental stock is affordable housing (60% for 2026 periods, 70% for 2027) and by 100% if that test is met and the profit is reinvested in affordable rental housing within three years. Otherwise a 15% levy applies to undistributed profits from income not taxed at the standard rate, and a 19% levy applies to dividends paid to holders of 5% or more who are exempt or taxed below 10%.",
    "regime": "SOCIMI",
    "sourceName": "Agencia Tributaria, Gravamen especial sobre bienes inmuebles de entidades no residentes (Modelo 213)",
    "sourceUrl": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/cuestiones-especificas-sobre-tributacion-inmuebles/gravamen-especial-sobre-bienes-inmuebles-residentes.html",
@@ -2534,17 +2577,19 @@
   "it": {
    "country": "Italy",
    "distribution": "Distribute at least 70% of net profit from the exempt rental business each year (or 70% of total profit if lower) and 50% of net gains on qualifying property and holdings within the next two years. Distributions are subject to withholding: the parliamentary research service cites 20%, while advisers commonly apply 26% following the 2014 general increase in financial income rates; confirm the current rate.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-24",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-30",
    "leverage": "No statutory leverage limit identified.",
    "localFilings": [
     {
      "form": "Modello Redditi SC",
-     "name": "Corporate income tax return"
+     "name": "Corporate income tax return",
+     "note": "SIIQs and SIINQs report the entry (substitute) tax on joining the regime in Quadro RQ, Section II"
     },
     {
      "form": "Modello IRAP",
-     "name": "Regional tax on productive activities return"
+     "name": "Regional tax on productive activities return",
+     "note": "Rental income of the exempt business is excluded from IRAP"
     },
     {
      "form": "Modello 770",
@@ -2556,8 +2601,8 @@
    "ownership": "SIIQ: Italian-resident SpA listed on an EU/EEA regulated market; no shareholder may directly or indirectly hold more than 60% of voting or profit rights, and at least 25% of shares must be held by shareholders with no more than 2% each when the option is exercised (not required if already listed). SIINQ: unlisted SpA, Srl or SApA with share capital of at least EUR 50,000, more than 50% of votes and profits held by a SIIQ or SIINQ (or 100% held by a group of qualifying SIIQs, SIINQs and real estate funds in which the SIIQ/SIINQ holders have at least 50%), using IAS/IFRS accounts.",
    "recent": "No regime changes identified for 2025–2026 in the Chamber of Deputies research summary (updated July 2026).",
    "regime": "SIIQ / SIINQ (Law 296/2006, art. 1, paras. 119–141-bis)",
-   "sourceName": "Camera dei Deputati, Il regime fiscale SIIQ e SIINQ (updated 30 July 2026)",
-   "sourceUrl": "https://temi.camera.it/leg19/post/il-regime-fiscale-siiq-e-siinq.html",
+   "sourceName": "Camera dei Deputati, Il regime fiscale SIIQ e SIINQ (updated 30 July 2026); Modello Redditi SC 2026 instructions summary (Quadro RQ Sez. II, finanzaefisco.com)",
+   "sourceUrl": "https://www.finanzaefisco.com/nuovo_modello_sc-_2026/?print=pdf",
    "tests": "Rental must be the main activity: at least 80% of assets in rental property (and qualifying SIIQ/SIINQ or real estate fund holdings) and at least 80% of income from rents. Rental income is exempt from IRES and IRAP. On entry, rental properties are deemed sold at normal value and the net gain bears a 20% substitute tax (or can be included in income, optionally over five years).",
    "verified": true
   },
@@ -2831,22 +2876,33 @@
   "za": {
    "country": "South Africa",
    "distribution": "A REIT (and a 'controlled company' subsidiary of a REIT) deducts 'qualifying distributions' under s25BB, provided at least 75% of its gross income is rental income; the deduction is capped at taxable income before the deduction and taxable capital gains. Listing rules require distribution of at least 75% of distributable earnings each year. Investors are taxed on REIT dividends as income (the ordinary dividend exemption does not apply); dividends tax of 20% applies to non-residents, reduced under tax treaties.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-26",
+   "filingsVerified": true,
+   "lastVerified": "2026-11-30",
    "leverage": "JSE Listings Requirements Section 13 limits a REIT's gearing to 60%; the JSE's 2024 simplification project kept the 60% threshold (Bowmans). Unlisted REITs under Notice R7839 must keep liabilities at or below 60% of total assets.",
    "localFilings": [
     {
      "due": "Last day of the month after the dividend is paid",
      "form": "DTR01 / DTR02",
      "name": "Dividends tax return and declaration"
+    },
+    {
+     "due": "Within 12 months after the financial year end",
+     "form": "ITR14",
+     "name": "Company income tax return",
+     "note": "Qualifying distributions under s25BB are claimed here; SARS plans validation questions requiring the REIT to declare that the qualifying distribution was calculated correctly"
+    },
+    {
+     "due": "First within six months after the year of assessment starts; second by the last day of the year; optional top-up six months after year end (seven for February year ends)",
+     "form": "IRP6",
+     "name": "Provisional tax return and payment"
     }
    ],
    "order": 22,
    "ownership": "Listed company (shares held by the public per JSE listing rules), or, for years of assessment beginning after 19 August 2026, an unlisted wholly-owned subsidiary whose shares are held, alone or together, by insurers, short-term insurers, retirement funds, state-owned companies listed in Part B of Schedule 3 to the PFMA, or other REITs, meeting the conditions in Notice R7839: at least 80% of asset value attributable to immovable property or property companies, at least 75% of revenue from rental income, liabilities no more than 60% of assets, gross assets of at least R300 million, at least 75% of distributable profits paid within six months of year end (subject to the Companies Act solvency test), and a risk policy barring derivatives outside the normal course of business.",
    "recent": "Notices R7838 and R7839 (Government Gazettes 55220 and 55221, 19 Aug 2026) brought into operation the TLAA 2024 amendment to the REIT definition and prescribed the conditions for unlisted REITs, for years of assessment beginning after 19 August 2026. Earlier: TLAA 2014 allowed IFRS-based property-company tests and required REIT status at disposal for the capital gains disregard. The section 8F(3)(d) linked-unit exclusion is legislated to lapse on 1 January 2027 (SAIT has asked for a later date for some companies; not enacted).",
    "regime": "SA REIT (Income Tax Act s25BB; JSE Listings Requirements)",
-   "sourceName": "Government Gazette 55221, Notice R7839 (19 Aug 2026); Bowmans on JSE Section 13 simplification; SARS Dividends Tax page",
-   "sourceUrl": "https://www.gov.za/sites/default/files/gcis_document/202608/55221gon7839.pdf",
+   "sourceName": "SARS Corporate Income Tax and Guide to Provisional Tax pages; Government Gazette 55221, Notice R7839 (19 Aug 2026); SARS Dividends Tax page",
+   "sourceUrl": "https://www.sars.gov.za/tax-types/corporate-income-tax/",
    "tests": "Must be a resident company listed as a REIT on the JSE (or another licensed exchange). Listing conditions reported by advisers: property assets of at least R300 million and at least 75% of income from rental. Rental income includes property rentals, REIT dividends and dividends from 'property companies' (20%+ held, 80%+ property assets). Capital gains on immovable property, REIT shares and property-company shares are disregarded.",
    "verified": true
   }
@@ -3053,6 +3109,16 @@
    "status": "ruling",
    "summary": "The IRS granted an extension under Treas. Reg. §301.9100 to make a REIT election and a §163(j) real property trade or business election that were missed by one day after a courier failed to deliver the Form 7004 extension request. Relief rested on reasonable reliance on a professional. A private letter ruling binds only the taxpayer that requested it.",
    "title": "PLR 202636006: 9100 relief to make a late REIT election and real property trade or business election"
+  },
+  "2026-10-07-es-socimi-undistributed-levy": {
+   "date": "2026-10-07",
+   "effective": "Tax periods starting on or after 1 Jan 2026 that had not ended by 8 Oct 2026, and later periods",
+   "jurisdiction": "Spain",
+   "sourceName": "Agencia Tributaria, information note on Royal Decree-law 29/2026 (see also Andersen tax alert on its ratification, Nov 2026)",
+   "sourceUrl": "https://sede.agenciatributaria.gob.es/static_files/Sede/Actualidad/Novedades/2026/BOLINFORM_RDL%2029_2026.pdf",
+   "status": "enacted",
+   "summary": "The SOCIMI special levy on undistributed profits rises from 15% to 25% where the profits come from letting housing in any form, including tourist and short-term lets. The levy is halved if more than 80% of the residential rental stock is affordable housing (60% for 2026 periods, 70% for 2027) and removed entirely if that test is met and the profit is reinvested in affordable rental housing within three years. Congress's Standing Committee ratified the decree-law on 12 Nov 2026.",
+   "title": "Royal Decree-law 29/2026 raises the SOCIMI levy on undistributed residential rental profits to 25%"
   },
   "2026-10-12-ca-ota": {
    "date": "2026-10-12",
@@ -3733,6 +3799,33 @@
     "Poland: CIT-8(29) return and its due date (end of the third month after year-end) confirmed against the Ministry of Finance form",
     "Spain: Modelo 213 corrected to apply only to entities in non-cooperative jurisdictions (3%, filed in January) per the Agencia Tributaria",
     "France: Form 2746 3% tax (due 15 May, listed-entity exemption) confirmed against impots.gouv.fr"
+   ]
+  },
+  "2026-11-30": {
+   "added": [
+    "District of Columbia state rules (8.25% franchise tax, REIT dividends-paid deduction under D.C. Code §47-1803.03(a)(13), D-20/D-20ES/FR-120/D-2220)"
+   ],
+   "attention": [
+    "Spain: SOCIMIs with residential or short-term letting should check 2026 undistributed profits against the new 25% levy and the 60% affordable-housing threshold for 2026 periods.",
+    "District of Columbia: confirm with OTR how a captive REIT's dividends-paid deduction interacts with the unitary combined report (REITs are required group members).",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates (up to 8.4%) once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: KDOR's 2025 Form K-120 shows a 3.5% normal tax plus 3% surtax, while Tax Foundation shows 4%/7%; confirm the 2026 rate when the 2026 form is published.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (repository not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "Spain: Royal Decree-law 29/2026 raises the SOCIMI undistributed-profits levy to 25% for residential letting profits, with affordable-housing reductions (Agencia Tributaria information note; ratified 12 Nov 2026)"
+   ],
+   "changesFound": 1,
+   "date": "2026-11-30",
+   "summary": "Checked federal (IRS letter rulings and REIT tax news), state (KPMG This Week in State Tax, rate and captive REIT developments) and international (Spain, EPRA and adviser updates) sources since Nov 29. One new enacted change found: Spain's Royal Decree-law 29/2026 raises the SOCIMI levy on undistributed residential rental profits to 25%; the District of Columbia was added and filing lists for Italy and South Africa were verified.",
+   "title": "Daily rule review",
+   "verified": [
+    "Italy: Modello Redditi SC (SIIQ/SIINQ entry tax in Quadro RQ Section II), Modello IRAP and Modello 770 confirmed against the 2026 Redditi SC model summary",
+    "South Africa: added ITR14 company return and IRP6 provisional tax with due dates per SARS; SARS's planned ITR14 validation questions for REIT qualifying distributions noted",
+    "Spain: SOCIMI 'recent' updated for Royal Decree-law 29/2026 per the Agencia Tributaria information note",
+    "Alaska: re-checked; only the 2023 Form 6000 instructions could be found (REIT in combined group, no DRD on REIT dividends), so the flags stay unverified"
    ]
   }
  }
