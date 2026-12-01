@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-11-30",
-   "nextCheck": "2026-12-01"
+   "lastChecked": "2026-12-01",
+   "nextCheck": "2026-12-02"
   }
  },
  "federal": {
@@ -1393,6 +1393,7 @@
    "lastVerified": "2026-11-13",
    "name": "North Carolina",
    "rate": 2,
+   "rateNote": "Flat 2% for 2026 under the scheduled corporate rate phase-down. Voters approved a constitutional amendment (S.L. 2026-4) on 3 Nov 2026 lowering the maximum rate on incomes from 7% to 3.5% for taxable years beginning on or after 1 Jan 2027; it does not change the 2026 rate.",
    "rateSource": "https://taxfoundation.org/data/all/state/state-corporate-income-tax-rates-brackets/",
    "rateYear": 2026,
    "sourceName": "NCDOR, 2025 CD-405 C-Corporation Tax Return Instructions",
@@ -2191,13 +2192,14 @@
   "ae": {
    "country": "United Arab Emirates",
    "distribution": "The REIT itself is exempt from the 9% corporate tax once the FTA approves it as a Qualifying Investment Fund. From tax periods beginning 1 Jan 2025, juridical-person investors (resident or non-resident) must include 80% of their pro-rata share of the REIT's immovable property income in their own taxable income; natural persons are outside this rule. If the REIT distributes at least 80% of that income within 9 months of year end, investors who exited before the distribution are not taxed on it. Other distributions to investors are generally exempt. The SCA's onshore REIT rules separately require distribution of at least 80% of net profits.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-09",
+   "filingsVerified": true,
+   "lastVerified": "2026-12-01",
    "leverage": "No corporate tax leverage limit. SCA Administrative Decision No. 6 R.T. of 2019 (onshore public REITs) caps borrowing at 50% of total asset value (2019 source; current text not re-checked). DIFC/DFSA limits not confirmed.",
    "localFilings": [
     {
      "form": "Qualifying Investment Fund exemption application",
-     "name": "Application to the FTA (EmaraTax) to be treated as an exempt QIF/REIT"
+     "name": "Application to the FTA (EmaraTax) to be treated as an exempt QIF/REIT",
+     "note": "Exemption is elective: a fund must apply to the FTA to be treated as a Qualifying Investment Fund"
     },
     {
      "due": "Within 10 months of financial year end (FTA Decision No. 8 of 2025)",
@@ -2219,8 +2221,8 @@
    "ownership": "Either at least 20% of shares floated on a Recognised Stock Exchange (Ministerial Decision No. 96 of 2025 cut this to 10% for REITs first listed in May 2025), with no purchase of the float by the REIT or its related parties, or wholly and directly owned by 2 or more institutional investors, at least 2 of them unrelated.",
    "recent": "Cabinet Decision No. 34 of 2025 replaced Cabinet Decision No. 81 of 2023 for tax periods from 1 Jan 2025, introducing the 80% investor-level inclusion and the rental-property asset test. FTA Decision No. 8 of 2025 set compliance deadlines for exempt funds and their investors (annual declaration within 10 months; investor notice within 9 months).",
    "regime": "REIT as a Qualifying Investment Fund (Federal Decree-Law No. 47 of 2022, Art. 10; Cabinet Decision No. 34 of 2025)",
-   "sourceName": "UAE Cabinet Decision No. 34 of 2025 (UAE Legislation portal); FTA news release 6 May 2025; KPMG UAE",
-   "sourceUrl": "https://uaelegislation.gov.ae/en/legislations/2823/download",
+   "sourceName": "KPMG UAE on FTA Decision No. 8 of 2025 (compliance timelines for QIFs, REITs and investors); FTA news release 6 May 2025; DLA Piper on the FTA investment funds tax guide; UAE Cabinet Decision No. 34 of 2025",
+   "sourceUrl": "https://kpmg.com/ae/en/insights/tax-insights/new-uae-federal-tax-authority-decision-on-tax-compliance-timelines-for-qualifying-investment-funds-and-their-investors.html",
    "tests": "Immovable property (excluding land) owned or managed must exceed AED 100 million; rental-income-generating property must average at least 70% of total assets (property held only for capital appreciation excluded); the REIT or its manager must be regulated, avoiding tax must not be a main purpose, and it must give investors the information needed to compute their taxable income.",
    "verified": true
   },
@@ -3169,6 +3171,16 @@
    "summary": "The Autumn Budget 2026 proposes ending sovereign immunity for UK real estate from 1 January 2029. Sovereigns would remain institutional investors for UK REIT purposes, the holder-of-excessive-rights rules would aggregate their connected vehicles, and an optional UK sovereign REIT holding company would pay 15% on gross PIDs. Consultation closes 20 January 2027; legislation expected in Finance Bill 2027-28.",
    "title": "Sovereign investor tax status and sovereign REIT holding company (consultation)"
   },
+  "2026-11-03-nc-income-tax-cap": {
+   "date": "2026-11-03",
+   "effective": "Upon certification; taxable years beginning on or after 1 Jan 2027",
+   "jurisdiction": "North Carolina",
+   "sourceName": "North Carolina General Assembly, Session Law 2026-4",
+   "sourceUrl": "https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-4.html",
+   "status": "enacted",
+   "summary": "Voters approved the constitutional amendment proposed by S.L. 2026-4 (S.B. 1080), cutting the maximum rate on incomes, individual and corporate, from 7% to 3.5% for taxable years beginning on or after January 1, 2027. North Carolina's corporate rate is already 2% for 2026 and scheduled to fall further, so the cap does not change current REIT or captive REIT estimates.",
+   "title": "North Carolina lowers constitutional income tax rate cap to 3.5%"
+  },
   "2026-11-13-mx-lif-2027-fibra": {
    "date": "2026-11-13",
    "effective": "January 1, 2027",
@@ -3826,6 +3838,30 @@
     "South Africa: added ITR14 company return and IRP6 provisional tax with due dates per SARS; SARS's planned ITR14 validation questions for REIT qualifying distributions noted",
     "Spain: SOCIMI 'recent' updated for Royal Decree-law 29/2026 per the Agencia Tributaria information note",
     "Alaska: re-checked; only the 2023 Form 6000 instructions could be found (REIT in combined group, no DRD on REIT dividends), so the flags stay unverified"
+   ]
+  },
+  "2026-12-01": {
+   "added": [],
+   "attention": [
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates (up to 8.4%) once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: KDOR's 2025 Form K-120 shows a 3.5% normal tax plus 3% surtax, while Tax Foundation shows 4%/7%; confirm the 2026 rate when the 2026 form is published.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Sweden: Skatteverket's Inkomstdeklaration 2 e-service closes on 29 Dec 2026; companies will need to file INK2 through filing software or file transfer afterwards.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (no repository access in this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "North Carolina: constitutional amendment (S.L. 2026-4, approved 3 Nov 2026) lowers the income tax rate cap from 7% to 3.5% for taxable years from 2027 (North Carolina General Assembly)"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-01",
+   "summary": "Checked federal (IRS letter rulings and REIT guidance), state (KPMG This Week in State Tax, captive REIT and rate developments) and international (EPRA and adviser updates) sources since Nov 30. One newly recorded enacted change: North Carolina voters cut the constitutional income tax rate cap to 3.5% from 2027, which does not change the 2% corporate rate; the UAE filing list was verified.",
+   "title": "Daily rule review",
+   "verified": [
+    "United Arab Emirates: exemption application to the FTA, 10-month annual declaration, 9-month investor statement and non-resident investor registration/return deadlines confirmed against KPMG's summary of FTA Decision No. 8 of 2025 and the FTA's May 2025 release",
+    "Vermont: re-checked 32 V.S.A. §5811; no REIT or dividends-paid deduction reference, so REIT treatment stays unverified",
+    "Kansas: KDOR Notice 26-11 (15 Oct 2026) confirms no revenue-trigger rate cut for 2027; 2026 Form K-120 still not published, so the rate conflict stays open",
+    "Sweden and Brazil filing lists re-checked; no official source confirmed the real estate tax reporting form (Sweden) or CVM report deadlines (Brazil), so flags stay unverified"
    ]
   }
  }
