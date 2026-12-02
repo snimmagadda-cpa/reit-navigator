@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-01",
-   "nextCheck": "2026-12-02"
+   "lastChecked": "2026-12-02",
+   "nextCheck": "2026-12-03"
   }
  },
  "federal": {
@@ -2780,26 +2780,27 @@
   "se": {
    "country": "Sweden",
    "distribution": "Sweden has no REIT regime and no tax-transparent real estate vehicle; trusts are not a recognised form. Property is usually held by ordinary Swedish limited companies (aktiebolag), often one company per property, inside listed or private property groups. These companies pay 20.6% corporate tax on rental income and gains, and there is no distribution requirement.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-24",
+   "filingsVerified": true,
+   "lastVerified": "2026-12-02",
    "leverage": "No REIT-specific leverage limit; general Swedish interest deduction limitation rules apply (not detailed here).",
    "localFilings": [
     {
+     "due": "Depends on the fiscal year end; for example, 3 August 2026 for years ending 31 December 2025 (Skatteverket SKV 294)",
      "form": "INK2",
      "name": "Corporate income tax return (Inkomstdeklaration 2)"
     },
     {
-     "form": "Real estate tax return",
-     "name": "Real estate tax/fee reported to the Swedish Tax Agency",
-     "note": "Confirm form and due date with a Swedish adviser"
+     "form": "INK2 items 1.8–1.15",
+     "name": "Basis for the property fee and property tax (fastighetsavgift / fastighetsskatt)",
+     "note": "Pre-filled by the Swedish Tax Agency for each property and reported in the INK2, not on a separate return; errors are reported in a separate letter"
     }
    ],
    "order": 18,
    "ownership": "No REIT-specific ownership or listing requirements. Many Swedish property groups are listed on Nasdaq Stockholm as ordinary companies.",
    "recent": "No REIT regime changes identified for 2026.",
    "regime": "No REIT regime",
-   "sourceName": "RSM Sweden, Quick overview of Swedish real estate (updated 4 March 2026)",
-   "sourceUrl": "https://www.rsm.global/sweden/en/quick-overview-swedish-real-estate",
+   "sourceName": "Skatteverket, Skatteregler för aktie- och handelsbolag (SKV 294, edition 24); RSM Sweden quick overview (Mar 2026)",
+   "sourceUrl": "https://www.skatteverket.se/download/18.6491ed82199c4722daef0c/1761209691103/skatteregler-for-aktie-och-handelsbolag-skv294-utgava24.pdf",
    "tests": "No REIT-style asset or income tests. Investors usually buy and sell property companies rather than the properties themselves, because sales of unlisted shares in property companies are generally exempt from corporate tax, while a direct transfer of property attracts 4.25% stamp duty for company buyers (1.5% for individuals) on the higher of price and assessed value. Annual real estate tax is about 1% for commercial office property and 0.5% for industrial property; residential property pays a per-flat fee.",
    "verified": true
   },
@@ -3210,6 +3211,16 @@
    "status": "enacted",
    "summary": "Colorado's certified 2026 general election results show Amendment 87 passed with about 51.7% of the vote. It replaces the flat 4.4% income tax with six graduated brackets for individuals and businesses starting in tax year 2027: 3.7% up to $25,000, then 4.2%, 4.4%, 7.4%, 7.9% and 8.4% above $1 million. The 2026 rate stays 4.4%.",
    "title": "Colorado Amendment 87: graduated income tax for corporations from 2027 (voter-approved, results certified)"
+  },
+  "2026-11-27-us-plr-163j-election-extension": {
+   "date": "2026-11-27",
+   "effective": "Letter dated Aug 28, 2026, released Nov 27, 2026; binding only on the taxpayer",
+   "jurisdiction": "United States",
+   "sourceName": "IRS, PLR 202648003",
+   "sourceUrl": "https://www.irs.gov/pub/irs-wd/202648003.pdf",
+   "status": "ruling",
+   "summary": "The IRS gave a REIT 60 days to file a late election to be an electing real property trade or business under §163(j)(7)(B), after its adviser left the election off a return even though later returns used the required alternative depreciation. The ruling does not decide whether the REIT qualifies as an electing real property business and binds only the taxpayer.",
+   "title": "PLR 202648003: 9100 relief for a REIT's missed §163(j) real property trade or business election"
   }
  },
  "reviews": {
@@ -3862,6 +3873,30 @@
     "Vermont: re-checked 32 V.S.A. §5811; no REIT or dividends-paid deduction reference, so REIT treatment stays unverified",
     "Kansas: KDOR Notice 26-11 (15 Oct 2026) confirms no revenue-trigger rate cut for 2027; 2026 Form K-120 still not published, so the rate conflict stays open",
     "Sweden and Brazil filing lists re-checked; no official source confirmed the real estate tax reporting form (Sweden) or CVM report deadlines (Brazil), so flags stay unverified"
+   ]
+  },
+  "2026-12-02": {
+   "added": [],
+   "attention": [
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates (up to 8.4%) once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: KDOR's 2025 booklet shows a 3.5% normal tax plus 3% surtax, while Tax Foundation shows 4%/7%; confirm the 2026 rate when the 2026 form is published.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Sweden: Skatteverket's Inkomstdeklaration 2 e-service closes on 29 Dec 2026; companies will need to file INK2 through filing software or file transfer afterwards.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (GitHub access to this repository is not enabled for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "United States: PLR 202648003 grants a REIT 60 days to file a missed §163(j)(7)(B) electing real property trade or business election (IRS, released Nov 27, 2026)"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-02",
+   "summary": "Checked federal (IRS written determinations released Nov 20 and Nov 27, REIT guidance), state (rate, captive REIT and conformity news) and international (EPRA and adviser updates) sources since Dec 1. One new IRS letter ruling recorded (PLR 202648003, late §163(j) real property business election for a REIT); no enacted rule changes, and Sweden's filing list was verified.",
+   "title": "Daily rule review",
+   "verified": [
+    "Sweden: INK2 corporate return and the property fee/property tax basis reported in INK2 items 1.8–1.15 confirmed against Skatteverket's SKV 294 (edition 24)",
+    "Kansas: 3.5% normal tax and 3% surtax over $50,000 reconfirmed in KDOR's 2025 corporate tax booklet; 2026 K-120 still not published",
+    "Michigan, Nebraska, Montana and South Carolina: re-checked Treasury's unitary business group guidance, Nebraska Reg. 24, the 2025 Montana Form CIT instructions and S.C. Code Title 12 Chapter 6; none mention REITs, so REIT treatment stays unverified",
+    "Switzerland: ESTV withholding-tax filing pages do not name the form for real estate fund distributions, so the filing list stays unverified"
    ]
   }
  }
