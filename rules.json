@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-02",
-   "nextCheck": "2026-12-03"
+   "lastChecked": "2026-12-03",
+   "nextCheck": "2026-12-04"
   }
  },
  "federal": {
@@ -265,7 +265,7 @@
      "rate": 9.4
     }
    ],
-   "captive": "No separate captive REIT addback found; instead a REIT meeting the 50% ownership test is included in the water's-edge combined group (per Form 6000 instructions, not confirmed for the current year).",
+   "captive": "No separate captive REIT addback found; instead a REIT meeting the 50% ownership test is included in the water's-edge combined group (per Form 6000 instructions, 2023 instructions; not confirmed for the current year).",
    "citation": "AS 43.20.011(e) (rate schedule); Alaska Form 6000 Instructions",
    "code": "AK",
    "exemption": 0,
@@ -296,7 +296,7 @@
    "rateYear": 2026,
    "sourceName": "Alaska Statutes AS 43.20.011 (FindLaw); Alaska Form 6000 Instructions",
    "sourceUrl": "https://codes.findlaw.com/ak/title-43-revenue-and-taxation/ak-st-sect-43-20-011/",
-   "summary": "Alaska taxes corporations on federal-based taxable income using water's-edge combined reporting. According to the Form 6000 instructions, a REIT that meets the 50% ownership test must be included in the combined group, and when REIT income enters the combined report net of the dividends-paid deduction the group cannot also take Alaska's dividends-received deduction for those REIT dividends. This comes from tax-year-2022 instructions and has not been confirmed against current Alaska guidance.",
+   "summary": "Alaska taxes corporations on federal-based taxable income using water's-edge combined reporting. According to the Form 6000 instructions, a REIT that meets the 50% ownership test must be included in the combined group, and when REIT income enters the combined report net of the dividends-paid deduction the group cannot also take Alaska's dividends-received deduction for those REIT dividends. The 2023 Form 6000 instructions (rev. 01/23/23) still say this; the 2025 instructions could not be retrieved, so it is not confirmed for the current year.",
    "treatment": "mod",
    "verified": false,
    "wholeIncome": false
@@ -765,7 +765,7 @@
    "minTax": 0,
    "name": "Iowa",
    "rate": 7.1,
-   "rateNote": "IDR Order 2025-02 keeps the 2024–2025 rates for tax years beginning in 2026 because FY2025 net receipts ($621.2M) were below the $700M trigger: 5.5% on the first $100,000 and 7.1% above (confirmed against the order and the IDR rates page).",
+   "rateNote": "IDR Order 2025-02 keeps the 2024–2025 rates for tax years beginning in 2026 because FY2025 net receipts ($621.2M) were below the $700M trigger: 5.5% on the first $100,000 and 7.1% above (confirmed against the order and the IDR rates page). IDR Director Order 2026-01 (Oct 5, 2026) keeps the same rates for tax years beginning in 2027.",
    "rateSource": "https://revenue.iowa.gov/news/2025-10-21/idr-issues-order-related-tax-year-2026-corporate-income-tax-rates",
    "rateYear": 2026,
    "sourceName": "Iowa Admin. Code r. 701—501.1 (Iowa Legislature)",
@@ -2296,17 +2296,19 @@
   "br": {
    "country": "Brazil",
    "distribution": "At least 95% of cash-basis profits from the June 30 and December 31 semiannual balance sheets must be paid out at least every six months (Lei 8.668 art. 10). Distributions bear 20% withholding, final for individuals and creditable for companies. Resident individuals are exempt if the quotas trade only on an exchange or organized OTC market, the fund has at least 100 quotaholders, and the individual holds less than 10% of the quotas and income; the exemption is also denied to a group of related individual holders with 30% or more of the quotas or income (Lei 11.033 art. 3, as amended by Lei 14.754/2023 art. 41). New funds have 180 days from first paying in quotas to reach 100 holders. Non-residents investing under CMN Res. 4.373 from non-haven jurisdictions generally pay 15%.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-26",
+   "filingsVerified": true,
+   "lastVerified": "2026-12-03",
    "leverage": "No numeric leverage cap in CVM Res. 175 Annex III. The fund cannot lend its resources, may encumber properties only to secure its own obligations, may use derivatives only for hedging, and cannot invest abroad.",
    "localFilings": [
     {
      "form": "EFD-Reinf (R-4000 events)",
-     "name": "Withholding tax reporting by the administrator (replaced DIRF from 2025)"
+     "name": "Withholding tax reporting by the fund administrator",
+     "note": "Replaced DIRF; DIRF was abolished for payments from 2025"
     },
     {
      "form": "DCTFWeb",
-     "name": "Declaration of federal tax debts, including withholding"
+     "name": "Declaration of federal tax debts, including withholding (IRRF) confirmed from EFD-Reinf",
+     "note": "DCTF was replaced by DCTFWeb (with MIT) for periods from January 2025 under IN RFB 2.237/2024"
     },
     {
      "due": "Annually",
@@ -2315,16 +2317,16 @@
     },
     {
      "form": "Informe Mensal / Trimestral / Anual (CVM)",
-     "name": "CVM periodic reports filed through Fundos.NET",
-     "note": "Monthly within 15 days, quarterly within 45 days, annual with audited financial statements within 90 days"
+     "name": "CVM periodic reports (CVM Res. 175 Annex III art. 36), sent through the CVM document submission system and to the exchange",
+     "note": "Monthly within 15 days of month end, quarterly within 45 days of quarter end, annual form and audited financial statements within 90 days of fiscal year end (June 30 or December 31)"
     }
    ],
    "order": 21,
    "ownership": "Closed-end; quotas cannot be redeemed and are distributed through the securities distribution system. No legal minimum number of holders except as a condition of the individual exemption (exchange trading and 100+ holders).",
    "recent": "Lei 14.754/2023 raised the exemption threshold to 100 holders and kept FIIs out of semiannual come-cotas. MP 1.303/2025, which would have taxed new-quota distributions at 5%, lapsed in October 2025. Lei 15.270/2025 (dividend withholding and minimum tax on high incomes from 2026) excludes exempt FII distributions from the minimum-tax base. Under the consumption-tax reform, FIIs meeting widely-held conditions are non-contributors to IBS/CBS (LC 214/2025, LC 227/2026); implementing regulations are still under consultation.",
    "regime": "FII – Fundo de Investimento Imobiliário (Lei 8.668/1993)",
-   "sourceName": "Lei 14.754/2023 (Planalto); CVM Res. 175 Annex III; Câmara dos Deputados (16 Dec 2025); Mayer Brown on Lei 15.270/2025",
-   "sourceUrl": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
+   "sourceName": "CVM Res. 175 Annex III (CVM, consolidated); IN RFB 2.237/2024; Lei 14.754/2023 (Planalto); Mayer Brown on Lei 15.270/2025",
+   "sourceUrl": "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol175consolid_Anexo03.pdf",
    "tests": "The fund itself is not taxed on its real estate income; withholding on financial investments can be offset against distribution withholding. If the fund invests in a project whose developer, builder or partner holds more than 25% of the quotas (alone or with related persons), the fund is taxed like a company (Lei 9.779/1999 art. 2). Permitted assets include real estate rights, SPV shares, CRI, LCI, LH, LIG, CEPACs and other FII quotas (CVM Res. 175, Annex III). Gains on quota sales are taxed at 20%.",
    "verified": true
   },
@@ -2400,7 +2402,7 @@
    ],
    "order": 25,
    "ownership": "The original owner must subscribe for a strategic tranche (reported as at least 20% of units, locked up for five years); most of the remainder is placed with professional institutional investors.",
-   "recent": "Nov 28, 2025: CSRC draft announcement launching a commercial real estate REIT pilot; Dec 1, 2025: NDRC 2025 project industry scope list. By mid-March 2026 the Shanghai and Shenzhen exchanges had received 15 commercial real estate REIT applications.",
+   "recent": "Dec 31, 2025: CSRC announced the commercial real estate REIT pilot, effective immediately (priority to shopping centres, retail, offices and hotels; proceeds may not fund residential land purchases). Apr 24, 2026: CSRC approved registration of the first four commercial real estate REITs after Shanghai Stock Exchange review; 17 had been accepted by then. MOF/STA Announcement [2022] No. 3 tax deferral on contributions remains the main tax relief.",
    "regime": "C-REITs (public infrastructure and commercial real estate REITs; no tax-transparent REIT regime)",
    "sourceName": "CBRE brief (Dec 17, 2025); Chambers Real Estate 2026 – China; Orbitax on MOF/STA Announcement 2022 No. 3",
    "sourceUrl": "https://www.cbre.com/insights/briefs/c-reit-expansion-unlocks-exit-channels-for-office-and-hotel-assets",
@@ -3897,6 +3899,28 @@
     "Kansas: 3.5% normal tax and 3% surtax over $50,000 reconfirmed in KDOR's 2025 corporate tax booklet; 2026 K-120 still not published",
     "Michigan, Nebraska, Montana and South Carolina: re-checked Treasury's unitary business group guidance, Nebraska Reg. 24, the 2025 Montana Form CIT instructions and S.C. Code Title 12 Chapter 6; none mention REITs, so REIT treatment stays unverified",
     "Switzerland: ESTV withholding-tax filing pages do not name the form for real estate fund distributions, so the filing list stays unverified"
+   ]
+  },
+  "2026-12-03": {
+   "added": [],
+   "attention": [
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: confirm the 2026 corporate rate when the 2026 K-120 is published (KDOR 2025 booklet 3.5% + 3% surtax vs Tax Foundation 4%/7%).",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository is not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-03",
+   "summary": "Checked federal (IRS written determinations and REIT guidance), state (rate, captive REIT and conformity news) and international (EPRA, adviser and regulator updates) sources since Dec 2; no new enacted REIT rule changes or new REIT letter rulings found. Iowa confirmed its 2027 corporate rates are unchanged, and Brazil's filing list was verified.",
+   "title": "Daily rule review",
+   "verified": [
+    "Brazil: FII filing list confirmed against CVM Res. 175 Annex III art. 36 (monthly 15 days, quarterly 45 days, annual 90 days) and IN RFB 2.237/2024 (DCTFWeb replaced DCTF from 2025)",
+    "Iowa: IDR Director Order 2026-01 (Oct 5, 2026) keeps the 5.5%/7.1% corporate rates for tax years beginning in 2027",
+    "Alaska: REIT combined-group rule and Forms 6000, 6220 and 6230 match the 2023 Form 6000 instructions; 2025 instructions could not be retrieved, so flags stay false",
+    "China: commercial real estate REIT pilot (CSRC, Dec 31, 2025) and first four approvals (Apr 24, 2026) recorded; leverage limit still unconfirmed, so it stays unverified",
+    "Mexico and Switzerland: LISR art. 188 confirms the FIBRA trustee files informational returns on distributions and withholding, and ESTV pages still do not name the real estate fund withholding form; filing lists stay unverified"
    ]
   }
  }
