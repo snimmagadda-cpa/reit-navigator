@@ -540,6 +540,14 @@ nav{background:var(--navy)!important;border-bottom:0!important}
 .advsug .item .meta{font-size:12.5px;color:var(--muted)}
 .advtip{position:absolute;pointer-events:none;z-index:30;background:var(--navy);color:#fff;font-size:12.5px;padding:6px 9px;border-radius:4px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .stico{display:inline-block;width:14px;text-align:center;font-weight:700}
+.advgrp{margin-top:14px}.advgrp:first-of-type{margin-top:0}
+.advgrph{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between;padding-bottom:6px;border-bottom:1px solid var(--rowline);margin-bottom:10px}.advgrph b{font-size:14px}.advgrph span{font-size:12.5px;color:var(--muted)}
+.advtests{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.advtest{display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--rowline);border-radius:4px;text-decoration:none;color:inherit;background:var(--surface)}
+.advtest:hover{border-color:var(--accent)}
+.advtest svg{flex:none;width:104px;height:104px}
+.advtx{display:flex;flex-direction:column;gap:3px;min-width:0;align-items:flex-start}.advtx b{font-size:13.5px}.advtx small{font-size:12px;color:var(--muted);line-height:1.35}.advtx .advcap{color:var(--fg)}
+.advtest .advctr1{font-size:16px}.advtest .advctr2{font-size:10px}
 </style>
 </head>
 <body>
@@ -4073,16 +4081,30 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     return B;}
   // ---------- Advisor dashboard ----------
   function advArc(cx,cy,r,a0,a1){var x0=cx+r*Math.sin(a0),y0=cy-r*Math.cos(a0),x1=cx+r*Math.sin(a1),y1=cy-r*Math.cos(a1);return "M"+cx+" "+cy+"L"+x0.toFixed(2)+" "+y0.toFixed(2)+"A"+r+" "+r+" 0 "+(a1-a0>Math.PI?1:0)+" 1 "+x1.toFixed(2)+" "+y1.toFixed(2)+"Z";}
-  function advPie(parts,size,c1,c2,label){var tot=parts.reduce(function(s,p){return s+Math.max(0,p.v)},0),cx=size/2,r=size/2-1,h='<svg viewBox="0 0 '+size+' '+size+'" role="img" aria-label="'+esc(label)+'">';
+  function advPie(parts,size,c1,c2,label,tick){var tot=parts.reduce(function(s,p){return s+Math.max(0,p.v)},0),cx=size/2,r=size/2-1,h='<svg viewBox="0 0 '+size+' '+size+'" role="img" aria-label="'+esc(label)+'">';
     if(!tot)h+='<circle cx="'+cx+'" cy="'+cx+'" r="'+(r-1)+'" fill="none" stroke="var(--rowline)" stroke-width="'+(size*0.16)+'"/>';
     else{var a=0;parts.forEach(function(p){if(p.v<=0)return;var f=p.v/tot,a1=a+f*2*Math.PI,tip=p.l+": "+(p.fmt||p.v)+" ("+(f*100).toFixed(1)+"%)";
       h+=(f>=0.9999?'<circle cx="'+cx+'" cy="'+cx+'" r="'+r+'" fill="'+p.c+'" data-tip="'+esc(tip)+'"/>':'<path d="'+advArc(cx,cx,r,a,a1)+'" fill="'+p.c+'" stroke="var(--surface)" stroke-width="2" stroke-linejoin="round" data-tip="'+esc(tip)+'"/>');a=a1;});}
-    h+='<circle cx="'+cx+'" cy="'+cx+'" r="'+(r*0.6)+'" fill="var(--surface)" pointer-events="none"/>';
+    var hr=size<120&&size>80?0.7:0.6;h+='<circle cx="'+cx+'" cy="'+cx+'" r="'+(r*hr)+'" fill="var(--surface)" pointer-events="none"/>';
+    if(tick!=null){var ta=tick/100*2*Math.PI,ri=r*(hr-0.06),ro=r+1;h+='<line x1="'+(cx+ri*Math.sin(ta)).toFixed(2)+'" y1="'+(cx-ri*Math.cos(ta)).toFixed(2)+'" x2="'+(cx+ro*Math.sin(ta)).toFixed(2)+'" y2="'+(cx-ro*Math.cos(ta)).toFixed(2)+'" stroke="var(--fg)" stroke-width="2.5" stroke-linecap="round" pointer-events="none"/>';}
     if(c1)h+='<text x="'+cx+'" y="'+(cx+(c2?2:7))+'" text-anchor="middle" class="advctr1"'+(size<80?' style="font-size:13px"':'')+'>'+esc(c1)+'</text>';
     if(c2)h+='<text x="'+cx+'" y="'+(cx+17)+'" text-anchor="middle" class="advctr2">'+esc(c2)+'</text>';
     return h+'</svg>';}
   function advLegend(parts){var tot=parts.reduce(function(s,p){return s+Math.max(0,p.v)},0);
     return '<ul class="advleg">'+parts.map(function(p){return '<li><i style="background:'+p.c+'"></i><span>'+(p.ico?'<span class="stico" aria-hidden="true">'+p.ico+'</span>':'')+esc(p.l)+(p.sub?'<small>'+esc(p.sub)+'</small>':'')+'</span><em>'+esc(String(p.fmt!=null?p.fmt:p.v))+(tot?' · '+Math.round(Math.max(0,p.v)/tot*100)+'%':'')+'</em></li>'}).join("")+'</ul>';}
+  var ADV_ST={pass:"var(--st-good)",warn:"var(--st-warn)",fail:"var(--st-bad)",na:"var(--st-na)"},ADV_ICO={pass:"✓",warn:"!",fail:"✕",na:"–"},ADV_LBL={pass:"Pass",warn:"Review",fail:"Fail",na:"N/A"};
+  function advTestCard(r,C){var val=strip(r.val),desc=strip(r.desc),req=desc.split(" · ")[0].split(/\. /)[0],req=req.length>110?req.split(":")[0]:req,cite=desc.split(" · ").slice(1).join(" · "),col=ADV_ST[r.status]||ADV_ST.na,parts,c1=val||"—",c2="",tick=null,cap="",nd=C.nd||{};
+    var pm=val.match(/^(-?\d+(?:\.\d+)?)%$/),tm=desc.match(/[≤≥]\s*(\d+(?:\.\d+)?)%/)||(r.name==="4% excise tax exposure"?desc.match(/(\d+(?:\.\d+)?)%/):null)||r.name.match(/^(\d+(?:\.\d+)?)%/)||desc.match(/(\d+(?:\.\d+)?)%/);
+    if(r.name==="Organizational requirements"){var om=val.match(/(\d+) of (\d+)/);var ok=om?+om[1]:0,of=om?+om[2]:0;parts=[{l:"Conditions met",v:ok,c:col,fmt:ok},{l:"Not confirmed",v:Math.max(0,of-ok),c:"var(--rowline)",fmt:of-ok}];c1=ok+"/"+of;c2="met";cap="All conditions must be confirmed";}
+    else if(r.name==="100-shareholder test"){var n=parseFloat(val.replace(/,/g,""))||0;parts=[{l:"Shareholders",v:n,c:col,fmt:val}];c2="holders";cap="Minimum 100 shareholders";}
+    else if(r.name==="Distributions in excess of E&P"&&nd.known){var dv=nd.dividend||0,rc=nd.amount||0;parts=[{l:"Dividend (out of E&P)",v:dv,c:col===ADV_ST.warn?"var(--pie1)":col,fmt:money(dv)},{l:"Return of capital",v:rc,c:"var(--pie2)",fmt:money(rc)}];c1=dv+rc?Math.round(dv/(dv+rc)*100)+"%":"—";c2="dividend";cap=rc?money(rc)+" is a return of capital":"All distributions are dividends";}
+    else if(pm){var v=parseFloat(pm[1]),isMax=/≤|more than|limit|at most|no more/i.test(req)&&!/≥/.test(req),th=tm?parseFloat(tm[1]):null;
+      if(r.name==="4% excise tax exposure"){isMax=false;}
+      parts=[{l:r.name,v:Math.min(100,Math.max(0,v)),c:col,fmt:val},{l:"Rest",v:Math.max(0,100-v),c:"var(--rowline)",fmt:(100-v).toFixed(1)+"%"}];tick=th;c2=th!=null?(isMax?"limit ":"needs ")+th+"%":"";
+      if(th!=null){var room=isMax?th-v:v-th;cap=(room>=0?room.toFixed(1)+" points of headroom":Math.abs(room).toFixed(1)+" points short");}}
+    else{parts=[{l:r.name,v:1,c:col,fmt:val}];c1=val.length>8?"":val;cap=val;}
+    var tip=r.name+": "+val+" · "+ADV_LBL[r.status];
+    return '<a class="advtest" href="#'+testId(r.name)+'" data-advjump="'+testId(r.name)+'">'+advPie(parts,104,c1,c2,tip,tick)+'<div class="advtx"><b>'+esc(r.name)+'</b><span class="pill '+({pass:"p-pass",warn:"p-warn",fail:"p-fail",na:"p-na"}[r.status])+'">'+ADV_ICO[r.status]+' '+ADV_LBL[r.status]+'</span><small>'+esc(req)+'</small>'+(cap?'<small class="advcap">'+esc(cap)+'</small>':'')+'</div></a>';}
   function advPct(a,b){return b?(a/b*100).toFixed(1)+"%":"—";}
   function advRender(){var el=$("advBody");if(!el||!PROFILE)return;var M=sumModel(),C=LAST_CTX||{},T=LAST_TESTS||[],pc={pass:"p-pass",warn:"p-warn",fail:"p-fail",na:"p-na"};
     var h='<div class="adv-root"><div class="verdict '+M.verdict.cls+'"><div class="sumv"><span class="big">'+esc(M.verdict.big)+'</span><span>'+esc(M.verdict.sub)+' · '+esc(pidLabel(curPid()))+'</span></div></div>';
@@ -4097,9 +4119,8 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     h+='<div class="panel advpie"><h3>Gross income mix</h3><div class="advpiebody">'+advPie(inc,150,gi?advPct(C.q75||0,gi):"—",gi?"75% qualifying":"no income yet","Gross income mix")+advLegend(inc)+'</div><p class="advnote">75% test: '+advPct(C.q75||0,gi)+' (needs 75%). 95% test: '+advPct((C.q75||0)+(C.q95||0),gi)+' (needs 95%). Year to date.</p></div>';
     h+='<div class="panel advpie"><h3>Asset mix at quarter end</h3><div class="advpiebody">'+advPie(ast,150,ta?advPct(C.qa||0,ta):"—",ta?"qualifying":"no assets yet","Asset mix at quarter end")+advLegend(ast)+'</div><p class="advnote">75% asset test: '+advPct(C.qa||0,ta)+' (needs 75%). TRS securities: '+advPct(C.trsA||0,ta)+' (limit '+(C.trsLim||20)+'%). All securities: '+advPct((C.trsA||0)+(C.secA||0),ta)+' (limit 25%).</p></div>';
     h+='</div>';
-    h+='<div class="panel" style="margin-bottom:16px"><h3>Results by test area</h3><div class="advareas">'+SUM_AREAS.map(function(a){var rs=T.filter(function(r){return a[2].indexOf(r.name)>=0});if(!rs.length)return "";var c={pass:0,warn:0,fail:0,na:0};rs.forEach(function(r){c[r.status]=(c[r.status]||0)+1});
-      var p=[{l:"Pass",v:c.pass,c:"var(--st-good)"},{l:"Review",v:c.warn,c:"var(--st-warn)"},{l:"Fail",v:c.fail,c:"var(--st-bad)"},{l:"Not applicable",v:c.na,c:"var(--st-na)"}],run=c.pass+c.warn+c.fail;
-      return '<a class="advarea" href="#checker" style="text-decoration:none;color:inherit">'+advPie(p,56,run?c.pass+"/"+run:"–","",a[1]+": "+c.pass+" pass, "+c.warn+" review, "+c.fail+" fail")+'<div><b>'+esc(a[1])+'</b><span>'+[c.pass?c.pass+" pass":"",c.warn?c.warn+" review":"",c.fail?c.fail+" fail":"",c.na?c.na+" n/a":""].filter(Boolean).join(" · ")+'</span></div></a>';}).join("")+'</div></div>';
+    h+='<div class="panel" style="margin-bottom:16px"><h3>Every REIT test</h3><p class="advnote" style="margin:-4px 0 14px">Each ring shows the result against its requirement. The dark tick marks the threshold; hover a ring for the figures.</p>'+SUM_AREAS.map(function(a){var rs=T.filter(function(r){return a[2].indexOf(r.name)>=0});if(!rs.length)return "";var c={pass:0,warn:0,fail:0,na:0};rs.forEach(function(r){c[r.status]=(c[r.status]||0)+1});
+      return '<div class="advgrp"><div class="advgrph"><b>'+esc(a[1])+'</b><span>'+[c.pass?c.pass+" pass":"",c.warn?c.warn+" review":"",c.fail?c.fail+" fail":"",c.na?c.na+" n/a":""].filter(Boolean).join(" · ")+'</span></div><div class="advtests">'+rs.map(function(r){return advTestCard(r,C)}).join("")+'</div></div>';}).join("")+'</div>';
     h+='<div class="panel"><h3>Review suggestions</h3>';
     if(M.issues.length){h+='<div class="advsug">'+M.issues.map(function(x){return '<div class="item"><span class="pill '+(x.sev==="fail"?"p-fail":"p-warn")+'">'+(x.sev==="fail"?"✕ Fail":"! Review")+'</span><div><h4>'+esc(x.title)+'</h4><div class="meta">'+esc(x.area)+(x.cite?' · '+esc(x.cite):'')+'</div>'+(x.gap?'<p style="margin-top:4px"><b>Gap:</b> '+esc(x.gap)+'</p>':'')+
       (x.steps&&x.steps.length?'<ol>'+x.steps.slice(0,2).map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ol>':'')+(x.link?'<p style="margin-top:4px"><a href="'+esc(x.link)+'">'+esc(x.linkText)+'</a> · <a href="#summary">Full remediation in Results summary</a></p>':'')+'</div></div>';}).join("")+'</div>';}
@@ -4113,7 +4134,8 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     if(location.hash==="#advdash")setTimeout(advRender,0);
     el.addEventListener("mousemove",function(e){var t=e.target.closest&&e.target.closest("[data-tip]"),tip=el.querySelector(".advtip"),root=el.querySelector(".adv-root");if(!tip||!root)return;if(!t){tip.hidden=true;return;}
       var rb=root.getBoundingClientRect();tip.textContent=t.getAttribute("data-tip");tip.hidden=false;var x=e.clientX-rb.left+12,y=e.clientY-rb.top+12;if(x+tip.offsetWidth>rb.width)x=e.clientX-rb.left-tip.offsetWidth-12;tip.style.left=x+"px";tip.style.top=y+"px";});
-    el.addEventListener("mouseleave",function(){var tip=el.querySelector(".advtip");if(tip)tip.hidden=true;});})();
+    el.addEventListener("mouseleave",function(){var tip=el.querySelector(".advtip");if(tip)tip.hidden=true;});
+    el.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-advjump]");if(!a)return;var j=a.getAttribute("data-advjump");e.preventDefault();location.hash="checker";setTimeout(function(){var t=$(j);if(t){t.scrollIntoView({behavior:"smooth",block:"center"});t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash");}},60);});})();
   var SUM_SCOPE=[["cover","summary"],"Executive summary of REIT test results","executive-summary"];
   (function(){if(!$("sumBody"))return;
     window.addEventListener("hashchange",function(){if(location.hash==="#summary")sumRender();});
