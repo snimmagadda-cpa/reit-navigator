@@ -508,6 +508,35 @@ nav{background:var(--navy)!important;border-bottom:0!important}
 .tabsep{display:none}
 @media (min-width:1000px){.tabsep{display:block;margin:14px 24px 6px;padding-top:12px;border-top:1px solid #22385A;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8FA0B8}}
 .client-view .tabsep{display:none!important}
+.adv-root{--pie1:#257de0;--pie2:#f47230;--pie3:#00b894;--pie4:#f2a600;--st-good:#0aac23;--st-warn:#fbb315;--st-bad:#dc3c3d;--st-na:#A3ADBB}
+:root[data-theme="dark"] .adv-root{--pie1:#338ced;--pie2:#e76624;--pie3:#00a888;--pie4:#d28e05;--st-na:#5B6472}
+@media (prefers-color-scheme: dark){:root:where([data-theme="auto"]) .adv-root{--pie1:#338ced;--pie2:#e76624;--pie3:#00a888;--pie4:#d28e05;--st-na:#5B6472}}
+.adv-root{position:relative}
+.advkpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:16px 0}
+.advkpis>div{padding:4px 18px;border-left:1px solid var(--rowline)}.advkpis>div:first-child{border-left:0;padding-left:0}
+.advkpis span{display:block;font-size:13px;color:var(--muted)}.advkpis b{display:block;font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px}
+.advpies{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-bottom:16px}
+.advpie{display:flex;flex-direction:column;gap:12px}
+.advpie h3{margin:0}
+.advpiebody{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.advpie svg{flex:none;width:150px;height:150px}
+.advpie svg path{cursor:default;transition:opacity .15s}.advpie svg:hover path:not(:hover){opacity:.55}
+.advctr1{font-size:22px;font-weight:600;fill:var(--fg);font-family:var(--f-body)}.advctr2{font-size:11px;fill:var(--muted);font-family:var(--f-body)}
+.advleg{list-style:none;margin:0;padding:0;flex:1 1 170px;min-width:0;display:grid;gap:6px;font-size:13px}
+.advleg li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:0 8px;align-items:baseline}.advleg li em{grid-column:2;font-size:13px}
+.advleg i{width:10px;height:10px;border-radius:2px;display:inline-block;transform:translateY(1px)}
+.advleg em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--fg);font-weight:600;white-space:nowrap}
+.advleg small{display:block;color:var(--muted);font-size:12px}
+.advnote{font-size:12.5px;color:var(--muted);margin:0}
+.advareas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.advarea{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--rowline);border-radius:4px}
+.advarea svg{flex:none;width:56px;height:56px}.advarea b{display:block;font-size:13.5px}.advarea span{font-size:12.5px;color:var(--muted)}
+.advsug{display:grid;gap:10px}
+.advsug .item>.pill{align-self:start;margin-top:2px}.advsug .item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--rowline)}.advsug .item:first-child{border-top:0}
+.advsug .item h4{margin:0;font-size:15px}.advsug .item p{margin:0;font-size:13.5px;color:var(--fg)}.advsug .item ol{margin:2px 0 0;padding-left:18px;font-size:13.5px}
+.advsug .item .meta{font-size:12.5px;color:var(--muted)}
+.advtip{position:absolute;pointer-events:none;z-index:30;background:var(--navy);color:#fff;font-size:12.5px;padding:6px 9px;border-radius:4px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.stico{display:inline-block;width:14px;text-align:center;font-weight:700}
 </style>
 </head>
 <body>
@@ -539,6 +568,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   <a href="#tb" data-view="tb" style="--sec:var(--c-tb)">Trial balance</a>
   <a href="#questionnaire" data-view="questionnaire" style="--sec:var(--c-qn)">Questionnaire</a>
   <span class="tabsep staffonly" aria-hidden="true">Advisor tools</span>
+  <a href="#advdash" data-view="advdash" style="--sec:var(--c-summary)">Advisor dashboard</a>
   <a href="#checker" data-view="checker" style="--sec:var(--c-checker)">REIT testing</a>
   <a href="#ptx" data-view="ptx" style="--sec:var(--c-ptx)">Prohibited transactions</a>
   <a href="#filings" data-view="filings" style="--sec:var(--c-filings)">Tax filings</a>
@@ -851,6 +881,11 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   </section>
 
   <!-- RESULTS SUMMARY -->
+  <section class="view" id="v-advdash" style="--sec:var(--c-summary)" hidden>
+    <h2>Advisor dashboard</h2>
+    <p class="lead">The REIT testing results for the entity and period at a glance, and what to review next. It updates from the REIT testing tab, the trial balance, the questionnaire and prohibited transactions.</p>
+    <div id="advBody"></div>
+  </section>
   <section class="view" id="v-summary" style="--sec:var(--c-summary)" hidden>
     <h2>Results summary</h2>
     <p class="lead">An executive summary of every result for the entity and period: the federal tests, prohibited transactions, the questionnaire and the structure checks. Each test that fails or needs review shows how much it is off by, how to fix it, and the relief available if it can't be fixed in time.</p>
@@ -1440,7 +1475,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   }
 
   // ---------- Router ----------
-  var views=["dashboard","consider","structure","proposed","questionnaire","rules","filings","checker","ptx","tb","summary","states","global","updates","report","admin"];
+  var views=["advdash","dashboard","consider","structure","proposed","questionnaire","rules","filings","checker","ptx","tb","summary","states","global","updates","report","admin"];
   var CLIENT_VIEWS=["dashboard","structure","tb","questionnaire"];
   function isClientUser(){return typeof FB!=="undefined"&&FB&&typeof FBS!=="undefined"&&FBS.role==="client"&&!FBS.admin;}
   function applyRoleUI(){var cl=isClientUser();document.body.classList.toggle("client-view",!!cl);Array.prototype.forEach.call(document.querySelectorAll(".tabs a[data-view]"),function(a){if(a.id==="navAdmin")return;a.hidden=cl&&CLIENT_VIEWS.indexOf(a.dataset.view)<0;});
@@ -1652,7 +1687,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
       Promise.all([PER_DB.doc(USERCOL+"/period_"+pid).set(rec),saveTarget.set({profile:body,period:pid,updated:day})]).then(function(){$("saveNote").textContent="Saved "+pidLabel(pid)+" to your account."},function(){saveTarget=null;$("saveNote").textContent="Saved in this browser only.";});}
     else $("saveNote").textContent="Saved "+pidLabel(pid)+" in this browser.";
   }
-  function applyProfile(p){if(!p)return;setTimeout(function(){if(typeof sumRender==="function"&&$("v-summary")&&!$("v-summary").hidden)sumRender();if(typeof ptxRender==="function")ptxRender();if(typeof renderStructForm==="function"){renderStructForm();renderStructure();}},0);Object.keys(PROFILE).concat(Object.keys(p)).forEach(function(k){PROFILE[k]=p[k]!==undefined?p[k]:(k==="states"||k==="countries"?{}:"")});PROFILE.states=PROFILE.states||{};PROFILE.countries=PROFILE.countries||{};if(!PROFILE.model)PROFILE.model="equity";if(!PROFILE.sector)PROFILE.sector="diversified";if(!PROFILE.fye)PROFILE.fye="12";if(!PROFILE.structure||typeof PROFILE.structure!=="object")PROFILE.structure={};if(!PROFILE.est)PROFILE.est={};if(!PROFILE.tbMap)PROFILE.tbMap={};if(!PROFILE.qa||typeof PROFILE.qa!=="object")PROFILE.qa={};if(!Array.isArray(PROFILE.tbSets))PROFILE.tbSets=[];if(PROFILE.tbAutoSector==="")PROFILE.tbAutoSector=true;if(!PROFILE.orgChart||typeof PROFILE.orgChart!=="object")PROFILE.orgChart=null;writeProfileFields();renderEstimates();modelChanged();renderRows();buildDash();syncChecker();renderStates();renderRegimes();if(ORG_READY){orgRenderAll();qnSyncChecker();qnRender();}}
+  function applyProfile(p){if(!p)return;setTimeout(function(){if(typeof sumRender==="function"&&$("v-summary")&&!$("v-summary").hidden)sumRender();if(typeof advRender==="function"&&$("v-advdash")&&!$("v-advdash").hidden)advRender();if(typeof ptxRender==="function")ptxRender();if(typeof renderStructForm==="function"){renderStructForm();renderStructure();}},0);Object.keys(PROFILE).concat(Object.keys(p)).forEach(function(k){PROFILE[k]=p[k]!==undefined?p[k]:(k==="states"||k==="countries"?{}:"")});PROFILE.states=PROFILE.states||{};PROFILE.countries=PROFILE.countries||{};if(!PROFILE.model)PROFILE.model="equity";if(!PROFILE.sector)PROFILE.sector="diversified";if(!PROFILE.fye)PROFILE.fye="12";if(!PROFILE.structure||typeof PROFILE.structure!=="object")PROFILE.structure={};if(!PROFILE.est)PROFILE.est={};if(!PROFILE.tbMap)PROFILE.tbMap={};if(!PROFILE.qa||typeof PROFILE.qa!=="object")PROFILE.qa={};if(!Array.isArray(PROFILE.tbSets))PROFILE.tbSets=[];if(PROFILE.tbAutoSector==="")PROFILE.tbAutoSector=true;if(!PROFILE.orgChart||typeof PROFILE.orgChart!=="object")PROFILE.orgChart=null;writeProfileFields();renderEstimates();modelChanged();renderRows();buildDash();syncChecker();renderStates();renderRegimes();if(ORG_READY){orgRenderAll();qnSyncChecker();qnRender();}}
 
   function syncChecker(){
     $("year").value=PROFILE.year; $("c_first").checked=!!PROFILE.first; $("c_model").value=PROFILE.model||"equity";
@@ -2205,7 +2240,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   // Treasury regulations, state revenue departments). claude.ai page: Claude answers from this page's rule library,
   // whose entries link to those official sources. Self-hosted copy and demo: rule-library search with official links.
   var AST={msgs:[],busy:false,ctl:null};
-  var AST_TABS={dashboard:"Client dashboard",consider:"Entity tax considerations",structure:"REIT structure evaluation",proposed:"Proposed REIT structure",questionnaire:"Questionnaire",rules:"Tax rules",filings:"Tax filings",checker:"REIT testing",ptx:"Prohibited transactions",tb:"Trial balance",summary:"Results summary",staterules:"State rules",intl:"International regimes",log:"Rule updates",report:"Reports"};
+  var AST_TABS={advdash:"Advisor dashboard",dashboard:"Client dashboard",consider:"Entity tax considerations",structure:"REIT structure evaluation",proposed:"Proposed REIT structure",questionnaire:"Questionnaire",rules:"Tax rules",filings:"Tax filings",checker:"REIT testing",ptx:"Prohibited transactions",tb:"Trial balance",summary:"Results summary",staterules:"State rules",intl:"International regimes",log:"Rule updates",report:"Reports"};
   function astMode(){if(typeof FB!=="undefined"&&FB)return "server";if(!HOSTED)return "claude";return "library";}
   function astLinks(d){var L=lawLinks(d.cite||"");if(d.url&&/^https:\/\//.test(d.url))L.unshift({title:d.kind==="State rule"||d.kind==="International regime"?"Official source":"Source",url:d.url});return L.filter(function(l){return /^https:\/\//.test(l.url)}).slice(0,4);}
   function astLibrary(q,n){return rlSearch(q).slice(0,n||6).map(function(o){var d=o.d;return {kind:d.kind,title:d.title,text:String(d.text||"").slice(0,700),cite:d.cite||"",links:astLinks(d),mine:!!d.mine};});}
@@ -4035,6 +4070,49 @@ nav{background:var(--navy)!important;border-bottom:0!important}
       if(x.relief)B.push({t:"p",head:"If it can't be fixed in time",text:x.relief.t+" ("+x.relief.c+")"});if(x.cite)B.push({t:"p",text:"Authority: "+x.cite});});
     else B.push({t:"p",text:"No issues: every test that could be run passes."});
     return B;}
+  // ---------- Advisor dashboard ----------
+  function advArc(cx,cy,r,a0,a1){var x0=cx+r*Math.sin(a0),y0=cy-r*Math.cos(a0),x1=cx+r*Math.sin(a1),y1=cy-r*Math.cos(a1);return "M"+cx+" "+cy+"L"+x0.toFixed(2)+" "+y0.toFixed(2)+"A"+r+" "+r+" 0 "+(a1-a0>Math.PI?1:0)+" 1 "+x1.toFixed(2)+" "+y1.toFixed(2)+"Z";}
+  function advPie(parts,size,c1,c2,label){var tot=parts.reduce(function(s,p){return s+Math.max(0,p.v)},0),cx=size/2,r=size/2-1,h='<svg viewBox="0 0 '+size+' '+size+'" role="img" aria-label="'+esc(label)+'">';
+    if(!tot)h+='<circle cx="'+cx+'" cy="'+cx+'" r="'+(r-1)+'" fill="none" stroke="var(--rowline)" stroke-width="'+(size*0.16)+'"/>';
+    else{var a=0;parts.forEach(function(p){if(p.v<=0)return;var f=p.v/tot,a1=a+f*2*Math.PI,tip=p.l+": "+(p.fmt||p.v)+" ("+(f*100).toFixed(1)+"%)";
+      h+=(f>=0.9999?'<circle cx="'+cx+'" cy="'+cx+'" r="'+r+'" fill="'+p.c+'" data-tip="'+esc(tip)+'"/>':'<path d="'+advArc(cx,cx,r,a,a1)+'" fill="'+p.c+'" stroke="var(--surface)" stroke-width="2" stroke-linejoin="round" data-tip="'+esc(tip)+'"/>');a=a1;});}
+    h+='<circle cx="'+cx+'" cy="'+cx+'" r="'+(r*0.6)+'" fill="var(--surface)" pointer-events="none"/>';
+    if(c1)h+='<text x="'+cx+'" y="'+(cx+(c2?2:7))+'" text-anchor="middle" class="advctr1"'+(size<80?' style="font-size:13px"':'')+'>'+esc(c1)+'</text>';
+    if(c2)h+='<text x="'+cx+'" y="'+(cx+17)+'" text-anchor="middle" class="advctr2">'+esc(c2)+'</text>';
+    return h+'</svg>';}
+  function advLegend(parts){var tot=parts.reduce(function(s,p){return s+Math.max(0,p.v)},0);
+    return '<ul class="advleg">'+parts.map(function(p){return '<li><i style="background:'+p.c+'"></i><span>'+(p.ico?'<span class="stico" aria-hidden="true">'+p.ico+'</span>':'')+esc(p.l)+(p.sub?'<small>'+esc(p.sub)+'</small>':'')+'</span><em>'+esc(String(p.fmt!=null?p.fmt:p.v))+(tot?' · '+Math.round(Math.max(0,p.v)/tot*100)+'%':'')+'</em></li>'}).join("")+'</ul>';}
+  function advPct(a,b){return b?(a/b*100).toFixed(1)+"%":"—";}
+  function advRender(){var el=$("advBody");if(!el||!PROFILE)return;var M=sumModel(),C=LAST_CTX||{},T=LAST_TESTS||[],pc={pass:"p-pass",warn:"p-warn",fail:"p-fail",na:"p-na"};
+    var h='<div class="adv-root"><div class="verdict '+M.verdict.cls+'"><div class="sumv"><span class="big">'+esc(M.verdict.big)+'</span><span>'+esc(M.verdict.sub)+' · '+esc(pidLabel(curPid()))+'</span></div></div>';
+    h+='<div class="panel advkpis"><div><span>Tests passed</span><b style="color:var(--pass)">'+M.cnt.pass+'<small style="font-size:14px;color:var(--muted);font-weight:500"> of '+M.tested+'</small></b></div><div><span>To review</span><b style="color:'+(M.cnt.warn?"var(--warn)":"var(--fg)")+'">'+M.cnt.warn+'</b></div><div><span>Failed</span><b style="color:'+(M.cnt.fail?"var(--fail)":"var(--fg)")+'">'+M.cnt.fail+'</b></div><div><span>Review suggestions</span><b>'+M.issues.length+'</b></div>'+(M.PR&&M.PR.rows.length?'<div><span>Gain exposed to 100% tax</span><b style="color:'+(M.PR.exposure>0?"var(--fail)":"var(--fg)")+'">'+money(M.PR.exposure)+'</b></div>':'')+'</div>';
+    var st=[{l:"Pass",v:M.cnt.pass,c:"var(--st-good)",ico:"✓"},{l:"Review",v:M.cnt.warn,c:"var(--st-warn)",ico:"!"},{l:"Fail",v:M.cnt.fail,c:"var(--st-bad)",ico:"✕"},{l:"Not applicable or not entered",v:M.cnt.na||0,c:"var(--st-na)",ico:"–"}];
+    var gi=C.gi||0,inc=[{l:"75% qualifying income",sub:"Rents, mortgage interest, real estate gains",v:C.q75||0,c:"var(--pie1)"},{l:"95%-only income",sub:"Dividends and other interest",v:C.q95||0,c:"var(--pie2)"},{l:"Non-qualifying income",sub:"Services, fees and other",v:C.nq||0,c:"var(--pie3)"}];
+    inc.forEach(function(p){p.fmt=money(p.v)});
+    var ta=C.ta||0,oth=Math.max(0,ta-(C.qa||0)-(C.trsA||0)-(C.secA||0)),ast=[{l:"Real estate assets, cash and government securities",v:C.qa||0,c:"var(--pie1)"},{l:"TRS securities",v:C.trsA||0,c:"var(--pie2)"},{l:"Other securities",v:C.secA||0,c:"var(--pie3)"},{l:"Other assets",v:oth,c:"var(--pie4)"}];
+    ast.forEach(function(p){p.fmt=money(p.v)});
+    h+='<div class="advpies">';
+    h+='<div class="panel advpie"><h3>REIT test results</h3><div class="advpiebody">'+advPie(st,150,String(M.cnt.pass),"of "+M.tested+" pass","REIT test results: "+M.cnt.pass+" pass, "+M.cnt.warn+" review, "+M.cnt.fail+" fail")+advLegend(st)+'</div><p class="advnote">All federal tests in the REIT testing tab.</p></div>';
+    h+='<div class="panel advpie"><h3>Gross income mix</h3><div class="advpiebody">'+advPie(inc,150,gi?advPct(C.q75||0,gi):"—",gi?"75% qualifying":"no income yet","Gross income mix")+advLegend(inc)+'</div><p class="advnote">75% test: '+advPct(C.q75||0,gi)+' (needs 75%). 95% test: '+advPct((C.q75||0)+(C.q95||0),gi)+' (needs 95%). Year to date.</p></div>';
+    h+='<div class="panel advpie"><h3>Asset mix at quarter end</h3><div class="advpiebody">'+advPie(ast,150,ta?advPct(C.qa||0,ta):"—",ta?"qualifying":"no assets yet","Asset mix at quarter end")+advLegend(ast)+'</div><p class="advnote">75% asset test: '+advPct(C.qa||0,ta)+' (needs 75%). TRS securities: '+advPct(C.trsA||0,ta)+' (limit '+(C.trsLim||20)+'%). All securities: '+advPct((C.trsA||0)+(C.secA||0),ta)+' (limit 25%).</p></div>';
+    h+='</div>';
+    h+='<div class="panel" style="margin-bottom:16px"><h3>Results by test area</h3><div class="advareas">'+SUM_AREAS.map(function(a){var rs=T.filter(function(r){return a[2].indexOf(r.name)>=0});if(!rs.length)return "";var c={pass:0,warn:0,fail:0,na:0};rs.forEach(function(r){c[r.status]=(c[r.status]||0)+1});
+      var p=[{l:"Pass",v:c.pass,c:"var(--st-good)"},{l:"Review",v:c.warn,c:"var(--st-warn)"},{l:"Fail",v:c.fail,c:"var(--st-bad)"},{l:"Not applicable",v:c.na,c:"var(--st-na)"}],run=c.pass+c.warn+c.fail;
+      return '<a class="advarea" href="#checker" style="text-decoration:none;color:inherit">'+advPie(p,56,run?c.pass+"/"+run:"–","",a[1]+": "+c.pass+" pass, "+c.warn+" review, "+c.fail+" fail")+'<div><b>'+esc(a[1])+'</b><span>'+[c.pass?c.pass+" pass":"",c.warn?c.warn+" review":"",c.fail?c.fail+" fail":"",c.na?c.na+" n/a":""].filter(Boolean).join(" · ")+'</span></div></a>';}).join("")+'</div></div>';
+    h+='<div class="panel"><h3>Review suggestions</h3>';
+    if(M.issues.length){h+='<div class="advsug">'+M.issues.map(function(x){return '<div class="item"><span class="pill '+(x.sev==="fail"?"p-fail":"p-warn")+'">'+(x.sev==="fail"?"✕ Fail":"! Review")+'</span><div><h4>'+esc(x.title)+'</h4><div class="meta">'+esc(x.area)+(x.cite?' · '+esc(x.cite):'')+'</div>'+(x.gap?'<p style="margin-top:4px"><b>Gap:</b> '+esc(x.gap)+'</p>':'')+
+      (x.steps&&x.steps.length?'<ol>'+x.steps.slice(0,2).map(function(s){return '<li>'+esc(s)+'</li>'}).join("")+'</ol>':'')+(x.link?'<p style="margin-top:4px"><a href="'+esc(x.link)+'">'+esc(x.linkText)+'</a> · <a href="#summary">Full remediation in Results summary</a></p>':'')+'</div></div>';}).join("")+'</div>';}
+    else h+='<p style="margin:0">No review items. Every test that could be run passes, and nothing in the questionnaire, prohibited transactions or structure needs action.</p>';
+    var near=T.filter(function(r){return r.status==="pass"&&/(\d+(\.\d+)?)%/.test(strip(r.val))}).map(function(r){var v=parseFloat(strip(r.val)),m=strip(r.desc).match(/(\d+(?:\.\d+)?)%/);if(!m)return null;var lim=parseFloat(m[1]),gap=/limit|no more|at most|≤|max/i.test(strip(r.desc))?lim-v:v-lim;return gap>=0&&gap<3?{r:r,gap:gap}:null}).filter(Boolean);
+    if(near.length)h+='<p class="advnote" style="margin-top:12px"><b>Close to a limit:</b> '+near.map(function(n){return esc(n.r.name)+" ("+n.gap.toFixed(1)+" points of headroom)"}).join("; ")+'. Watch these at the next quarter end.</p>';
+    h+='</div><p class="why" style="margin-top:14px">A screening analysis based on the information entered, not a formal tax opinion.</p><div class="advtip" hidden></div></div>';
+    el.innerHTML=h;}
+  (function(){var el=$("advBody");if(!el)return;
+    window.addEventListener("hashchange",function(){if(location.hash==="#advdash")advRender();});
+    if(location.hash==="#advdash")setTimeout(advRender,0);
+    el.addEventListener("mousemove",function(e){var t=e.target.closest&&e.target.closest("[data-tip]"),tip=el.querySelector(".advtip"),root=el.querySelector(".adv-root");if(!tip||!root)return;if(!t){tip.hidden=true;return;}
+      var rb=root.getBoundingClientRect();tip.textContent=t.getAttribute("data-tip");tip.hidden=false;var x=e.clientX-rb.left+12,y=e.clientY-rb.top+12;if(x+tip.offsetWidth>rb.width)x=e.clientX-rb.left-tip.offsetWidth-12;tip.style.left=x+"px";tip.style.top=y+"px";});
+    el.addEventListener("mouseleave",function(){var tip=el.querySelector(".advtip");if(tip)tip.hidden=true;});})();
   var SUM_SCOPE=[["cover","summary"],"Executive summary of REIT test results","executive-summary"];
   (function(){if(!$("sumBody"))return;
     window.addEventListener("hashchange",function(){if(location.hash==="#summary")sumRender();});
