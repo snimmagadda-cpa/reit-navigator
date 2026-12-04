@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-03",
-   "nextCheck": "2026-12-04"
+   "lastChecked": "2026-12-04",
+   "nextCheck": "2026-12-05"
   }
  },
  "federal": {
@@ -2393,7 +2393,7 @@
    "distribution": "China has no REIT tax regime that removes entity-level tax. Public REITs are closed-end securities investment funds that hold property through an asset-backed securities plan and a project company; the project company pays enterprise income tax on its profits. CSRC rules require distribution of at least 90% of annual distributable profit (reported in 2020 adviser summaries).",
    "filingsVerified": false,
    "lastVerified": "2026-11-12",
-   "leverage": "The 2020 draft capped borrowing at 20% of asset value; the final Guidelines relaxed borrowing and allow loans for acquisitions. The current limit was not confirmed in this run.",
+   "leverage": "Under the final CSRC infrastructure REIT Guidelines (7 Aug 2020), existing project borrowings may stay in place only if used for operations, maintenance or acquisitions and the REIT's total assets do not exceed 140% of its net assets; post-IPO acquisition loans may not exceed 20% of net assets. Whether the commercial real estate pilot applies different limits was not confirmed.",
    "localFilings": [
     {
      "form": "Enterprise income tax return",
@@ -2571,7 +2571,7 @@
    ],
    "order": 12,
    "ownership": "Trust registered with SEBI whose units are offered only by public issue and listed: REIT assets of at least ₹500 crore, an offer of at least ₹250 crore, at least 200 unitholders besides the sponsor group, no outside investor above 25% in the offer, and minimum public holding rules (Reg. 14).",
-   "recent": "Taxation and Other Laws (Amendment) Act, 2026 (assent 18 Aug 2026, generally effective 1 Apr 2026): unitholders' dividends are exempt whether or not the SPV chose the concessional tax regime, while the surcharge on such SPVs rises from 10% to 25%.",
+   "recent": "Taxation and Other Laws (Amendment) Act, 2026 (assent 18 Aug 2026, generally effective 1 Apr 2026): unitholders' dividends are exempt whether or not the SPV chose the concessional tax regime, while the surcharge on such SPVs rises from 10% to 25%. CBDT Notification 157/2026 (Gazette 30 Nov 2026): for tax year 2026-27, no TDS under section 393(1) on dividends a business trust passes to unitholders from an SPV that has exercised the section 200 option; interest and rent components are unaffected.",
    "regime": "InvIT / REIT (SEBI)",
    "sourceName": "SEBI (Real Estate Investment Trusts) Regulations, 2014, amended to 15 Oct 2026; Income Tax Department note on Form 76",
    "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792669152772.pdf",
@@ -3223,6 +3223,16 @@
    "status": "ruling",
    "summary": "The IRS gave a REIT 60 days to file a late election to be an electing real property trade or business under §163(j)(7)(B), after its adviser left the election off a return even though later returns used the required alternative depreciation. The ruling does not decide whether the REIT qualifies as an electing real property business and binds only the taxpayer.",
    "title": "PLR 202648003: 9100 relief for a REIT's missed §163(j) real property trade or business election"
+  },
+  "2026-11-30-in-tds-dividend-waiver": {
+   "date": "2026-11-30",
+   "effective": "From Gazette publication on 30 Nov 2026; applies for tax year 2026-27",
+   "jurisdiction": "India",
+   "sourceName": "Taxguru, Notification 157/2026: REIT and InvIT dividend TDS for tax year 2026-27",
+   "sourceUrl": "https://taxguru.in/income-tax/notification-157-2026-reit-invit-dividend-tds-controls-tax-year-2026-27.html",
+   "status": "enacted",
+   "summary": "CBDT Notification 157/2026 (S.O. 6485(E)), issued under section 400(1) of the Income-tax Act, 2025, says business trusts need not withhold tax under section 393(1) on dividends passed to unitholders when the dividend comes from an SPV that has opted for the section 200 tax regime. Interest, rent and other distribution components are not covered and keep their existing withholding.",
+   "title": "No TDS on eligible REIT and InvIT dividends for tax year 2026-27"
   }
  },
  "reviews": {
@@ -3921,6 +3931,31 @@
     "Alaska: REIT combined-group rule and Forms 6000, 6220 and 6230 match the 2023 Form 6000 instructions; 2025 instructions could not be retrieved, so flags stay false",
     "China: commercial real estate REIT pilot (CSRC, Dec 31, 2025) and first four approvals (Apr 24, 2026) recorded; leverage limit still unconfirmed, so it stays unverified",
     "Mexico and Switzerland: LISR art. 188 confirms the FIBRA trustee files informational returns on distributions and withholding, and ESTV pages still do not name the real estate fund withholding form; filing lists stay unverified"
+   ]
+  },
+  "2026-12-04": {
+   "added": [],
+   "attention": [
+    "India: unitholder dividend withholding is off only where the SPV exercised the section 200 option; confirm SPV-level evidence before skipping TDS, and keep withholding on interest and rent components.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: confirm the 2026 corporate rate when the 2026 K-120 is published (KDOR 3.5% + 3% surtax vs Tax Foundation 4%/7%).",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository is not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "India: CBDT Notification 157/2026 (S.O. 6485(E), Gazette Nov 30, 2026) — no TDS on dividends business trusts pass through from section 200 SPVs, tax year 2026-27 (Taxguru)"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-04",
+   "summary": "Checked federal (IRS written determinations, notices and REIT legislation), state (rate, captive REIT and conformity news) and international (EPRA, adviser and government updates) sources since Dec 3. One new change: India's CBDT Notification 157/2026 removes TDS on eligible REIT and InvIT dividends for tax year 2026-27; no new U.S. federal or state REIT rule changes found.",
+   "title": "Daily rule review",
+   "verified": [
+    "China: final CSRC infrastructure REIT Guidelines (Aug 7, 2020) leverage limits added (total assets up to 140% of net assets; acquisition loans up to 20% of net assets); commercial REIT pilot limits still unconfirmed, so it stays unverified",
+    "Kansas: KDOR 2026 legislative changes summary lists no corporate rate change and no REIT changes; 2026 K-120 still unpublished, so the 3.5% + 3% vs 4%/7% conflict remains and the flag stays false",
+    "Nebraska: Reg. ch. 24 does not mention REITs or the dividends-paid deduction; REIT treatment still rests on silence, flag stays false",
+    "South Carolina: 2025 SC1120 instructions confirm REITs file SC1120 and trust-form REITs are exempt from the license fee, but say nothing on the dividends-paid deduction; flag stays false",
+    "Vermont and Montana: no statute or department guidance addressing REITs found; flags stay false"
    ]
   }
  }
