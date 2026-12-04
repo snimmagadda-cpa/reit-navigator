@@ -505,6 +505,9 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   body>.wrap,main.wrap{max-width:1240px;padding-left:40px;padding-right:40px}
 }
 @media print{body{padding-left:0!important}}
+.tabsep{display:none}
+@media (min-width:1000px){.tabsep{display:block;margin:14px 24px 6px;padding-top:12px;border-top:1px solid #22385A;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8FA0B8}}
+.client-view .tabsep{display:none!important}
 </style>
 </head>
 <body>
@@ -532,20 +535,21 @@ nav{background:var(--navy)!important;border-bottom:0!important}
 </div>
 <nav><div class="wrap"><div class="tabs" role="tablist">
   <a href="#dashboard" data-view="dashboard" style="--sec:var(--c-dashboard)">Client dashboard</a>
-  <a href="#consider" data-view="consider" style="--sec:var(--c-consider)">Entity tax considerations</a>
   <a href="#structure" data-view="structure" style="--sec:var(--c-structure)">REIT structure evaluation</a>
-  <a href="#proposed" data-view="proposed" style="--sec:var(--c-proposed)">Proposed REIT structure</a>
-  <a href="#questionnaire" data-view="questionnaire" style="--sec:var(--c-qn)">Questionnaire</a>
-  <a href="#rules" data-view="rules" style="--sec:var(--c-rules)">Tax rules</a>
-  <a href="#filings" data-view="filings" style="--sec:var(--c-filings)">Tax filings</a>
-  <a href="#checker" data-view="checker" style="--sec:var(--c-checker)">Federal checker</a>
-  <a href="#ptx" data-view="ptx" style="--sec:var(--c-ptx)">Prohibited transactions</a>
   <a href="#tb" data-view="tb" style="--sec:var(--c-tb)">Trial balance</a>
+  <a href="#questionnaire" data-view="questionnaire" style="--sec:var(--c-qn)">Questionnaire</a>
+  <span class="tabsep staffonly" aria-hidden="true">Advisor tools</span>
+  <a href="#checker" data-view="checker" style="--sec:var(--c-checker)">REIT testing</a>
+  <a href="#ptx" data-view="ptx" style="--sec:var(--c-ptx)">Prohibited transactions</a>
+  <a href="#filings" data-view="filings" style="--sec:var(--c-filings)">Tax filings</a>
+  <a href="#rules" data-view="rules" style="--sec:var(--c-rules)">Tax rules</a>
+  <a href="#updates" data-view="updates" style="--sec:var(--c-updates)">Rule updates</a>
   <a href="#states" data-view="states" style="--sec:var(--c-states)">State rules</a>
   <a href="#global" data-view="global" style="--sec:var(--c-global)">International regimes</a>
-  <a href="#updates" data-view="updates" style="--sec:var(--c-updates)">Rule updates</a>
   <a href="#summary" data-view="summary" style="--sec:var(--c-summary)">Results summary</a>
   <a href="#report" data-view="report" style="--sec:var(--c-report)">Reports</a>
+  <a href="#consider" data-view="consider" style="--sec:var(--c-consider)">Entity tax considerations</a>
+  <a href="#proposed" data-view="proposed" style="--sec:var(--c-proposed)">Proposed REIT structure</a>
   <a href="#admin" data-view="admin" style="--sec:var(--c-admin)" id="navAdmin" hidden>Admin<span class="navcount" id="navReqCount"></span></a>
 </div></div></nav>
 
@@ -653,7 +657,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   </section>
   <section class="view" id="v-questionnaire" style="--sec:var(--c-qn)" hidden>
     <h2>Client questionnaire</h2>
-    <p class="lead">Questions built from the trial balance, account by account, and from the client profile. Each answer is tied to the REIT rules. Answers to the fact-check questions also update the federal checker. Unanswered questions and answers that need action stay on the open points list.</p>
+    <p class="lead">Questions built from the trial balance, account by account, and from the client profile. Each answer is tied to the REIT rules. Answers to the fact-check questions also update the REIT testing tab. Unanswered questions and answers that need action stay on the open points list.</p>
     <div class="panel" style="margin-bottom:16px"><div class="chips" id="qnChips"></div>
       <div class="orgbar" id="qnTools" style="margin-top:12px"><span class="segbtn" role="group" aria-label="Show" style="margin-left:0"><button type="button" data-qfilter="all">All</button><button type="button" data-qfilter="open">Open points</button><button type="button" data-qfilter="done">Answered</button><button type="button" data-qfilter="carry">To confirm</button></span>
         <button type="button" class="primary" id="qnConfirmAll" hidden>Confirm all carried answers</button>
@@ -679,7 +683,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   <!-- TAX FILINGS -->
   <section class="view" id="v-filings" style="--sec:var(--c-filings)" hidden>
     <h2>Tax filings</h2>
-    <p class="lead">Returns, information returns and payments for the entity on the client dashboard, with due dates from its tax year. The list changes as you update the dashboard or the federal checker.</p>
+    <p class="lead">Returns, information returns and payments for the entity on the client dashboard, with due dates from its tax year. The list changes as you update the dashboard or the REIT testing tab.</p>
     <div class="panel" style="margin-bottom:16px" id="filSummary"></div>
     <div class="toolbar"><select id="filF" aria-label="Filter filings" style="width:auto"><option value="">All jurisdictions</option><option value="Federal">Federal</option><option value="State">States</option><option value="Intl">Other countries</option></select></div>
     <div id="filingsBody"></div>
@@ -687,7 +691,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
 
   <!-- FEDERAL CHECKER -->
   <section class="view" id="v-checker" style="--sec:var(--c-checker)" hidden>
-    <h2>Federal qualification checker</h2>
+    <h2>REIT testing</h2>
     <p class="lead">Enter figures for one taxable year. Tests run under IRC §§856–857. Income tests are annual, asset tests apply at each quarter end, and the ownership tests do not apply in the first REIT year.</p>
     <div class="sample"><span id="sampleNote">Showing an example entity. Replace the figures with your client's.</span><span style="display:flex;gap:8px"><button type="button" id="btnSample">Load example</button><button type="button" id="btnClear">Clear figures</button></span></div>
     <div class="checker">
@@ -817,7 +821,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   <!-- TRIAL BALANCE -->
   <section class="view" id="v-tb" style="--sec:var(--c-tb)" hidden>
     <h2>Trial balance import</h2>
-    <p class="lead">Import one or more trial balances as CSV or Excel, for example one per property or sector. Each account is matched to a line item in the federal checker by its name and number. Review the matches, change any that are wrong, then apply them to the checker.</p>
+    <p class="lead">Import one or more trial balances as CSV or Excel, for example one per property or sector. Each account is matched to a line item in the REIT testing tab by its name and number. Review the matches, change any that are wrong, then apply them to the checker.</p>
     <div class="panel" style="margin-bottom:16px">
       <div class="tbbar">
         <label class="filebtn" for="tbFile">Import trial balances<input type="file" id="tbFile" multiple accept=".csv,.xlsx,.xls,text/csv"></label>
@@ -1710,8 +1714,8 @@ nav{background:var(--navy)!important;border-bottom:0!important}
       add("Federal","5452","Corporate Report of Nondividend Distributions",money(ndv.amount)+" paid in excess of current and accumulated E&P","Attach to Form 1120-REIT for the year of the distributions");
       add("Federal","8937","Report of Organizational Actions Affecting Basis of Securities","Required because a return-of-capital (nontaxable) distribution is an organizational action that affects the basis of the shares. Not required for amounts reported as dividends on Form 1099-DIV, or if every holder is an exempt recipient. §6045B; Treas. Reg. §1.6045B-1","File with the IRS on or before the 45th day after the organizational action or, if earlier, January 15 of the year after the calendar year of the action. Furnish a copy (or a written statement with the same information) to each holder of record, or its nominee, by January 15 of that following year. Instead of both, the REIT may post the signed form on its primary public website by the due date and keep it there for 10 years.");}
     else if(!ndv.known){
-      add("Federal","5452","Corporate Report of Nondividend Distributions","Only if distributions exceed E&P. Enter E&P in the federal checker to confirm","Attach to Form 1120-REIT");
-      add("Federal","8937","Report of Organizational Actions Affecting Basis of Securities","Required only if an organizational action affects the basis of the shares, such as a return-of-capital (nontaxable) distribution. Enter E&P in the federal checker to confirm. §6045B","File with the IRS on or before the 45th day after the organizational action or, if earlier, January 15 of the year after the calendar year of the action. Furnish a copy (or a written statement with the same information) to each holder of record, or its nominee, by January 15 of that following year. Instead of both, the REIT may post the signed form on its primary public website by the due date and keep it there for 10 years.");}
+      add("Federal","5452","Corporate Report of Nondividend Distributions","Only if distributions exceed E&P. Enter E&P in the REIT testing tab to confirm","Attach to Form 1120-REIT");
+      add("Federal","8937","Report of Organizational Actions Affecting Basis of Securities","Required only if an organizational action affects the basis of the shares, such as a return-of-capital (nontaxable) distribution. Enter E&P in the REIT testing tab to confirm. §6045B","File with the IRS on or before the 45th day after the organizational action or, if earlier, January 15 of the year after the calendar year of the action. Furnish a copy (or a written statement with the same information) to each holder of record, or its nominee, by January 15 of that following year. Instead of both, the REIT may post the signed form on its primary public website by the due date and keep it there for 10 years.");}
     var abroad=cc.filter(function(c){var f=PROFILE.countries[c];return f.presence||f.office||f.payroll||f.property});
     if(abroad.length)add("Federal","FinCEN 114 (FBAR)","Report of foreign bank and financial accounts","If foreign accounts exceed $10,000 in aggregate","Apr 15, automatic extension to Oct 15");
     cc.forEach(function(c){var v=PROFILE.countries[c].via, n=CNAME[c];
@@ -1751,7 +1755,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     }).join("");
 
     // Federal summary
-    var fed=['<li><b>'+esc(typeLabel(PROFILE))+'.</b> The federal checker shows the line items for this type.</li>','<li>All federal tests apply'+(PROFILE.first?', except the 100-shareholder and 5/50 tests in this first REIT year':'')+'. <a href="#checker">Run the federal checker</a>.</li>',
+    var fed=['<li><b>'+esc(typeLabel(PROFILE))+'.</b> The REIT testing tab shows the line items for this type.</li>','<li>All federal tests apply'+(PROFILE.first?', except the 100-shareholder and 5/50 tests in this first REIT year':'')+'. <a href="#checker">Run the REIT testing tab</a>.</li>',
       '<li>TRS securities limit for years beginning in '+esc(PROFILE.year)+': <b>'+trsLimitFor(PROFILE.year)+'%</b> of total assets'+(trs?' ('+trs+' TRS'+(trs>1?'s':'')+')':'')+'.</li>',
       '<li>'+(cap?'Likely a <b>captive REIT</b>: not publicly traded and more than 50% owned by one corporation. Several states deny the dividends-paid deduction to captive REITs.':'Not a captive REIT on the facts entered.')+'</li>'];
     if(PROFILE.final){var fwhy={liq:"complete liquidation",merge:"merger or acquisition",revoke:"ending the REIT election"}[PROFILE.finalWhy||"liq"],fe=finalEndDate();
@@ -1916,7 +1920,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     return '<h4 class="rh">By property sector'+(secs.length>1?' <span class="tag t-acc">Diversified REIT</span>':'')+'</h4><div class="tbwrap"><table class="ftable"><thead><tr><th>Sector</th><th class="n">Trial balances</th><th class="n">Gross income</th><th class="n">Share</th><th class="n">Assets</th><th class="n">Share</th></tr></thead><tbody>'+
       keys.map(function(k){var b=by[k];return '<tr><td>'+esc(k==="diversified"?"Mixed or not specific":sectorName(k))+'</td><td class="n">'+b.n+'</td><td class="n">'+money(b.inc)+'</td><td class="n">'+pct(b.inc,ti)+'</td><td class="n">'+money(b.ast)+'</td><td class="n">'+pct(b.ast,ta)+'</td></tr>'}).join("")+
       '<tr class="tot"><td>Total, REIT share</td><td class="n">'+tbSets().length+'</td><td class="n">'+money(ti)+'</td><td class="n"></td><td class="n">'+money(ta)+'</td><td class="n"></td></tr></tbody></table></div>'+
-      (secs.length>1?'<p class="why" style="margin:8px 0 0">The trial balances cover '+secs.length+' sectors, so the REIT is tested as a diversified REIT: the federal checker shows the line items and fact checks for '+esc(secs.map(sectorName).join(", "))+', and the tax rules and filings include each sector. The income and asset tests apply to the REIT as a whole, not sector by sector.</p>':'')+
+      (secs.length>1?'<p class="why" style="margin:8px 0 0">The trial balances cover '+secs.length+' sectors, so the REIT is tested as a diversified REIT: the REIT testing tab shows the line items and fact checks for '+esc(secs.map(sectorName).join(", "))+', and the tax rules and filings include each sector. The income and asset tests apply to the REIT as a whole, not sector by sector.</p>':'')+
       (notes.length?'<ul class="plist" style="margin-top:8px">'+notes.map(function(k){var n=TB_SECTOR_NOTES[k];return '<li><b>'+esc(n[0])+':</b> '+esc(n[1])+' <span class="cite">'+esc(n[2])+'</span></li>'}).join("")+'</ul>':'');}
   function renderTBSets(){var el=$("tbSets");if(!el)return;var S=tbSets();if(!TB.length||!S.length){el.innerHTML="";return;}var stats=tbSetStats();
     el.innerHTML='<div class="panel" style="margin-bottom:16px"><h3>Trial balances <span class="cite">'+S.length+'</span></h3><div class="tbwrap"><table class="tbt tbsets"><thead><tr><th>Name</th><th>Property sector</th><th>REIT share %</th><th>File</th><th class="n">Accounts</th><th>Balanced</th><th class="n">Gross income</th><th class="n">Assets</th><th></th></tr></thead><tbody>'+
@@ -1996,7 +2000,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     allItems().forEach(function(it){var v=x.t[it.id]||0;$(it.id).value=v?String(Math.round(v)):"";if(it.kind==="inc")inc+=v;});
     var ti=Math.round(inc-(x.t.exp||0));$("d_ti").value=ti>0?String(ti):"0";$("d_paid").value=x.t.div?String(Math.round(x.t.div)):"";["d_cal","d_cep","d_aep"].forEach(function(id){$(id).value=""});
     figuresAreExample=false;$("sampleNote").textContent="Figures applied from the imported trial balance"+(tbSets().length>1?"s ("+tbSets().length+", combined at the REIT's share)":"")+". REIT taxable income is a book-based estimate; replace it with the tax figure when available, and enter calendar-year distributions and E&P, which a trial balance does not show.";
-    run();changed(true);$("tbNote").textContent="Applied. Open the federal checker to see the results.";});
+    run();changed(true);$("tbNote").textContent="Applied. Open the REIT testing tab to see the results.";});
 
   // State estimates were removed; these stay as no-ops for older callers
   var LAST_EST=[];function renderEstimates(){}function computeEstimates(){}
@@ -2201,7 +2205,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   // Treasury regulations, state revenue departments). claude.ai page: Claude answers from this page's rule library,
   // whose entries link to those official sources. Self-hosted copy and demo: rule-library search with official links.
   var AST={msgs:[],busy:false,ctl:null};
-  var AST_TABS={dashboard:"Client dashboard",consider:"Entity tax considerations",structure:"REIT structure evaluation",proposed:"Proposed REIT structure",questionnaire:"Questionnaire",rules:"Tax rules",filings:"Tax filings",checker:"Federal checker",ptx:"Prohibited transactions",tb:"Trial balance",summary:"Results summary",staterules:"State rules",intl:"International regimes",log:"Rule updates",report:"Reports"};
+  var AST_TABS={dashboard:"Client dashboard",consider:"Entity tax considerations",structure:"REIT structure evaluation",proposed:"Proposed REIT structure",questionnaire:"Questionnaire",rules:"Tax rules",filings:"Tax filings",checker:"REIT testing",ptx:"Prohibited transactions",tb:"Trial balance",summary:"Results summary",staterules:"State rules",intl:"International regimes",log:"Rule updates",report:"Reports"};
   function astMode(){if(typeof FB!=="undefined"&&FB)return "server";if(!HOSTED)return "claude";return "library";}
   function astLinks(d){var L=lawLinks(d.cite||"");if(d.url&&/^https:\/\//.test(d.url))L.unshift({title:d.kind==="State rule"||d.kind==="International regime"?"Official source":"Source",url:d.url});return L.filter(function(l){return /^https:\/\//.test(l.url)}).slice(0,4);}
   function astLibrary(q,n){return rlSearch(q).slice(0,n||6).map(function(o){var d=o.d;return {kind:d.kind,title:d.title,text:String(d.text||"").slice(0,700),cite:d.cite||"",links:astLinks(d),mine:!!d.mine};});}
@@ -2273,7 +2277,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   // ---------- Client-specific part of the Tax rules tab ----------
   function clientFacts(){var P=PROFILE,R=[],cap=isCaptive(),nd=nondiv();
     var add=function(t,txt,cite){R.push({t:t,txt:txt,cite:cite})};
-    add(typeLabel(P),"The rules by REIT type below are filtered for this type. Line items in the federal checker match it.","");
+    add(typeLabel(P),"The rules by REIT type below are filtered for this type. Line items in the REIT testing tab match it.","");
     if(P.first)add("First REIT year","The 100-shareholder and 5/50 tests do not apply in the first REIT taxable year.","§856(h)(2)");
     if(P.final&&typeof RULE_LIB!=="undefined")RULE_LIB.filter(function(r){return r.t==="final"&&(!r.w||r.w.indexOf(P.finalWhy||"liq")>=0)}).forEach(function(r){add("Final REIT year: "+r.h,r.x,r.c);});
     if(P.kind==="private")add("Private REIT","Dividends must not be preferential (pro rata within each class, with no preference except as set by the shares' terms), or they are not deductible. Consent dividends can help meet the distribution requirement.","§562(c); §565");
@@ -2288,10 +2292,10 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     if(P.sec&&P.model!=="equity")add("Securitizations","A REMIC files Form 1066. A securitization that is a taxable mortgage pool creates excess inclusion income for shareholders, which tax-exempt and foreign holders cannot shelter.","§860D; §7701(i); §860E");
     if(Object.keys(P.countries).length)add("Foreign property","Rents from foreign real property qualify, and foreign real property is a real estate asset. Foreign income taxes are deductible but cannot be passed through to shareholders. Foreign currency gains on real estate are excluded from the income tests.","§856(c)(5)(B); §856(n)");
     computeCond();var cr=Object.keys(CONDRES).map(function(k){return CONDRES[k]});
-    if(cr.length)add("Income that depends on the facts",cr.map(function(r){return r.label+" "+money(r.amt)+": "+condTreatment(r).toLowerCase()+(r.level==="unclear"&&!r.pending?" (unclear: get advice)":"")+(r.its?", counted toward the 1% test":"")}).join("; ")+". See the fact checks in the federal checker.","§856(c)-(d); Rev. Rul. 2004-24");
+    if(cr.length)add("Income that depends on the facts",cr.map(function(r){return r.label+" "+money(r.amt)+": "+condTreatment(r).toLowerCase()+(r.level==="unclear"&&!r.pending?" (unclear: get advice)":"")+(r.its?", counted toward the 1% test":"")}).join("; ")+". See the fact checks in the REIT testing tab.","§856(c)-(d); Rev. Rul. 2004-24");
     if(nd.known&&nd.amount>0)add("Return of capital","Distributions exceed E&P by "+money(nd.amount)+". The excess reduces shareholders' basis; file Form 5452 with the return, and Form 8937 by the 45th day after the distribution or, if earlier, January 15 of the following year (or post it on the REIT's public website).","§301(c); §316; §6045B");
     var fails=LAST_TESTS.filter(function(r){return r.status==="fail"});
-    if(fails.length)add("Failing tests",fails.map(function(r){return r.name}).join(", ")+". See the federal checker for the reason and relief provisions.","");
+    if(fails.length)add("Failing tests",fails.map(function(r){return r.name}).join(", ")+". See the REIT testing tab for the reason and relief provisions.","");
     return R;}
   var REQ_TEST={"Organization":["Organizational requirements"],"100 shareholders":["100-shareholder test"],"5/50 test":["5/50 closely held test"],"75% income test":["75% gross income test"],"95% income test":["95% gross income test"],"75% asset test":["75% asset test"],"25% securities limit":["25% securities limit"],"TRS limit":["TRS securities limit"],"Single-issuer tests":["5% single-issuer test","10% vote and value tests"],"90% distribution":["90% distribution requirement","90% test using dividend portion only"],"4% excise tax":["4% excise tax exposure"]};
   function clientStatus(req){var names=REQ_TEST[req];
@@ -2299,7 +2303,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     var rs=LAST_TESTS.filter(function(r){return names.indexOf(r.name)>=0});if(!rs.length)return '<span class="why">—</span>';
     var worst=rs.filter(function(r){return r.status==="fail"})[0]||rs.filter(function(r){return r.status==="warn"})[0]||rs[0];
     var cls={pass:"t-conf",warn:"t-mod",fail:"t-strict",na:"t-pend"}[worst.status];
-    return '<button type="button" class="goto" data-goto="'+esc(worst.name)+'" title="Show this calculation in the federal checker"><span class="tag '+cls+'">'+esc(worst.label)+'</span> <span class="cite">'+esc(strip(worst.val))+'</span> <span class="gl">View calculation</span></button>';}
+    return '<button type="button" class="goto" data-goto="'+esc(worst.name)+'" title="Show this calculation in the REIT testing tab"><span class="tag '+cls+'">'+esc(worst.label)+'</span> <span class="cite">'+esc(strip(worst.val))+'</span> <span class="gl">View calculation</span></button>';}
 
   // ---------- Self-hosted mode (no claude.ai runtime) ----------
   // On your own website there is no window.claude: rule data comes from rules.json next to the page,
@@ -2695,7 +2699,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     if(is(a,"lev","inv"))R.watch.push({title:"Investor-level borrowing",text:"Tax-exempt investors that borrow to buy REIT shares have debt-financed income, which is unrelated business income. Keep debt below the REIT.",cite:"§514"});
     if(is(a,"lev","prop"))R.watch.push({title:"Business interest limit",text:"The REIT can elect out of the §163(j) limit as a real property trade or business, but must then use the slower alternative depreciation system.",cite:"§163(j)(7)(B); §168(g)"});
     if(a.states==="6")R.watch.push({title:"Many states",text:"The REIT and any operating partnership file in each state with property, but investors generally don't. Check captive REIT rules if one corporation owns more than half.",cite:"State REIT rules (State rules tab)"});
-    if(a.nqi==="high")R.watch.push({title:"Income tests",text:"Over 5% non-qualifying income fails the 95% test unless it moves to a TRS or a contractor. Use the fact checks in the federal checker.",cite:"§856(c)(2)"});
+    if(a.nqi==="high")R.watch.push({title:"Income tests",text:"Over 5% non-qualifying income fails the 95% test unless it moves to a TRS or a contractor. Use the fact checks in the REIT testing tab.",cite:"§856(c)(2)"});
     R.watch.push({title:"Recurring REIT compliance",text:"Quarterly asset tests, annual income tests, shareholder demand letters and the 90% distribution requirement apply every year.",cite:"§856(c); §857(a); Treas. Reg. §1.857-8"});
     // ---- Legal complications and how the structure answers them
     if(!listed)legal("100-shareholder test","With "+({one:"one investor",few:"fewer than 100 investors",many:"a private shareholder base"}[a.count]||"a small shareholder base")+", the REIT fails qualification from its second year.",pref?"A class of about 125 non-voting preferred shareholders, issued before the second REIT year and held for 335 days of each year.":"Keep 100 or more holders for 335 days of each year; monitor transfers.","§856(a)(5), (b), (h)(2)");
@@ -2866,7 +2870,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     PROFILE.captive=a.big==="gt50"&&a.bigtype==="corp"&&PROFILE.kind!=="listed";
     var R=evaluateStructure();if(R.flags.needTRS&&!(parseInt(PROFILE.trs,10)>0))PROFILE.trs="1";
     if(a.start==="new")PROFILE.first=true;
-    writeProfileFields();modelChanged();changed(true);saveProfile();$("stNote").textContent="Applied. The dashboard, federal checker, rules and filings now use these answers.";}
+    writeProfileFields();modelChanged();changed(true);saveProfile();$("stNote").textContent="Applied. The dashboard, REIT testing tab, rules and filings now use these answers.";}
   // ---------- Shareholder list (REIT structure): who owns the REIT; the percentages must total 100% ----------
   var SH_TYPES=BIG_TYPES.map(function(b){return [b[0],b[1]]}).concat([["other","Other or public shareholders (widely held)"]]);
   var SH_INV={};BIG_TYPES.forEach(function(b){if(b[2])SH_INV[b[0]]=b[2]});
@@ -3351,9 +3355,9 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   function qnGlobal(acc){var Q=[],has=function(f){return acc.some(function(x){return f(x.m,x.n,x.r)})};
     if(has(function(m){return m==="i_rent"||m==="cq_reimb"||m==="cq_pct"})){
       Q.push({id:"rentnp",grp:"rent",title:"Do any leases set rent based on a tenant's net income or profits?",why:"Rent based on net income or profits isn't rents from real property. Rent based on a fixed percentage of gross receipts is fine.",cite:"§856(d)(2)(A); Treas. Reg. §1.856-4(b)(3)",
-        opts:[["no","No","ok","The rent qualifies on this point.","§856(d)(2)(A)"],["yes","Yes, at least one lease","risk","That rent is non-qualifying for both tests. Enter it as rent based on net profits in the federal checker.","§856(d)(2)(A)"]]});
+        opts:[["no","No","ok","The rent qualifies on this point.","§856(d)(2)(A)"],["yes","Yes, at least one lease","risk","That rent is non-qualifying for both tests. Enter it as rent based on net profits in the REIT testing tab.","§856(d)(2)(A)"]]});
       Q.push({id:"rentrel",grp:"rent",title:"Does the REIT, or anyone owning 10% or more of the REIT, own 10% or more of any tenant?",why:"Rent from a related tenant isn't rents from real property, with exceptions for TRS tenants.",cite:"§856(d)(2)(B), §856(d)(8)",
-        opts:[["no","No","ok","The rent qualifies on this point.","§856(d)(2)(B)"],["trs","Yes: the tenant is a TRS","review","Rent from a TRS qualifies only under the limited-rental exception (at least 90% of the space leased to unrelated tenants at comparable rent) or for a qualified lodging or health care property run by an eligible independent contractor.","§856(d)(8)(A)-(B)"],["yes","Yes: another related tenant","risk","That rent is non-qualifying. Use the related-tenant fact check in the federal checker.","§856(d)(2)(B); §318"]]});
+        opts:[["no","No","ok","The rent qualifies on this point.","§856(d)(2)(B)"],["trs","Yes: the tenant is a TRS","review","Rent from a TRS qualifies only under the limited-rental exception (at least 90% of the space leased to unrelated tenants at comparable rent) or for a qualified lodging or health care property run by an eligible independent contractor.","§856(d)(8)(A)-(B)"],["yes","Yes: another related tenant","risk","That rent is non-qualifying. Use the related-tenant fact check in the REIT testing tab.","§856(d)(2)(B); §318"]]});
       Q.push({id:"rentsvc",grp:"rent",title:"Do the REIT's own staff provide services to tenants beyond what landlords of similar properties usually provide?",why:"Non-customary services must be provided by an independent contractor or a TRS. Otherwise the income from them is impermissible tenant service income.",cite:"§856(d)(2)(C), §856(d)(7)",
         opts:[["no","No: only customary services","ok","Customary services don't affect the rent.","§856(d)(1)(B)"],["ik","Yes, but through an independent contractor or a TRS","ok","Allowed. An independent contractor must be paid adequately and the REIT must earn no income from it.","§856(d)(7)(C)(i); §856(d)(3)"],["yes","Yes, by the REIT's own staff","risk","Impermissible tenant service income. If it exceeds 1% of a property's income, all rent from that property is non-qualifying.","§856(d)(7)(B)"]]});
       Q.push({id:"rentpp",grp:"rent",title:"Is personal property more than 15% of the total property value under any lease?",why:"Rent for personal property qualifies only when the personal property is 15% or less of the total under the lease.",cite:"§856(d)(1)(C)",
@@ -3390,7 +3394,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     ["trash","Trash collection (including valet trash for apartments)","named","Trash collection is named in the regulation. Door-to-door valet trash has been treated as customary for apartments where comparable communities offer it."],
     ["sec","Security: guards, watchmen, access control","named","Watchman or guard services are named in the regulation."],
     ["elev","Elevators, telephone answering, incidental storage space","named","Named in the regulation."],
-    ["park","Parking for tenants and their guests","named","Parking facilities are named in the regulation. Also answer the parking fact check in the federal checker; Rev. Rul. 2004-24 covers who may run it."],
+    ["park","Parking for tenants and their guests","named","Parking facilities are named in the regulation. Also answer the parking fact check in the REIT testing tab; Rev. Rul. 2004-24 covers who may run it."],
     ["amen","Pool, fitness center, clubhouse, business center or other shared amenities","named","Swimming facilities are named in the regulation; IRS rulings have accepted fitness centers, clubhouses and business centers where comparable properties offer them. Separately charged memberships need more care."],
     ["laundry","Laundry equipment (coin or card operated)","named","Laundry equipment is named in the regulation."],
     ["telecom","Internet, cable TV, Wi-Fi or smart-home technology","ruled","IRS private rulings have treated telecommunications and internet services in apartment communities as customary where comparable properties provide them (for example, PLR 200103033). Often provided through a TRS."],
@@ -3578,7 +3582,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
       var j=e.target.dataset&&e.target.dataset.qjump;if(j==null)return;e.preventDefault();var t=$("qn_"+j);if(!t){QN_FILTER="all";qnRender();t=$("qn_"+j);}if(t){t.scrollIntoView({behavior:"smooth",block:"start"});t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash");}});
     $("qnTools").addEventListener("click",function(e){var f=e.target.dataset&&e.target.dataset.qfilter;if(f){QN_FILTER=f;qnRender();}if(e.target.id==="qnExport")qnExport();
       if(e.target.id==="qnConfirmAll"){var ks=[];(QN_LAST||[]).forEach(function(q){if(!q.point)ks=ks.concat(qnCarried(q));});qnConfirm(ks);}});
-    // Answers given in the federal checker's fact checks flow back into the questionnaire
+    // Answers given in the REIT testing tab's fact checks flow back into the questionnaire
     $("form").addEventListener("change",function(e){var id=e.target.id||"";if(id.indexOf("cq_")===0&&id.indexOf("__")>0&&!/__ov$/.test(id)){PROFILE.qa[id]={v:e.target.value,at:new Date().toISOString().slice(0,10)};}});
     window.addEventListener("hashchange",function(){if(location.hash==="#questionnaire")qnRender();});
     qnSyncChecker();qnRender();}
@@ -3949,7 +3953,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
   function sumFix(r){var c=LAST_CTX||{},P=PROFILE||{},fail=r.status==="fail",cu=sumCure(),F=null;
     var asCure=function(){return cu?" Asset tests apply at each quarter end. If this quarter's failure comes from an acquisition during the quarter, the REIT keeps its status if it cures the failure within 30 days after the quarter end, by "+fmtDate(cu.cure)+". A failure caused only by changes in value, with no acquisition, doesn't end REIT status if the REIT met the tests at the end of the prior quarter.":" Asset tests apply at each quarter end, with a 30-day cure period after the quarter end for a failure that comes from an acquisition during the quarter.";};
     switch(r.name){
-      case "Organizational requirements":F={gap:"Not all of the entity conditions in §856(a) are confirmed.",steps:["Confirm each condition in the federal checker: managed by directors or trustees, transferable shares, taxable as a domestic corporation, not a bank or insurance company, and the REIT election made on Form 1120-REIT.","Amend the charter, bylaws or declaration of trust where a condition isn't met (for example, add transfer provisions or board authority).","Keep the amended documents with the year's REIT qualification file."],relief:OTHER_RELIEF,cite:"§856(a); §856(c)(1)"};break;
+      case "Organizational requirements":F={gap:"Not all of the entity conditions in §856(a) are confirmed.",steps:["Confirm each condition in the REIT testing tab: managed by directors or trustees, transferable shares, taxable as a domestic corporation, not a bank or insurance company, and the REIT election made on Form 1120-REIT.","Amend the charter, bylaws or declaration of trust where a condition isn't met (for example, add transfer provisions or board authority).","Keep the amended documents with the year's REIT qualification file."],relief:OTHER_RELIEF,cite:"§856(a); §856(c)(1)"};break;
       case "100-shareholder test":var need=Math.max(0,FED.holders.threshold-num("holders"));F={gap:need?"Needs "+need.toLocaleString()+" more shareholders, for at least 335 days of the year.":"Confirm the shareholder count over the year.",steps:["Issue a small class of non-voting preferred shares to 100 or more holders (commonly about 125 holders, through a service provider) before the 335-day period would be missed.","Count holders of record and beneficial owners on each day; the test is days held, not a year-end count.","Add a charter provision voiding transfers that would reduce the holders below 100."],relief:OTHER_RELIEF,cite:"§856(a)(5); §856(b)"};break;
       case "5/50 closely held test":var t5=num("top5");F={gap:fail?"Five or fewer individuals own "+fmt(t5)+" of the value, "+fmt(t5-FED.fiveFifty.threshold).replace("%"," points")+" over the 50% limit in the last half of the year.":"Five or fewer individuals own "+fmt(t5)+", close to the 50% limit.",steps:["Adopt or enforce charter ownership limits (commonly 9.8% of value or shares), with excess shares transferred to a charitable trust.","Trace ownership through entities using the attribution rules; shares a qualified pension trust holds are treated as held by its beneficiaries.","Send shareholder demand letters within 30 days after year end and keep the replies.","Bring in additional investors, or have large holders sell down, before the last half of the year."],relief:{t:"If the REIT complied with the demand letter rules and didn't know, and wouldn't have known with reasonable diligence, that it was closely held, it is treated as meeting the test. Otherwise the reasonable cause relief applies: "+OTHER_RELIEF.t,c:"§856(k); §856(g)(5); §856(h)(3)"},cite:"§856(a)(6); §856(h)"};break;
       case "75% gross income test":case "95% gross income test":var is75=r.name.indexOf("75")===0,Q=is75?c.q75:(c.q75+c.q95),th=is75?FED.inc75.threshold:FED.inc95.threshold,gi=c.gi||0;
@@ -3970,7 +3974,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
       case "4% excise tax exposure":var shortX=Math.max(0,FED.excise.threshold/100*(c.ti||0)-num("d_cal"));F={gap:shortX?"Calendar-year distributions are "+money(shortX)+" short of 85% of ordinary income; the excise tax would be about "+money(shortX*0.04)+".":"Enter calendar-year distributions to check the excise tax.",steps:["Distribute at least 85% of ordinary income and 95% of capital gain net income within the calendar year.","Dividends declared in October to December and paid by January 31 count as paid in December.","If a shortfall remains, file Form 8612 and pay the 4% tax by March 15."],relief:null,cite:"§4981; §857(b)(9)"};break;}
     return F;}
   function sumIssues(){var I=[];(LAST_TESTS||[]).forEach(function(r){if(r.status!=="fail"&&r.status!=="warn")return;var f=sumFix(r);if(!f)return;
-      I.push({sev:r.status==="fail"?"fail":"warn",area:"Federal test",title:r.name,found:r.whyText||strip(r.desc),gap:f.gap,steps:f.steps.filter(Boolean),relief:f.relief,cite:f.cite,link:"#"+testId(r.name),linkText:"Open in the federal checker"});});
+      I.push({sev:r.status==="fail"?"fail":"warn",area:"Federal test",title:r.name,found:r.whyText||strip(r.desc),gap:f.gap,steps:f.steps.filter(Boolean),relief:f.relief,cite:f.cite,link:"#"+testId(r.name),linkText:"Open in the REIT testing tab"});});
     var PR=typeof ptxCalc==="function"?ptxCalc():null;
     if(PR&&PR.rows.length&&(PR.atRisk||!PR.annualOk)){var risky=PR.rows.filter(function(x){return x.status==="risk"||x.status==="open"});
       I.push({sev:PR.exposure>0?"fail":"warn",area:"Prohibited transactions",title:"Property sales outside the safe harbor",found:risky.map(function(x){return (x.x.name||"Unnamed property")+": "+(x.reasons||[]).join("; ")}).join(". "),
@@ -3985,7 +3989,7 @@ nav{background:var(--navy)!important;border-bottom:0!important}
     var I=sumIssues(),PR=typeof ptxCalc==="function"?ptxCalc():null,QR=typeof qnRows==="function"?qnRows():[],qOpen=QR.filter(function(x){return x.open}).length,qAct=QR.filter(function(x){return x.status==="Action needed"}).length;
     var fails=I.filter(function(x){return x.sev==="fail"}),warns=I.filter(function(x){return x.sev==="warn"});
     var tested=cnt.pass+cnt.fail+cnt.warn,ent=P.name||"The REIT",per=P.qtr?"Q"+P.qtr+" "+P.year+" (quarter ending "+fmtDate(qtrEnd(P.year,+P.qtr))+")":"the tax year beginning "+P.year;
-    var verdict=cnt.fail?{cls:"v-fail",big:"REIT status at risk",sub:cnt.fail+" federal test"+(cnt.fail>1?"s fail":" fails")+": action needed"}:fails.length?{cls:"v-fail",big:"Action needed",sub:fails.length+" issue"+(fails.length>1?"s":"")+" outside the federal tests"}:(cnt.warn||warns.length)?{cls:"v-warn",big:"Qualifies, with points to review",sub:(cnt.warn+warns.length)+" item"+((cnt.warn+warns.length)>1?"s":"")+" near a limit or needing facts"}:tested?{cls:"v-pass",big:"Meets all tests",sub:"On the figures entered"}:{cls:"v-warn",big:"Not enough figures yet",sub:"Enter figures in the federal checker or import a trial balance"};
+    var verdict=cnt.fail?{cls:"v-fail",big:"REIT status at risk",sub:cnt.fail+" federal test"+(cnt.fail>1?"s fail":" fails")+": action needed"}:fails.length?{cls:"v-fail",big:"Action needed",sub:fails.length+" issue"+(fails.length>1?"s":"")+" outside the federal tests"}:(cnt.warn||warns.length)?{cls:"v-warn",big:"Qualifies, with points to review",sub:(cnt.warn+warns.length)+" item"+((cnt.warn+warns.length)>1?"s":"")+" near a limit or needing facts"}:tested?{cls:"v-pass",big:"Meets all tests",sub:"On the figures entered"}:{cls:"v-warn",big:"Not enough figures yet",sub:"Enter figures in the REIT testing tab or import a trial balance"};
     var failNames=T.filter(function(r){return r.status==="fail"}).map(function(r){return r.name+" ("+strip(r.val)+")"}),warnNames=T.filter(function(r){return r.status==="warn"}).map(function(r){return r.name});
     var join=function(a){return a.length>1?a.slice(0,-1).join(", ")+" and "+a[a.length-1]:a[0]||""};
     var paras=[];
