@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-04",
-   "nextCheck": "2026-12-05"
+   "lastChecked": "2026-12-05",
+   "nextCheck": "2026-12-06"
   }
  },
  "federal": {
@@ -2393,7 +2393,7 @@
    "distribution": "China has no REIT tax regime that removes entity-level tax. Public REITs are closed-end securities investment funds that hold property through an asset-backed securities plan and a project company; the project company pays enterprise income tax on its profits. CSRC rules require distribution of at least 90% of annual distributable profit (reported in 2020 adviser summaries).",
    "filingsVerified": false,
    "lastVerified": "2026-11-12",
-   "leverage": "Under the final CSRC infrastructure REIT Guidelines (7 Aug 2020), existing project borrowings may stay in place only if used for operations, maintenance or acquisitions and the REIT's total assets do not exceed 140% of its net assets; post-IPO acquisition loans may not exceed 20% of net assets. Whether the commercial real estate pilot applies different limits was not confirmed.",
+   "leverage": "Under the final CSRC infrastructure REIT Guidelines (7 Aug 2020), existing project borrowings may stay in place only if used for operations, maintenance or acquisitions and the REIT's total assets do not exceed 140% of its net assets; post-IPO acquisition loans may not exceed 20% of net assets. Norton Rose Fulbright (June 2026) reports that commercial real estate REITs under the December 2025 CSRC pilot notice follow the existing infrastructure REIT framework for establishment, fundraising and operation, so the same limits are expected to apply; no separate commercial REIT leverage rule was found.",
    "localFilings": [
     {
      "form": "Enterprise income tax return",
@@ -3956,6 +3956,26 @@
     "Nebraska: Reg. ch. 24 does not mention REITs or the dividends-paid deduction; REIT treatment still rests on silence, flag stays false",
     "South Carolina: 2025 SC1120 instructions confirm REITs file SC1120 and trust-form REITs are exempt from the license fee, but say nothing on the dividends-paid deduction; flag stays false",
     "Vermont and Montana: no statute or department guidance addressing REITs found; flags stay false"
+   ]
+  },
+  "2026-12-05": {
+   "added": [],
+   "attention": [
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: confirm the 2026 corporate rate when the 2026 K-120 is published (KDOR 3.5% + 3% surtax vs Tax Foundation 4%/7%).",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-05",
+   "summary": "Checked federal (IRS written determinations through the Nov 27 release, notices and REIT legislation), state (rate, captive REIT and dividends-paid deduction news) and international (EPRA, adviser and government updates) sources since Dec 4; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Alaska: rate schedule and Form 6000 due dates match a 2026 secondary summary of the 2025 instructions, but the Department of Revenue's 2025 instructions could not be retrieved, so REIT treatment and forms flags stay false",
+    "Idaho: 2025 Form 41 instructions (Mar 2, 2026) confirm the 5.3% rate and $20 minimum tax; they say nothing on REITs or the dividends-paid deduction, so REIT treatment still rests on silence and the flag stays false",
+    "China: Norton Rose Fulbright (June 2026) confirms commercial real estate REITs follow the infrastructure REIT framework, so the leverage text was updated; distribution and strategic-placement figures still lack a primary source, flags stay false",
+    "Mexico: no SAT or CNBV source naming the FIBRA trustee information returns was found; filings flag stays false"
    ]
   }
  }
