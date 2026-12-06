@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-05",
-   "nextCheck": "2026-12-06"
+   "lastChecked": "2026-12-06",
+   "nextCheck": "2026-12-07"
   }
  },
  "federal": {
@@ -3976,6 +3976,26 @@
     "Idaho: 2025 Form 41 instructions (Mar 2, 2026) confirm the 5.3% rate and $20 minimum tax; they say nothing on REITs or the dividends-paid deduction, so REIT treatment still rests on silence and the flag stays false",
     "China: Norton Rose Fulbright (June 2026) confirms commercial real estate REITs follow the infrastructure REIT framework, so the leverage text was updated; distribution and strategic-placement figures still lack a primary source, flags stay false",
     "Mexico: no SAT or CNBV source naming the FIBRA trustee information returns was found; filings flag stays false"
+   ]
+  },
+  "2026-12-06": {
+   "added": [],
+   "attention": [
+    "IRS letter rulings released Dec 4, 2026 (202649001-202649018) could not be read today; check them for any REIT rulings at the next review.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: confirm the 2026 corporate rate when the 2026 K-120 is published (KDOR 3.5% + 3% surtax vs Tax Foundation 4%/7%).",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository is not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-06",
+   "summary": "Checked federal (IRS letter rulings through the Dec 4 release listing, notices and REIT legislation), state (rate, captive REIT and dividends-paid deduction news) and international (EPRA, adviser and government updates) sources since Dec 5; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Michigan: Treasury CIT FAQs and MCL 206.623 still say nothing on REITs, the dividends-paid deduction or captive REITs; REIT treatment still rests on silence, flag stays false",
+    "Switzerland: ESTV withholding tax declaration page and KPMG's summary of ESTV Circular 25 confirm direct-ownership fund distributions are free of profit tax at investor level, but neither names the withholding form used by funds; filings flag stays false"
    ]
   }
  }
