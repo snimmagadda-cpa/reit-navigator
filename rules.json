@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-06",
-   "nextCheck": "2026-12-07"
+   "lastChecked": "2026-12-07",
+   "nextCheck": "2026-12-08"
   }
  },
  "federal": {
@@ -3996,6 +3996,29 @@
    "verified": [
     "Michigan: Treasury CIT FAQs and MCL 206.623 still say nothing on REITs, the dividends-paid deduction or captive REITs; REIT treatment still rests on silence, flag stays false",
     "Switzerland: ESTV withholding tax declaration page and KPMG's summary of ESTV Circular 25 confirm direct-ownership fund distributions are free of profit tax at investor level, but neither names the withholding form used by funds; filings flag stays false"
+   ]
+  },
+  "2026-12-07": {
+   "added": [],
+   "attention": [
+    "IRS letter rulings released Dec 4, 2026 (202649001-202649018) still could not be read; check them for any REIT rulings at the next review.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Kansas: confirm the 2026 corporate rate when the 2026 K-120 is published (KDOR 3.5% + 3% surtax vs Tax Foundation 4%/7%).",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository is not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-07",
+   "summary": "Checked federal (IRS letter rulings, Nareit and adviser REIT updates), state (rate, captive REIT and dividends-paid deduction news) and international (EPRA and adviser year-end surveys) sources since Dec 6; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Vermont: House Ways and Means testimony (Jan 8, 2026) and the statute still say nothing on a REIT's dividends-paid deduction or captive REITs; rates of 6%/7%/8.5% unchanged, REIT treatment flag stays false",
+    "Kansas: KDOR Notice 26-11 confirms no revenue-trigger rate cut for 2027, but the 2026 K-120 with the rates is still unpublished; flag stays false",
+    "Nebraska: Department of Revenue corporate income tax regulations (Chapter 24) mention RICs only for U.S. obligation income and nothing on REITs or the dividends-paid deduction; flag stays false",
+    "Montana: MCA 15-31-406 (2025) incorporates only Montana chapter 31 sections and does not address REITs; flag stays false",
+    "South Carolina: no explicit SCDOR or statutory guidance found on carrying through a REIT's dividends-paid deduction; flag stays false"
    ]
   }
  }
