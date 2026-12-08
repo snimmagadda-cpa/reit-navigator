@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-07",
-   "nextCheck": "2026-12-08"
+   "lastChecked": "2026-12-08",
+   "nextCheck": "2026-12-09"
   }
  },
  "federal": {
@@ -921,12 +921,12 @@
     }
    ],
    "formsVerified": true,
-   "lastVerified": "2026-11-07",
+   "lastVerified": "2026-12-08",
    "minTax": 0,
    "name": "Kansas",
    "rate": 6.5,
-   "rateNote": "3.5% normal tax (cut from 4% by the APEX trigger, KDOR Notice 23-10) plus 3% surtax on income over $50,000; the 2025 Form K-120 (lines 29–30) confirms these rates. KDOR Notices 25-06 and 26-11 say no revenue-trigger cut for 2026 or 2027. Tax Foundation's 2026 table shows 4%/7%, which conflicts with KDOR; 2026 Form K-120 not yet published.",
-   "rateSource": "https://ksrevenue.gov/taxnotices/notice25-06.pdf",
+   "rateNote": "3.5% normal tax (cut from 4% by the APEX trigger, KDOR Notice 23-10) plus 3% surtax on income over $50,000. The 2026 Form K-120 (lines 29–30), now published by KDOR, confirms these rates for tax years beginning in 2026; KDOR Notice 26-11 says no revenue-trigger cut for 2027. Tax Foundation's 2026 table (4%/7%) conflicts with the KDOR form.",
+   "rateSource": "https://ksrevenue.gov/pdf/k-12026.pdf",
    "rateYear": 2026,
    "sourceName": "K.S.A. 79-32,138 (Kansas Revisor of Statutes)",
    "sourceUrl": "https://ksrevisor.gov/statutes/chapters/ch79/079_032_0138.html",
@@ -2390,7 +2390,7 @@
   },
   "cn": {
    "country": "China",
-   "distribution": "China has no REIT tax regime that removes entity-level tax. Public REITs are closed-end securities investment funds that hold property through an asset-backed securities plan and a project company; the project company pays enterprise income tax on its profits. CSRC rules require distribution of at least 90% of annual distributable profit (reported in 2020 adviser summaries).",
+   "distribution": "China has no REIT tax regime that removes entity-level tax. Public REITs are closed-end securities investment funds that hold property through an asset-backed securities plan and a project company; the project company pays enterprise income tax on its profits. The Shanghai Stock Exchange's public REIT overview confirms that at least 90% of the fund's annual distributable amount must be paid to investors and that more than 80% of fund assets must be held in real estate asset-backed securities.",
    "filingsVerified": false,
    "lastVerified": "2026-11-12",
    "leverage": "Under the final CSRC infrastructure REIT Guidelines (7 Aug 2020), existing project borrowings may stay in place only if used for operations, maintenance or acquisitions and the REIT's total assets do not exceed 140% of its net assets; post-IPO acquisition loans may not exceed 20% of net assets. Norton Rose Fulbright (June 2026) reports that commercial real estate REITs under the December 2025 CSRC pilot notice follow the existing infrastructure REIT framework for establishment, fundraising and operation, so the same limits are expected to apply; no separate commercial REIT leverage rule was found.",
@@ -4019,6 +4019,28 @@
     "Nebraska: Department of Revenue corporate income tax regulations (Chapter 24) mention RICs only for U.S. obligation income and nothing on REITs or the dividends-paid deduction; flag stays false",
     "Montana: MCA 15-31-406 (2025) incorporates only Montana chapter 31 sections and does not address REITs; flag stays false",
     "South Carolina: no explicit SCDOR or statutory guidance found on carrying through a REIT's dividends-paid deduction; flag stays false"
+   ]
+  },
+  "2026-12-08": {
+   "added": [],
+   "attention": [
+    "IRS letter rulings released Dec 4, 2026 (202649001-202649018) still could not be read; check them for any REIT rulings at the next review.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository is not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-08",
+   "summary": "Checked federal (IRS letter rulings, Form 1120-REIT updates, Nareit and adviser REIT news), state (rate, captive REIT and dividends-paid deduction news) and international (EPRA, adviser and government updates) sources since Dec 7; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Kansas: 2026 Form K-120 (now published) confirms 3.5% normal tax plus 3% surtax over $50,000; the 2026 corporate booklet still says nothing on REITs or the dividends-paid deduction, so the REIT treatment flag stays false",
+    "China: Shanghai Stock Exchange REIT overview confirms the 90% distribution and 80% asset-backed securities rules; the original owner's strategic placement share still lacks a primary source, flags stay false",
+    "Alaska: current Form 6000 instructions still could not be retrieved; flags stay false",
+    "Mexico: no SAT or CNBV source naming the FIBRA trustee information returns was found; filings flag stays false",
+    "Switzerland: ESTV declaration-duty page covers only companies and cooperatives, not real estate funds; filings flag stays false"
    ]
   }
  }
