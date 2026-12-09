@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-08",
-   "nextCheck": "2026-12-09"
+   "lastChecked": "2026-12-09",
+   "nextCheck": "2026-12-10"
   }
  },
  "federal": {
@@ -2571,7 +2571,7 @@
    ],
    "order": 12,
    "ownership": "Trust registered with SEBI whose units are offered only by public issue and listed: REIT assets of at least ₹500 crore, an offer of at least ₹250 crore, at least 200 unitholders besides the sponsor group, no outside investor above 25% in the offer, and minimum public holding rules (Reg. 14).",
-   "recent": "Taxation and Other Laws (Amendment) Act, 2026 (assent 18 Aug 2026, generally effective 1 Apr 2026): unitholders' dividends are exempt whether or not the SPV chose the concessional tax regime, while the surcharge on such SPVs rises from 10% to 25%. CBDT Notification 157/2026 (Gazette 30 Nov 2026): for tax year 2026-27, no TDS under section 393(1) on dividends a business trust passes to unitholders from an SPV that has exercised the section 200 option; interest and rent components are unaffected.",
+   "recent": "Taxation and Other Laws (Amendment) Act, 2026 (assent 18 Aug 2026, generally effective 1 Apr 2026): unitholders' dividends are exempt whether or not the SPV chose the concessional tax regime, while the surcharge on such SPVs rises from 10% to 25%. CBDT Notification 157/2026 (Gazette 30 Nov 2026): for tax year 2026-27, no TDS under section 393(1) on dividends a business trust passes to unitholders from an SPV that has exercised the section 200 option; interest and rent components are unaffected. SEBI circular of 3 Dec 2026: on a change of sponsor, exit offers go only to unitholders who voted against the resolution, and public unitholding must be restored within one year if an exit offer pushes it below the minimum.",
    "regime": "InvIT / REIT (SEBI)",
    "sourceName": "SEBI (Real Estate Investment Trusts) Regulations, 2014, amended to 15 Oct 2026; Income Tax Department note on Form 76",
    "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792669152772.pdf",
@@ -3233,6 +3233,16 @@
    "status": "enacted",
    "summary": "CBDT Notification 157/2026 (S.O. 6485(E)), issued under section 400(1) of the Income-tax Act, 2025, says business trusts need not withhold tax under section 393(1) on dividends passed to unitholders when the dividend comes from an SPV that has opted for the section 200 tax regime. Interest, rent and other distribution components are not covered and keep their existing withholding.",
    "title": "No TDS on eligible REIT and InvIT dividends for tax year 2026-27"
+  },
+  "2026-12-03-in-sebi-sponsor-exit-offer": {
+   "date": "2026-12-03",
+   "effective": "Immediately, from 3 Dec 2026",
+   "jurisdiction": "India",
+   "sourceName": "SEBI circular HO/17/11/17(8)2026-DDHS-POD2/I/7048/2026, Review of framework related to exit offer in case of change in sponsor for REITs (3 Dec 2026)",
+   "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796296649988.pdf",
+   "status": "enacted",
+   "summary": "SEBI revised Chapter 13 of its REIT Master Circular so that, when a REIT's sponsor or sponsor control changes, the exit offer goes only to unitholders on the cut-off date who expressly voted against the resolution, with new timelines (exchange notice within 24 hours, voting within 21 days, a five-working-day tender window). If an exit offer pushes public unitholding below the Regulation 14(2A) minimum, the REIT has one year to restore it. This is a regulatory change and does not alter REIT taxation.",
+   "title": "SEBI narrows REIT exit offers on a change of sponsor"
   }
  },
  "reviews": {
@@ -4041,6 +4051,30 @@
     "Alaska: current Form 6000 instructions still could not be retrieved; flags stay false",
     "Mexico: no SAT or CNBV source naming the FIBRA trustee information returns was found; filings flag stays false",
     "Switzerland: ESTV declaration-duty page covers only companies and cooperatives, not real estate funds; filings flag stays false"
+   ]
+  },
+  "2026-12-09": {
+   "added": [],
+   "attention": [
+    "IRS letter rulings released Dec 4, 2026 (202649001-202649018) still could not be read; check them for any REIT rulings at the next review.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository is not authorized for this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "India: SEBI narrows REIT exit offers on a change of sponsor to unitholders who voted against (SEBI circular, 3 Dec 2026); India regime 'recent' note updated"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-09",
+   "summary": "Checked federal (IRS letter rulings, Form 1120-REIT materials, Nareit and adviser REIT news), state (rate, captive REIT and Colorado Amendment 87 updates) and international (EPRA, adviser and regulator updates) sources since Dec 8; found one new rule change, SEBI's Dec 3 circular on REIT exit offers after a change of sponsor in India. No federal or state REIT tax changes found; state and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Michigan: Treasury's CIT tax-base page and MCL 206.611 confirm the 6% rate and unitary group definition but say nothing on REITs or the dividends-paid deduction; REIT treatment flag stays false",
+    "Idaho: no REIT or dividends-paid deduction provision found in the Idaho income tax rules index or Idaho Code 63-3022 search; flag stays false",
+    "Alaska: 2025 Form 6000 instructions still could not be retrieved; flags stay false",
+    "China: SSE public REIT rules page and IREI (Aug 2020) do not state the original owner's strategic placement share; flags stay false",
+    "Switzerland: KPMG on ESTV Circular 25 confirms direct-ownership real estate funds file a profit tax return (with a CISA or Code of Obligations account), but not the withholding tax form; filings flag stays false"
    ]
   }
  }
