@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-09",
-   "nextCheck": "2026-12-10"
+   "lastChecked": "2026-12-10",
+   "nextCheck": "2026-12-11"
   }
  },
  "federal": {
@@ -4075,6 +4075,28 @@
     "Alaska: 2025 Form 6000 instructions still could not be retrieved; flags stay false",
     "China: SSE public REIT rules page and IREI (Aug 2020) do not state the original owner's strategic placement share; flags stay false",
     "Switzerland: KPMG on ESTV Circular 25 confirms direct-ownership real estate funds file a profit tax return (with a CISA or Code of Obligations account), but not the withholding tax form; filings flag stays false"
+   ]
+  },
+  "2026-12-10": {
+   "added": [],
+   "attention": [
+    "IRS letter rulings released Dec 4, 2026 (202649001-202649018) still could not be read; check them for any REIT rulings at the next review.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository tool is not available to this scheduled run), so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-10",
+   "summary": "Checked federal (IRS letter rulings, Nareit and adviser REIT news), state (rate, captive REIT and dividends-paid deduction news) and international (EPRA and adviser updates) sources since Dec 9; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Vermont: 32 V.S.A. §5811(18) confirms Vermont net income starts from federal taxable income but says nothing on REITs, the dividends-paid deduction or captive REITs; REIT treatment flag stays false",
+    "South Carolina: S.C. Code §12-6-50 confirms IRC §§531–564 (including §561) are excluded and §§856–860 are not listed, with no REIT guidance; flag stays false",
+    "Nebraska: Neb. Rev. Stat. §77-2734.04 definitions do not mention REITs or the dividends-paid deduction; flag stays false",
+    "Montana: MCA §15-31-325 (treatment of dividends) does not address REITs or the dividends-paid deduction; flag stays false",
+    "Mexico: LISR art. 188 (SDV compendium) confirms the FIBRA trustee must file informative returns on distributions and withholding, but not their form names or dates; filings flag stays false"
    ]
   }
  }
