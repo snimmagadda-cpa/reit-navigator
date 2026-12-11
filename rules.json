@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-10",
-   "nextCheck": "2026-12-11"
+   "lastChecked": "2026-12-11",
+   "nextCheck": "2026-12-12"
   }
  },
  "federal": {
@@ -3243,6 +3243,26 @@
    "status": "enacted",
    "summary": "SEBI revised Chapter 13 of its REIT Master Circular so that, when a REIT's sponsor or sponsor control changes, the exit offer goes only to unitholders on the cut-off date who expressly voted against the resolution, with new timelines (exchange notice within 24 hours, voting within 21 days, a five-working-day tender window). If an exit offer pushes public unitholding below the Regulation 14(2A) minimum, the REIT has one year to restore it. This is a regulatory change and does not alter REIT taxation.",
    "title": "SEBI narrows REIT exit offers on a change of sponsor"
+  },
+  "2026-12-04-us-plr-163j-election-extension": {
+   "date": "2026-12-04",
+   "effective": "Letter dated Sep 10, 2026, released Dec 4, 2026; binding only on the taxpayer",
+   "jurisdiction": "United States",
+   "sourceName": "IRS, PLR 202649007",
+   "sourceUrl": "https://www.irs.gov/pub/irs-wd/202649007.pdf",
+   "status": "ruling",
+   "summary": "The IRS gave an equity REIT 36 days to file a late election to be an electing real property trade or business under §163(j)(7)(B) for its second year, after its CPA firm wrongly believed the election had been made the year before. The ruling does not decide whether the REIT actually qualifies and binds only the taxpayer.",
+   "title": "PLR 202649007: 9100 relief for a REIT's missed §163(j) real property trade or business election"
+  },
+  "2026-12-04-us-plr-cold-storage-tempering-insurance": {
+   "date": "2026-12-04",
+   "effective": "Letter dated Sep 9, 2026, released Dec 4, 2026; binding only on the taxpayer",
+   "jurisdiction": "United States",
+   "sourceName": "IRS, PLR 202649005",
+   "sourceUrl": "https://www.irs.gov/pub/irs-wd/202649005.pdf",
+   "status": "ruling",
+   "summary": "The IRS ruled that fees a cold-storage warehouse REIT's non-TRS subsidiaries charge for 'tempering' (bringing stored goods up to the right temperature) are a customary service akin to supplying heat, so they count as rents from real property rather than impermissible tenant service income. Using its §856(c)(5)(J)(ii) authority, the IRS also treated property insurance and business interruption proceeds from damaged warehouses as qualifying income for the 75% and 95% tests. Binding only on the taxpayer.",
+   "title": "PLR 202649005: cold-storage tempering fees and casualty insurance proceeds treated as qualifying REIT income"
   }
  },
  "reviews": {
@@ -4097,6 +4117,30 @@
     "Nebraska: Neb. Rev. Stat. §77-2734.04 definitions do not mention REITs or the dividends-paid deduction; flag stays false",
     "Montana: MCA §15-31-325 (treatment of dividends) does not address REITs or the dividends-paid deduction; flag stays false",
     "Mexico: LISR art. 188 (SDV compendium) confirms the FIBRA trustee must file informative returns on distributions and withholding, but not their form names or dates; filings flag stays false"
+   ]
+  },
+  "2026-12-11": {
+   "added": [],
+   "attention": [
+    "PLR 202649005 is the first ruling treating warehouse 'tempering' fees as a customary service; it is consistent with the page's tenant-services fact checks (Treas. Reg. §1.856-4, Rev. Rul. 2004-24) but a tax professional may want to add it as supporting authority for cold-storage REITs.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms; the page still uses 4.4% for 2026.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator (the repository tool is not available to this scheduled run and no valid GitHub credentials are present), so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "PLR 202649005 (IRS, released Dec 4, 2026): cold-storage tempering fees are customary services and casualty insurance/business interruption proceeds are qualifying income",
+    "PLR 202649007 (IRS, released Dec 4, 2026): 9100 relief for a REIT's late §163(j) real property trade or business election"
+   ],
+   "changesFound": 2,
+   "date": "2026-12-11",
+   "summary": "Checked federal (IRS letter rulings released Dec 4, Nareit and adviser REIT news), state (rates, captive REIT and dividends-paid deduction news) and international (EPRA and adviser updates) sources since Dec 10; recorded two new IRS private letter rulings and no new state or international changes. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Kansas: the 2026 KDOR Corporate Tax Booklet has no REIT, dividends-paid deduction or captive REIT provision; REIT treatment still rests on silence, so the flag stays false",
+    "Michigan: the Treasury unitary business group guidance excludes only foreign entities, insurers and financial institutions and does not mention REITs; flag stays false",
+    "Alaska: the 2025 Form 6000 instructions still could not be retrieved; REIT combined-group treatment and forms flags stay false",
+    "Iowa: IDR Director Order 2026-01 keeping 2027 corporate rates at 5.5%/7.1% re-confirmed (already recorded)"
    ]
   }
  }
