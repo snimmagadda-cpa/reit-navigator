@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-12",
-   "nextCheck": "2026-12-13"
+   "lastChecked": "2026-12-13",
+   "nextCheck": "2026-12-14"
   }
  },
  "federal": {
@@ -4162,6 +4162,26 @@
     "Nebraska: Neb. Rev. Stat. §77-2734.04 definitions do not mention REITs or the dividends-paid deduction; flag stays false",
     "China: CSRC infrastructure REIT leverage, lock-up and distribution figures could not be confirmed against a primary source today; flags stay false",
     "Switzerland: Federal Tax Administration form pages do not list fund-specific withholding tax forms; filings flag stays false"
+   ]
+  },
+  "2026-12-13": {
+   "added": [],
+   "attention": [
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-13",
+   "summary": "Checked federal (IRS written determinations, Nareit and adviser REIT news), state (KPMG This Week in State Tax for Dec 7, rate and captive REIT news) and international (EPRA and adviser updates) sources since Dec 12; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "South Carolina: S.C. Code and SCDOR guidance still give no explicit rule on a REIT's dividends-paid deduction; the only REIT bill found (H. 3737, an affordable-housing REIT act introduced Jan 2025) never left the Ways and Means Committee, so the flag stays false",
+    "Vermont: Vermont's unitary combined reporting regulation (Reg. §1.5862(d)) excludes S corporations, certain captive insurers and overseas entities but does not mention REITs or the dividends-paid deduction; flag stays false",
+    "Alaska: the 2024 and 2025 Form 6000 instructions still could not be retrieved; REIT combined-group treatment and forms flags stay false",
+    "Mexico: SAT's fideicomiso retention-invoice complements were found but the FIBRA trustee filing names could not be confirmed against a readable SAT page; filings flag stays false"
    ]
   }
  }
