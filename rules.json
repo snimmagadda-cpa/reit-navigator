@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-13",
-   "nextCheck": "2026-12-14"
+   "lastChecked": "2026-12-14",
+   "nextCheck": "2026-12-15"
   }
  },
  "federal": {
@@ -4182,6 +4182,26 @@
     "Vermont: Vermont's unitary combined reporting regulation (Reg. §1.5862(d)) excludes S corporations, certain captive insurers and overseas entities but does not mention REITs or the dividends-paid deduction; flag stays false",
     "Alaska: the 2024 and 2025 Form 6000 instructions still could not be retrieved; REIT combined-group treatment and forms flags stay false",
     "Mexico: SAT's fideicomiso retention-invoice complements were found but the FIBRA trustee filing names could not be confirmed against a readable SAT page; filings flag stays false"
+   ]
+  },
+  "2026-12-14": {
+   "added": [],
+   "attention": [
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Idaho, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-14",
+   "summary": "Checked federal (IRS written determinations, Form 8875 and other REIT form drafts, Nareit and adviser REIT news), state (KPMG This Week in State Tax, rate and captive REIT news) and international (EPRA and adviser updates) sources since Dec 13; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Montana: the 2025 Form CIT instructions confirm the 6.75% rate (7% water's edge), $50 minimum tax and May 15 due date, but still say nothing on REITs, the dividends-paid deduction or captive REITs; REIT treatment flag stays false",
+    "Nebraska: the 2025 corporation booklet confirms the 5.20% rate for 2025 and has no REIT or dividends-paid deduction text in the part that could be read; flag stays false",
+    "Michigan: Treasury's CIT FAQ page has no REIT, dividends-paid deduction or unitary-group REIT guidance; flag stays false",
+    "Alaska: the 2025 Form 6000 instructions still could not be retrieved; REIT combined-group treatment and forms flags stay false"
    ]
   }
  }
