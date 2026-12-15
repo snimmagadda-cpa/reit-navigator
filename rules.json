@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-14",
-   "nextCheck": "2026-12-15"
+   "lastChecked": "2026-12-15",
+   "nextCheck": "2026-12-16"
   }
  },
  "federal": {
@@ -777,7 +777,7 @@
   },
   "ID": {
    "captive": "No captive REIT provision found in the 2025 Form 41 or Form 41EST; not otherwise confirmed.",
-   "citation": "Idaho Code §§63-3022, 63-3025 (rate), 63-3082 (permanent building fund); H.B. 40 (2025)",
+   "citation": "Idaho Code §§63-3022, 63-3025 (rate), 63-3082 (permanent building fund); IDAPA 35.01.01 Rule 600.04.a; H.B. 40 (2025)",
    "code": "ID",
    "exemption": 0,
    "forms": [
@@ -799,18 +799,18 @@
     }
    ],
    "formsVerified": true,
-   "lastVerified": "2026-11-16",
+   "lastVerified": "2026-12-15",
    "minTax": 20,
    "name": "Idaho",
    "rate": 5.3,
    "rateNote": "Flat 5.3% of Idaho taxable income (cut from 5.695% by H.B. 40, retroactive to Jan 1, 2025; no further change found for 2026). $20 minimum tax per corporation plus a $10 permanent building fund tax.",
    "rateSource": "https://tax.idaho.gov/document-mngr/forms_ein00035",
    "rateYear": 2026,
-   "sourceName": "Idaho State Tax Commission, Income tax for corporations guide",
-   "sourceUrl": "https://tax.idaho.gov/taxes/income-tax/business-income/guides-for-certain-businesses/income-tax-for-corporations/",
-   "summary": "The Idaho State Tax Commission lists REITs among the corporations that must file the Idaho business income tax return (Form 41). Neither Idaho Code §63-3022 nor the 2025 Form 41 materials mention REITs, the dividends-paid deduction or a captive REIT addback, so the federal dividends-paid deduction appears to carry through; this has not been confirmed by explicit guidance.",
+   "sourceName": "Idaho State Tax Commission, Income Tax Administrative Rules (IDAPA 35.01.01), Rule 600",
+   "sourceUrl": "https://adminrules.idaho.gov/rules/current/35/350101.pdf",
+   "summary": "The Idaho State Tax Commission lists REITs among the corporations that must file the Idaho business income tax return (Form 41). Idaho starts from federal taxable income and has no REIT addback, so the federal dividends-paid deduction carries through. The Commission's income tax rules confirm this: in a combined report, dividends received from a REIT are not eliminated as intercompany items when the REIT left them out of its own Idaho base by taking the federal dividends-paid deduction (IDAPA 35.01.01, Rule 600.04.a). No captive REIT addback was found.",
    "treatment": "conf",
-   "verified": false,
+   "verified": true,
    "wholeIncome": true
   },
   "IL": {
@@ -2364,27 +2364,32 @@
   "ch": {
    "country": "Switzerland",
    "distribution": "Switzerland has no REIT regime. The usual vehicle is a real estate fund under the Collective Investment Schemes Act (CISA) that owns property directly, or since 1 March 2024 an L-QIF (Limited Qualified Investor Fund) for qualified investors. A direct-ownership fund is itself taxed on its real estate income at a reduced profit tax rate (roughly half the ordinary corporate rate, varying by canton); that income is then tax-free for investors and, when paid with a separate coupon, free of Swiss withholding tax. Distributing funds generally pay out at least 70% of the CISA result under their fund regulations.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-03",
+   "filingsVerified": true,
+   "lastVerified": "2026-12-15",
    "leverage": "Regulatory limits on borrowing and mortgage encumbrance apply to CISA real estate funds; the specific ratio is not confirmed here.",
    "localFilings": [
     {
-     "form": "Fund profit tax return",
-     "name": "Cantonal and federal tax return for direct-ownership real estate funds",
-     "note": "Filed with the canton(s) where property is located; confirm forms and dates with the fund administrator"
+     "form": "Profit tax return",
+     "name": "Federal and cantonal profit tax return of a fund with direct property ownership",
+     "note": "Direct-ownership funds are taxed as entities and file a profit tax return, attaching either a CISA (KAG) annual account or a Code of Obligations account (ESTV Circular No. 25)"
     },
     {
-     "form": "Withholding tax return",
-     "name": "Federal Tax Administration withholding tax declaration on distributions",
-     "note": "Distributions of direct real estate income with a separate coupon are exempt"
+     "form": "Form 200",
+     "name": "Withholding tax return on distributions or accumulated income of a collective investment scheme",
+     "note": "Due within 30 days after the income falls due; income from directly owned property is exempt from withholding tax and is paid on a separate coupon (ESTV Circular No. 24)"
+    },
+    {
+     "form": "Form 26 / Form 201",
+     "name": "Provisional and final withholding tax statements under the affidavit procedure",
+     "note": "Form 26 within 30 days; final Form 201 within six months, for funds using the affidavit procedure for foreign investors"
     }
    ],
    "order": 17,
    "ownership": "Retail CISA real estate funds require FINMA approval. L-QIFs need no FINMA authorization but must be managed by a FINMA-supervised institution and are limited to qualified investors; private individuals who are qualified investors may not invest in an L-QIF that owns property directly. Foreign-buyer restrictions (Lex Koller) not reviewed here.",
    "recent": "The L-QIF became available from 1 March 2024; it gets no special tax treatment and is taxed like other collective investment schemes.",
    "regime": "No REIT regime",
-   "sourceName": "Taxpartner, Indirect real estate investments – fund units versus shares (Oct 2024); KPMG Switzerland, Tax aspects of the L-QIF",
-   "sourceUrl": "https://taxpartner.ch/en/indirect-real-estate-investments-tax-advantages-of-real-estate-investment-fund-units-versus-shares/",
+   "sourceName": "ESTV Circular No. 24 (collective investment schemes, withholding tax); KPMG Switzerland on ESTV Circular No. 25",
+   "sourceUrl": "https://www.estv2.admin.ch/dvs/kreisschreiben/dbst-ks-2017-1-024-vs-de.pdf",
    "tests": "No REIT-style asset or income tests. Fund-level tax applies to income and gains from directly owned Swiss property; funds holding property indirectly (through real estate companies) are fiscally transparent and the companies are taxed normally. Investors in Swiss private wealth pay tax only on their share of non-real-estate income (mainly net interest); unit redemptions or sales give private investors a tax-free capital gain and do not trigger real estate transfer or gains tax.",
    "verified": true
   },
@@ -4202,6 +4207,25 @@
     "Nebraska: the 2025 corporation booklet confirms the 5.20% rate for 2025 and has no REIT or dividends-paid deduction text in the part that could be read; flag stays false",
     "Michigan: Treasury's CIT FAQ page has no REIT, dividends-paid deduction or unitary-group REIT guidance; flag stays false",
     "Alaska: the 2025 Form 6000 instructions still could not be retrieved; REIT combined-group treatment and forms flags stay false"
+   ]
+  },
+  "2026-12-15": {
+   "added": [],
+   "attention": [
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-15",
+   "summary": "Checked federal (IRS written determinations and guidance, adviser REIT news), state (rate and captive REIT news) and international (EPRA and adviser updates) sources since Dec 14; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Idaho: the Tax Commission's income tax rules (IDAPA 35.01.01, Rule 600.04.a) recognize a REIT's federal dividends-paid deduction in combined reports; REIT treatment confirmed",
+    "Switzerland: filings confirmed against ESTV Circular No. 24 (Form 200 within 30 days; Forms 26/201 under the affidavit procedure) and KPMG on Circular No. 25 (profit tax return for direct-ownership funds)",
+    "China: the original owner's 20% strategic placement and five-year lock-up still lack a readable primary source; flags stay false"
    ]
   }
  }
