@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-15",
-   "nextCheck": "2026-12-16"
+   "lastChecked": "2026-12-16",
+   "nextCheck": "2026-12-17"
   }
  },
  "federal": {
@@ -4226,6 +4226,26 @@
     "Idaho: the Tax Commission's income tax rules (IDAPA 35.01.01, Rule 600.04.a) recognize a REIT's federal dividends-paid deduction in combined reports; REIT treatment confirmed",
     "Switzerland: filings confirmed against ESTV Circular No. 24 (Form 200 within 30 days; Forms 26/201 under the affidavit procedure) and KPMG on Circular No. 25 (profit tax return for direct-ownership funds)",
     "China: the original owner's 20% strategic placement and five-year lock-up still lack a readable primary source; flags stay false"
+   ]
+  },
+  "2026-12-16": {
+   "added": [],
+   "attention": [
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "Colorado: 2027 estimates should use the Amendment 87 graduated rates once the Department of Revenue publishes 2027 forms.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-16",
+   "summary": "Checked federal (IRS written determinations, Nareit and adviser REIT news), state (rate, captive REIT and dividends-paid deduction news) and international (EPRA and adviser updates) sources since Dec 15; no new REIT rule changes found. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Michigan: MCL 206.611 (unitary business group definitions) and MCL 206.623 (CIT tax base) contain no REIT or dividends-paid deduction provision; REIT treatment still rests on silence, flag stays false",
+    "Nebraska: the Department of Revenue's Chapter 24 corporate income tax regulations mention regulated investment companies but not REITs or the dividends-paid deduction; flag stays false",
+    "Alaska: the 2025 Form 6000 instructions were located but could not be retrieved; REIT combined-group treatment and forms flags stay false",
+    "Mexico: SAT information-return guides found, but the FIBRA trustee's specific filing names and dates could not be confirmed against a readable SAT page; filings flag stays false"
    ]
   }
  }
