@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-16",
-   "nextCheck": "2026-12-17"
+   "lastChecked": "2026-12-17",
+   "nextCheck": "2026-12-18"
   }
  },
  "federal": {
@@ -482,7 +482,7 @@
    "minTax": 0,
    "name": "Colorado",
    "rate": 4.4,
-   "rateNote": "4.4% for 2026 (C.R.S. 39-22-301; 2026 DR 0112EP). Temporary TABOR-triggered reductions under 39-22-627 may apply; not confirmed for 2026. No minimum tax. Amendment 87 (passed; results certified Nov 2026) makes the rate graduated from 3.7% to 8.4% for tax years starting in 2027; the 2027 brackets are not yet modeled here.",
+   "rateNote": "4.4% for 2026 (C.R.S. 39-22-301; 2026 DR 0112EP). Temporary TABOR-triggered reductions under 39-22-627 may apply; not confirmed for 2026. No minimum tax. Amendment 87 (passed; results certified Nov 2026; Governor's proclamation Dec 8, 2026, though a constitutional challenge is pending) makes the rate graduated from 3.7% to 8.4% for tax years starting in 2027; the 2027 brackets are not yet modeled here.",
    "rateSource": "https://tax.colorado.gov/sites/tax/files/documents/DR0112EP_2026.pdf",
    "rateYear": 2026,
    "sourceName": "C.R.S. 39-22-503 (Colorado Revised Statutes)",
@@ -2651,7 +2651,7 @@
    ],
    "order": 25,
    "ownership": "A shareholder and related persons may not hold more than 50% of the shares (Art. 15); at least 30% must be offered to the public within two years of authorization or registration (Art. 14-8), with exemptions for some REITs; a REIT meeting listing requirements must list without delay (Art. 20).",
-   "recent": "Feb 2024 amendments excluded asset valuation losses from the dividend limit and eased the real estate test for development-company stakes (over 20% instead of over 50%).",
+   "recent": "Dec 2026: the National Assembly passed (Dec 2) an amendment to Restriction of Special Taxation Act Art. 87-7 for public-offering REIT dedicated accounts, expected from Jan 1, 2027: the 9% separate tax rate (9.9% with local tax) and KRW 50 million cap stay, the three-year holding requirement and clawback are dropped, coverage runs to dividends through 2029, and REITs with more than 30% overseas real estate (ratio to be set by decree) are excluded. Feb 2024 amendments excluded asset valuation losses from the dividend limit and eased the real estate test for development-company stakes (over 20% instead of over 50%).",
    "regime": "K-REIT (real estate investment company under the Real Estate Investment Company Act)",
    "sourceName": "Korea Legislation Research Institute, Real Estate Investment Company Act (Act No. 20338, Feb 20, 2024) and Corporate Tax Act Art. 51-2 (Act No. 20775, Mar 14, 2025)",
    "sourceUrl": "https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=65854&type=part&key=35",
@@ -3216,7 +3216,7 @@
    "sourceName": "Colorado Politics (Nov 27, 2026) on certified results; Colorado Legislative Council 2026 Blue Book analysis",
    "sourceUrl": "https://www.coloradopolitics.com/2026/11/27/its-official-boebert-is-out-laubacher-is-in-after-results-certified/",
    "status": "enacted",
-   "summary": "Colorado's certified 2026 general election results show Amendment 87 passed with about 51.7% of the vote. It replaces the flat 4.4% income tax with six graduated brackets for individuals and businesses starting in tax year 2027: 3.7% up to $25,000, then 4.2%, 4.4%, 7.4%, 7.9% and 8.4% above $1 million. The 2026 rate stays 4.4%.",
+   "summary": "Colorado's certified 2026 general election results show Amendment 87 passed with about 51.7% of the vote. It replaces the flat 4.4% income tax with six graduated brackets for individuals and businesses starting in tax year 2027: 3.7% up to $25,000, then 4.2%, 4.4%, 7.4%, 7.9% and 8.4% above $1 million. The 2026 rate stays 4.4%. Governor Polis proclaimed the amendment in effect on December 8, 2026; a legal challenge to its constitutionality is still pending and could affect implementation.",
    "title": "Colorado Amendment 87: graduated income tax for corporations from 2027 (voter-approved, results certified)"
   },
   "2026-11-27-us-plr-163j-election-extension": {
@@ -3238,6 +3238,16 @@
    "status": "enacted",
    "summary": "CBDT Notification 157/2026 (S.O. 6485(E)), issued under section 400(1) of the Income-tax Act, 2025, says business trusts need not withhold tax under section 393(1) on dividends passed to unitholders when the dividend comes from an SPV that has opted for the section 200 tax regime. Interest, rent and other distribution components are not covered and keep their existing withholding.",
    "title": "No TDS on eligible REIT and InvIT dividends for tax year 2026-27"
+  },
+  "2026-12-02-kr-public-reit-separate-taxation": {
+   "date": "2026-12-02",
+   "effective": "January 1, 2027 (government-announced; subject to the promulgated text)",
+   "jurisdiction": "South Korea",
+   "sourceName": "Law Times (Jipyong) on the Art. 87-7 amendment, Dec 3, 2026; Seoul Economic Daily, Dec 17, 2026",
+   "sourceUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230572",
+   "status": "enacted",
+   "summary": "The National Assembly passed an amendment to Article 87-7 of the Restriction of Special Taxation Act on December 2, 2026. Individuals investing up to KRW 50 million in public REITs through a dedicated account keep the 9% separate tax rate (9.9% with local tax) without the old three-year holding requirement, for dividends through 2029, but REITs with more than 30% overseas real estate (exact ratio set by decree) no longer qualify. Promulgation and decree details should be confirmed.",
+   "title": "South Korea: public-offering REIT dividend separate-taxation account revised and extended to 2029"
   },
   "2026-12-03-in-sebi-sponsor-exit-offer": {
    "date": "2026-12-03",
@@ -4246,6 +4256,29 @@
     "Nebraska: the Department of Revenue's Chapter 24 corporate income tax regulations mention regulated investment companies but not REITs or the dividends-paid deduction; flag stays false",
     "Alaska: the 2025 Form 6000 instructions were located but could not be retrieved; REIT combined-group treatment and forms flags stay false",
     "Mexico: SAT information-return guides found, but the FIBRA trustee's specific filing names and dates could not be confirmed against a readable SAT page; filings flag stays false"
+   ]
+  },
+  "2026-12-17": {
+   "added": [],
+   "attention": [
+    "Colorado: Amendment 87 graduated rates (3.7%–8.4%) apply from 2027 but a constitutional challenge is pending; 2027 estimates should use the new brackets once the Department of Revenue publishes 2027 forms.",
+    "South Korea: confirm promulgation of the Art. 87-7 amendment and the decree's overseas-asset ratio before advising individual REIT investors.",
+    "Vermont and South Carolina: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Kansas, Michigan, Montana and Nebraska: REIT treatment rests on the absence of any REIT provision; still unverified.",
+    "GitHub: rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "South Korea: public-offering REIT separate-taxation account revised (Restriction of Special Taxation Act Art. 87-7, passed Dec 2, 2026), per Law Times/Jipyong",
+    "Colorado: Amendment 87 proclaimed by the Governor on Dec 8, 2026, with a constitutional challenge pending, per KPMG This Week in State Tax (Dec 14, 2026)"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-17",
+   "summary": "Checked federal (IRS written determinations, Form 1120-REIT drafts, adviser REIT news), state (KPMG and adviser rate, captive REIT and dividends-paid deduction news) and international sources since Dec 16; recorded South Korea's revised public-REIT dividend tax account and updated Colorado's Amendment 87 status. State and country coverage lists are complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Montana: MCA 15-31-325 (dividends under water's-edge rules) has no REIT or dividends-paid deduction provision; REIT treatment still rests on silence, flag stays false",
+    "Kansas: the 2026 corporate tax booklet (K-120, K-121) does not mention REITs; combined-report treatment unconfirmed, flag stays false",
+    "South Carolina: SCDOR PLR 92-7 treats a qualified REIT subsidiary as part of its parent REIT but does not address the dividends-paid deduction; flag stays false"
    ]
   }
  }
