@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-17",
-   "nextCheck": "2026-12-18"
+   "lastChecked": "2026-12-18",
+   "nextCheck": "2026-12-19"
   }
  },
  "federal": {
@@ -157,9 +157,9 @@
   },
   "sec-datacenter": {
    "appliesTo": "sector:datacenter",
-   "citation": "Treas. Reg. §1.856-10(d) and (g), Example 6; §856(d)(7)",
+   "citation": "Treas. Reg. §1.856-10(d) and (g), Example 6; §856(d)(7); Treas. Reg. §1.856-3(g); PLR 202551040",
    "order": 32,
-   "text": "Buildings and their structural components are real property. In the regulations' data center example, the HVAC, security, fire suppression and humidity control systems are listed structural components, and the electrical and telecommunications infrastructure is also treated as structural components under the facts-and-circumstances factors. Services beyond those customary for the space, such as some interconnection services, may need to be provided through a TRS.",
+   "text": "Buildings and their structural components are real property. In the regulations' data center example, the HVAC, security, fire suppression and humidity control systems are listed structural components, and the electrical and telecommunications infrastructure is also treated as structural components under the facts-and-circumstances factors. Services beyond those customary for the space, such as some interconnection services, may need to be provided through a TRS. Where a REIT leases space to or from a joint venture it partly owns, PLR 202551040 left the rent matching the REIT's capital interest out of the income tests to avoid counting it twice; that ruling binds only the taxpayer that requested it.",
    "title": "Data centers",
    "verified": true
   },
@@ -205,9 +205,9 @@
   },
   "sec-timber": {
    "appliesTo": "sector:timber",
-   "citation": "§857(b)(6)(D); §856(c)(5)(H), (c)(10); §631(b)",
+   "citation": "§857(b)(6)(D); §856(c)(5)(H), (c)(10); §631(b); PLRs 202536023, 202536024",
    "order": 34,
-   "text": "Sales of timber property can use a separate prohibited transactions safe harbor in §857(b)(6)(D): the property was held at least 2 years in the trade or business of producing timber, timber-related capital spending in the prior 2 years is no more than 30% of the net selling price (and other capital spending no more than 5%), the sales price is not based on income or profits, and either no more than 7 sales in the year or the 10%/20% basis or value limits are met (if more than 7 sales, marketing must be done through an independent contractor or a TRS). The explicit statutory rule in §856(c)(5)(H) treating §631(a) and §631(b) timber gains as real property gains does not apply to dispositions after the termination date defined in §856(c)(10), so confirm current treatment of timber cutting contracts with an adviser. Harvesting and processing are usually done in a TRS.",
+   "text": "Sales of timber property can use a separate prohibited transactions safe harbor in §857(b)(6)(D): the property was held at least 2 years in the trade or business of producing timber, timber-related capital spending in the prior 2 years is no more than 30% of the net selling price (and other capital spending no more than 5%), the sales price is not based on income or profits, and either no more than 7 sales in the year or the 10%/20% basis or value limits are met (if more than 7 sales, marketing must be done through an independent contractor or a TRS). The explicit statutory rule in §856(c)(5)(H) treating §631(a) and §631(b) timber gains as real property gains does not apply to dispositions after the termination date defined in §856(c)(10), so confirm current treatment of timber cutting contracts with an adviser. Harvesting and processing are usually done in a TRS. In private rulings released September 5, 2025, the IRS treated income from issuing carbon offset credits and grants reimbursing reforestation costs as qualifying income; those rulings bind only the taxpayers that requested them and do not cover selling offsets.",
    "title": "Timberland",
    "verified": true
   },
@@ -1544,7 +1544,7 @@
     {
      "form": "BET",
      "name": "Business Enterprise Tax Return",
-     "note": "Required when gross receipts or the enterprise value tax base exceed $281,000 (periods beginning on or after Jan 1, 2023)"
+     "note": "Required when gross receipts or the enterprise value tax base exceed $281,000; the threshold becomes $400,000 from January 1, 2027 (HB 155, Ch. 280 of 2026)"
     },
     {
      "form": "BT-EXT",
@@ -1567,7 +1567,7 @@
    "minTax": 0,
    "name": "New Hampshire",
    "rate": 7.5,
-   "rateNote": "Flat 7.5% business profits tax for taxable periods ending on or after Dec 31, 2023 (RSA 77-A:2). A return is required when gross business income exceeds $103,000 (periods beginning 2023–2024; adjusted biennially for inflation). The 0.55% business enterprise tax is not modeled.",
+   "rateNote": "Flat 7.5% business profits tax for taxable periods ending on or after Dec 31, 2023 (RSA 77-A:2). A return is required when gross business income exceeds $103,000 (periods beginning 2023–2024; adjusted biennially for inflation). The 0.55% business enterprise tax is not modeled. From January 1, 2027, HB 155 (2026) allows automatic cuts to the business enterprise tax rate, down to 0.25%, when certified surplus targets are met.",
    "rateSource": "https://revenue.nh.gov/resource-center/frequently-asked-questions/business-profits-tax",
    "rateYear": 2026,
    "sourceName": "New Hampshire Code of Administrative Rules, Rev 300 (Business Profits Tax)",
@@ -1897,7 +1897,7 @@
   },
   "SC": {
    "captive": "No captive REIT addback found in S.C. Code §12-6-50 or the 2025 SC1120 instructions; not otherwise confirmed.",
-   "citation": "S.C. Code §§12-6-50, 12-6-530, 12-20-50, 12-20-110; SCDOR Rev. Rul. 05-11",
+   "citation": "S.C. Code §§12-6-40, 12-6-50, 12-6-530, 12-20-50, 12-20-110; SCDOR Rev. Rul. 05-11; South Carolina Corporate Income Taxes (2006) §.03(C)(7)",
    "code": "SC",
    "exemption": 0,
    "forms": [
@@ -1924,18 +1924,18 @@
     }
    ],
    "formsVerified": true,
-   "lastVerified": "2026-11-20",
+   "lastVerified": "2026-12-18",
    "minTax": 0,
    "name": "South Carolina",
    "rate": 5,
    "rateNote": "Flat 5% of South Carolina taxable income (S.C. Code §12-6-530). The separate corporate license fee ($15 plus 0.1% of capital and paid-in surplus, $25 minimum; trust-form REITs exempt) is not modeled.",
    "rateSource": "https://www.scstatehouse.gov/code/t12c006.php",
    "rateYear": 2026,
-   "sourceName": "SCDOR, Instructions for C and S Corporation Income Tax Returns (June 2025)",
-   "sourceUrl": "https://dor.sc.gov/forms-site/Forms/SC1120I.pdf",
-   "summary": "South Carolina starts from federal taxable income and adopts the Internal Revenue Code with the exceptions listed in S.C. Code §12-6-50. IRC §§856–860 are not on that list, but the excluded range IRC §§531–564 includes §561, the section that defines the dividends-paid deduction a REIT uses under §857, so whether a REIT's federal dividends-paid deduction fully carries through is not confirmed by explicit guidance. REITs organized as trusts and taxed under IRC §857 are exempt from the annual corporate license fee, but REITs organized as corporations pay it (2025 SC1120 instructions; Rev. Rul. 05-11). No captive REIT addback was found.",
+   "sourceName": "S.C. Code Title 12, Chapter 6; SCDOR SC1120 Instructions (June 2025); South Carolina Corporate Income Taxes manual (2006)",
+   "sourceUrl": "https://www.scstatehouse.gov/code/t12c006.php",
+   "summary": "South Carolina starts from federal taxable income and adopts the Internal Revenue Code with the exceptions in S.C. Code §12-6-50. The Department of Revenue's corporate income tax manual (2006) says REITs are generally taxed the same way as for federal purposes, because South Carolina adopts IRC §§856–859, so the federal dividends-paid deduction is expected to carry through. The manual does not name the deduction, and the state does not adopt IRC §§531–564, which include the §561 definition of it; that exclusion was already in place when the manual was written. REITs organized as trusts and taxed under IRC §857 are exempt from the annual corporate license fee, but REITs organized as corporations pay it (June 2025 SC1120 instructions; Rev. Rul. 05-11). No captive REIT addback was found.",
    "treatment": "conf",
-   "verified": false,
+   "verified": true,
    "wholeIncome": true
   },
   "TN": {
@@ -2395,24 +2395,31 @@
   },
   "cn": {
    "country": "China",
-   "distribution": "China has no REIT tax regime that removes entity-level tax. Public REITs are closed-end securities investment funds that hold property through an asset-backed securities plan and a project company; the project company pays enterprise income tax on its profits. The Shanghai Stock Exchange's public REIT overview confirms that at least 90% of the fund's annual distributable amount must be paid to investors and that more than 80% of fund assets must be held in real estate asset-backed securities.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-12",
+   "distribution": "China has no REIT tax regime that removes entity-level tax. Public REITs are closed-end securities investment funds that hold property through an asset-backed securities plan and a project company; the project company pays enterprise income tax on its profits. Under the CSRC Guidelines (art. 30), at least 90% of the fund's annual distributable amount must be paid to investors in cash, at least once a year, and (arts. 2 and 25) more than 80% of fund assets must be held in real estate asset-backed securities.",
+   "filingsVerified": true,
+   "lastVerified": "2026-12-18",
    "leverage": "Under the final CSRC infrastructure REIT Guidelines (7 Aug 2020), existing project borrowings may stay in place only if used for operations, maintenance or acquisitions and the REIT's total assets do not exceed 140% of its net assets; post-IPO acquisition loans may not exceed 20% of net assets. Norton Rose Fulbright (June 2026) reports that commercial real estate REITs under the December 2025 CSRC pilot notice follow the existing infrastructure REIT framework for establishment, fundraising and operation, so the same limits are expected to apply; no separate commercial REIT leverage rule was found.",
    "localFilings": [
     {
-     "form": "Enterprise income tax return",
-     "name": "Annual enterprise income tax filing by the project company (the fund itself is not taxed as a REIT)"
+     "due": "Within 5 months after year end (May 31)",
+     "form": "Enterprise Income Tax Annual Return (Type A, main form A100000)",
+     "name": "Annual enterprise income tax settlement by the project company (the fund itself is not taxed as a REIT)",
+     "note": "Form set revised by STA Announcement 2025 No. 1 for 2024 and later years"
+    },
+    {
+     "due": "Within 15 days after the end of each month or quarter",
+     "form": "Enterprise income tax provisional return",
+     "name": "Monthly or quarterly enterprise income tax prepayment by the project company"
     }
    ],
    "order": 25,
-   "ownership": "The original owner must subscribe for a strategic tranche (reported as at least 20% of units, locked up for five years); most of the remainder is placed with professional institutional investors.",
+   "ownership": "The original owner or its affiliates under common control must take at least 20% of the offering as a strategic placement; that first 20% is locked up for at least 60 months from listing and any excess for at least 36 months, with no pledging (CSRC Guidelines, art. 18). Other professional institutions may take strategic placements with a lock-up of at least 12 months, and at least 70% of the public offering left after strategic placement goes to offline institutional investors (art. 19).",
    "recent": "Dec 31, 2025: CSRC announced the commercial real estate REIT pilot, effective immediately (priority to shopping centres, retail, offices and hotels; proceeds may not fund residential land purchases). Apr 24, 2026: CSRC approved registration of the first four commercial real estate REITs after Shanghai Stock Exchange review; 17 had been accepted by then. MOF/STA Announcement [2022] No. 3 tax deferral on contributions remains the main tax relief.",
    "regime": "C-REITs (public infrastructure and commercial real estate REITs; no tax-transparent REIT regime)",
-   "sourceName": "CBRE brief (Dec 17, 2025); Chambers Real Estate 2026 – China; Orbitax on MOF/STA Announcement 2022 No. 3",
-   "sourceUrl": "https://www.cbre.com/insights/briefs/c-reit-expansion-unlocks-exit-channels-for-office-and-hotel-assets",
+   "sourceName": "CSRC Announcement [2020] No. 54 (AllBright Law text); STA Announcement 2025 No. 1; PwC Tax Summaries – China; CBRE brief (Dec 17, 2025)",
+   "sourceUrl": "https://www.allbrightlaw.com/CN/10531/e38772dfa374074b.aspx",
    "tests": "Under the CSRC Guidelines for Publicly Offered Infrastructure Securities Investment Funds (CSRC Announcement [2020] No. 54), more than 80% of fund assets must be invested in infrastructure asset-backed securities that hold the project company. Eligible assets were infrastructure (later including affordable rental housing); a CSRC pilot announced in late 2025 extends public REITs to commercial real estate such as shopping centres, offices and hotels, with exchange fast-track review from 2026. MOF/STA Announcement [2022] No. 3 gives tax-deferral relief when infrastructure assets are contributed to the project company and transferred into a REIT (effective from 1 January 2021).",
-   "verified": false
+   "verified": true
   },
   "de": {
    "country": "Germany",
@@ -2519,6 +2526,7 @@
    ],
    "order": 11,
    "ownership": "Unit trust authorized by the SFC with an independent trustee and a management company; listing on the Stock Exchange of Hong Kong is mandatory. No minimum capital and no restriction on foreign unitholders.",
+   "recent": "Proposals, not yet enacted: a bill gazetted October 30, 2026 would give REITs a statutory scheme of arrangement and a 90% squeeze-out, and the government plans a 2027 bill waiving stamp duty on non-residential property moved into REITs newly listing in Hong Kong.",
    "regime": "HK REIT",
    "sourceName": "Hong Kong Inland Revenue Department, Profits Tax Return and Property Tax Return FAQs",
    "sourceUrl": "https://www.ird.gov.hk/eng/faq/pty.htm",
@@ -2980,6 +2988,16 @@
    "summary": "For an outdoor industrial storage REIT, the IRS treated charges for electricity drawn from tenant-only EV charging stations, including a markup meant to recover installation and upkeep costs, as analogous to submetered utilities: a customary service producing rents from real property, not impermissible tenant service income. Separately charged amenity access fees were not rent but did not taint other rents.",
    "title": "PLR 202530005: EV charging electricity sold at a markup is rents from real property"
   },
+  "2025-09-05-us-plr-timber-offsets": {
+   "date": "2025-09-05",
+   "effective": "Released September 5, 2025 (added to this log December 18, 2026)",
+   "jurisdiction": "United States",
+   "sourceName": "IRS PLR 202536023; EY Tax News 2026-1068",
+   "sourceUrl": "https://www.irs.gov/pub/irs-wd/202536023.pdf",
+   "status": "ruling",
+   "summary": "Using its §856(c)(5)(J)(ii) authority, the IRS treated a timberland REIT's income from issuing carbon offset credits, and grants reimbursing actual reforestation costs, as qualifying income for the 75% and 95% tests. PLR 202536024 also treated a wildfire damage settlement as qualifying and excluded the reimbursed legal fees from gross income. Selling offsets was not ruled on, and each ruling binds only the taxpayer that requested it.",
+   "title": "PLRs 202536023 and 202536024: timberland carbon offset, reforestation grant and wildfire settlement income"
+  },
   "2025-12-15-us-892-proposed": {
    "date": "2025-12-15",
    "effective": "Proposed; not yet final",
@@ -2989,6 +3007,16 @@
    "status": "proposed",
    "summary": "Proposed regulations include an example where a sovereign wealth fund with veto rights over distributions, major capital spending, new equity and the budget may have effective control and lose §892 benefits. This could affect co-investments structured through private REITs.",
    "title": "Proposed §892 regulations could affect sovereign fund private REIT joint ventures"
+  },
+  "2025-12-19-us-plr-jv-rent": {
+   "date": "2025-12-19",
+   "effective": "Released December 19, 2025 (added to this log December 18, 2026)",
+   "jurisdiction": "United States",
+   "sourceName": "IRS PLR 202551040; EY Tax News 2026-1067",
+   "sourceUrl": "https://www.irs.gov/pub/irs-wd/202551040.pdf",
+   "status": "ruling",
+   "summary": "For a data center REIT that leases space to or from joint ventures it partly owns, the IRS ruled that the part of the rent matching the REIT's capital interest in the venture is left out of the 75% and 95% income tests, because the REIT already counts its share of the venture's income under Treas. Reg. §1.856-3(g). The ruling does not decide whether the underlying income qualifies and binds only the taxpayer.",
+   "title": "PLR 202551040: rent between a REIT and its own joint ventures excluded to avoid double counting"
   },
   "2025-12-22-us-plr-carbon-storage": {
    "date": "2025-12-22",
@@ -3079,6 +3107,16 @@
    "status": "ruling",
    "summary": "The IRS ruled that loans between a REIT and its joint venture partnerships, to the extent of the REIT's capital interest, are disregarded in applying the §856(c)(4) asset tests, and the REIT's share of loans from the joint ventures is likewise excluded. A private letter ruling binds only the taxpayer that requested it.",
    "title": "PLR: loans between a REIT and its joint ventures disregarded for asset tests"
+  },
+  "2026-07-10-nh-bet-threshold": {
+   "date": "2026-07-10",
+   "effective": "January 1, 2027; no rate reduction found to have been certified yet",
+   "jurisdiction": "New Hampshire",
+   "sourceName": "NHLA bill record for HB 155 (2026); RSM third quarter 2026 state tax update",
+   "sourceUrl": "https://bills.nhliberty.org/bills/2026/HB155",
+   "status": "enacted",
+   "summary": "HB 155 (Chapter 280 of 2026) raises the business enterprise tax return threshold to $400,000 of gross receipts or enterprise value tax base. It also lowers the 0.55% rate by 0.05 point for each full $100 million of certified business tax surplus, with a 0.25% floor and conditions that can suspend cuts. This matters to REITs because the tax base includes dividends paid; the 7.5% business profits tax is unchanged.",
+   "title": "New Hampshire raises business enterprise tax filing threshold and sets up automatic rate cuts"
   },
   "2026-08-18-in-dividend-exemption": {
    "date": "2026-08-18",
@@ -3179,6 +3217,16 @@
    "summary": "The Autumn Budget 2026 proposes ending sovereign immunity for UK real estate from 1 January 2029. Sovereigns would remain institutional investors for UK REIT purposes, the holder-of-excessive-rights rules would aggregate their connected vehicles, and an optional UK sovereign REIT holding company would pay 15% on gross PIDs. Consultation closes 20 January 2027; legislation expected in Finance Bill 2027-28.",
    "title": "Sovereign investor tax status and sovereign REIT holding company (consultation)"
   },
+  "2026-10-30-hk-reit-scheme-bill": {
+   "date": "2026-10-30",
+   "effective": "Not yet enacted; mostly on gazettal of the ordinance if passed",
+   "jurisdiction": "Hong Kong",
+   "sourceName": "Hong Kong Legislative Council, Securities and Futures (Amendment) Bill 2026",
+   "sourceUrl": "https://www.legco.gov.hk/yr2026/english/bills/b202610301.pdf",
+   "status": "proposed",
+   "summary": "The Securities and Futures (Amendment) Bill 2026 would let REITs use court-sanctioned schemes of arrangement (75% unitholder approval, with extra limits on takeovers) and allow compulsory buy-outs once an offeror reaches 90% of the units under offer. It is a regulatory proposal, not a tax change, and no record of its passage was found.",
+   "title": "Hong Kong bill would create a statutory scheme and squeeze-out route for REITs"
+  },
   "2026-11-03-nc-income-tax-cap": {
    "date": "2026-11-03",
    "effective": "Upon certification; taxable years beginning on or after 1 Jan 2027",
@@ -3188,6 +3236,16 @@
    "status": "enacted",
    "summary": "Voters approved the constitutional amendment proposed by S.L. 2026-4 (S.B. 1080), cutting the maximum rate on incomes, individual and corporate, from 7% to 3.5% for taxable years beginning on or after January 1, 2027. North Carolina's corporate rate is already 2% for 2026 and scheduled to fall further, so the cap does not change current REIT or captive REIT estimates.",
    "title": "North Carolina lowers constitutional income tax rate cap to 3.5%"
+  },
+  "2026-11-06-hk-reit-stamp-duty-waiver": {
+   "date": "2026-11-06",
+   "effective": "Not yet enacted; bill planned for the first half of 2027",
+   "jurisdiction": "Hong Kong",
+   "sourceName": "Hong Kong LegCo Panel on Financial Affairs paper, 6 November 2026; KPMG China tax alert 21",
+   "sourceUrl": "https://www.legco.gov.hk/yr2026/english/panels/fa/papers/fa20261106cb1-1365-6-e.pdf",
+   "status": "proposed",
+   "summary": "The government proposes waiving stamp duty when non-residential property, or shares in companies holding mainly such property, is transferred into a REIT that lists in Hong Kong within six months. The assets and the listing must be kept for two years or the duty is repaid. REITs already listed in Hong Kong would not qualify.",
+   "title": "Hong Kong proposes stamp duty waiver on property moved into newly listing REITs"
   },
   "2026-11-13-mx-lif-2027-fibra": {
    "date": "2026-11-13",
@@ -4279,6 +4337,37 @@
     "Montana: MCA 15-31-325 (dividends under water's-edge rules) has no REIT or dividends-paid deduction provision; REIT treatment still rests on silence, flag stays false",
     "Kansas: the 2026 corporate tax booklet (K-120, K-121) does not mention REITs; combined-report treatment unconfirmed, flag stays false",
     "South Carolina: SCDOR PLR 92-7 treats a qualified REIT subsidiary as part of its parent REIT but does not address the dividends-paid deduction; flag stays false"
+   ]
+  },
+  "2026-12-18": {
+   "added": [],
+   "attention": [
+    "New Hampshire: REITs close to the filing threshold should recheck business enterprise tax filing for periods starting in 2027.",
+    "South Carolina: the state manual does not name the dividends-paid deduction, and the state does not adopt IRC §561; confirm before relying on the deduction for a large distribution.",
+    "Federal: H.R. 11373 (IRS administration and SECURE 2.0 corrections) passed both chambers and awaits signature; press coverage mentions no REIT provision, but the bill text was not reviewed.",
+    "Colorado: Amendment 87 graduated rates apply from 2027 but a legal challenge is pending.",
+    "South Korea: confirm promulgation of the Art. 87-7 amendment and the decree's overseas-asset ratio before advising individual REIT investors.",
+    "Vermont: whether a REIT keeps its dividends-paid deduction is still unconfirmed.",
+    "Alaska, Kansas, Michigan, Montana and Nebraska: REIT treatment is still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "Timberland: PLRs 202536023 and 202536024 on carbon offsets, reforestation grants and wildfire settlements, per the IRS",
+    "Data centers: PLR 202551040 on rent between a REIT and its joint ventures, per the IRS",
+    "New Hampshire: business enterprise tax filing threshold rises to $400,000 from Jan 1, 2027 (HB 155, Ch. 280 of 2026), per the NHLA bill record and RSM",
+    "Hong Kong (proposed): statutory scheme and squeeze-out route for REITs, per the Legislative Council bill",
+    "Hong Kong (proposed): stamp duty waiver for newly listing REITs, per the Legislative Council paper"
+   ],
+   "changesFound": 5,
+   "date": "2026-12-18",
+   "summary": "Checked federal, state and international sources since Dec 17; no REIT tax change dated since the last review was found. Five earlier items missing from the log were added: two IRS private ruling entries, New Hampshire's business enterprise tax law, and two Hong Kong proposals. The IRS list available today ran only to the Dec 11 release, so any Dec 18 rulings still need checking.",
+   "title": "Daily rule review",
+   "verified": [
+    "South Carolina: REIT treatment confirmed against S.C. Code §§12-6-40 and 12-6-50, the June 2025 SC1120 instructions and the state's 2006 corporate income tax manual, which says REITs are generally taxed as they are federally",
+    "China: the 20% original-owner placement, 60-month lock-up, 90% distribution and leverage limits confirmed against the text of CSRC Announcement [2020] No. 54; annual return form confirmed against STA Announcement 2025 No. 1 and deadlines against PwC",
+    "Alaska: the 2024 and 2025 Form 6000 instructions were found but could not be opened; flags stay false",
+    "Vermont: the 2025 Form CO-411 instructions were found but could not be opened; flag stays false",
+    "Kansas: a search found no Department of Revenue guidance on a REIT's dividends-paid deduction; flag stays false"
    ]
   }
  }
