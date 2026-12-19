@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-18",
-   "nextCheck": "2026-12-19"
+   "lastChecked": "2026-12-19",
+   "nextCheck": "2026-12-20"
   }
  },
  "federal": {
@@ -193,6 +193,14 @@
    "order": 37,
    "text": "Percentage rent based on a fixed percentage of a tenant's gross receipts or sales qualifies. Rent that depends in whole or in part on anyone's net income or profits from the property does not.",
    "title": "Retail",
+   "verified": true
+  },
+  "sec-specialty-marinas": {
+   "appliesTo": "sector:specialty",
+   "citation": "§856(c)(2)–(5), (d)(1), (d)(7), (d)(8)(A); Treas. Reg. §1.856-10(d)(2); Rev. Rul. 2004-24; PLRs 202651009 and 202651010",
+   "order": 40,
+   "text": "In two 2026 private letters, the IRS treated wet slip, dry slip, trailer storage, RV storage and RV site fees as rents from real property where the fees were fixed, tenants were unrelated, personal property was 15% or less of the rent and only customary services were included. Floating docks fixed by pilings or embedded anchors counted as real property because they were designed to stay in place and costly to remove. Pool-pass income was treated as non-qualifying. Private letters bind the IRS only for the taxpayers that received them, so other marina owners should test their own facts.",
+   "title": "Marinas and RV sites",
    "verified": true
   },
   "sec-storage": {
@@ -3336,6 +3344,26 @@
    "status": "ruling",
    "summary": "The IRS ruled that fees a cold-storage warehouse REIT's non-TRS subsidiaries charge for 'tempering' (bringing stored goods up to the right temperature) are a customary service akin to supplying heat, so they count as rents from real property rather than impermissible tenant service income. Using its §856(c)(5)(J)(ii) authority, the IRS also treated property insurance and business interruption proceeds from damaged warehouses as qualifying income for the 75% and 95% tests. Binding only on the taxpayer.",
    "title": "PLR 202649005: cold-storage tempering fees and casualty insurance proceeds treated as qualifying REIT income"
+  },
+  "2026-12-16-us-hr11373-1099-div-deadline": {
+   "date": "2026-12-16",
+   "effective": "If signed, returns for calendar years beginning after December 31, 2027 (first due January 31, 2029)",
+   "jurisdiction": "United States",
+   "sourceName": "U.S. House, text of H.R. 11373 (§2905); passage per EY Tax News 2026-2702 and KPMG",
+   "sourceUrl": "https://docs.house.gov/billsthisweek/20261214/H11373_SUS_xml.pdf",
+   "status": "proposed",
+   "summary": "Congress cleared H.R. 11373 on December 16, 2026, and no record of the President's signature was found as of December 19. Section 2905 would require electronically filed information returns under several Code sections, including §6042 (dividends, reported on Form 1099-DIV), to reach the IRS by January 31 instead of March 31. A review of the House-passed text found no change to the REIT qualification rules.",
+   "title": "H.R. 11373 (awaiting signature) would move the IRS e-filing deadline for Form 1099-DIV to January 31"
+  },
+  "2026-12-18-us-plr-marina-docks-slips": {
+   "date": "2026-12-18",
+   "effective": "Letters dated Sep 17, 2026, released Dec 18, 2026; binding only on the taxpayers",
+   "jurisdiction": "United States",
+   "sourceName": "IRS, PLR 202651009 (parallel letter: PLR 202651010)",
+   "sourceUrl": "https://www.irs.gov/pub/irs-wd/202651009.pdf",
+   "status": "ruling",
+   "summary": "In two parallel letters about a marina joint venture, the IRS ruled that floating docks held by pilings or by embedded winch-and-cable anchors are real estate assets, and that wet slip, dry slip, trailer storage, RV storage and RV site fees are rents from real property. Customary utilities, security, cleaning and unattended tenant parking did not create impermissible tenant service income, and qualifying rent from the REIT's own TRS counts under the 90% limited rental exception. The letters rest on the taxpayers' representations and treat pool-pass income as non-qualifying.",
+   "title": "PLRs 202651009 and 202651010: marina floating docks are real property, and slip and storage fees are rents"
   }
  },
  "reviews": {
@@ -4368,6 +4396,38 @@
     "Alaska: the 2024 and 2025 Form 6000 instructions were found but could not be opened; flags stay false",
     "Vermont: the 2025 Form CO-411 instructions were found but could not be opened; flag stays false",
     "Kansas: a search found no Department of Revenue guidance on a REIT's dividends-paid deduction; flag stays false"
+   ]
+  },
+  "2026-12-19": {
+   "added": [
+    "Marinas and RV sites rule for specialty REITs"
+   ],
+   "attention": [
+    "H.R. 11373: confirm whether it is signed; REITs and transfer agents would then have two fewer months to e-file Forms 1099-DIV, starting with 2028 dividends.",
+    "Marina and RV owners: PLRs 202651009 and 202651010 are helpful but cannot be cited as precedent; dock anchoring and service arrangements need a fact-by-fact review.",
+    "New Hampshire: REITs close to the filing threshold should recheck business enterprise tax filing for periods starting in 2027.",
+    "South Carolina: the state manual does not name the dividends-paid deduction; confirm before relying on it for a large distribution.",
+    "Colorado: Amendment 87 graduated rates apply from 2027 but a legal challenge is pending.",
+    "South Korea: confirm promulgation of the Art. 87-7 amendment and the decree's overseas-asset ratio before advising individual REIT investors.",
+    "Alaska, Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because that repository is not authorized for this scheduled task, so the user's own websites were not updated today."
+   ],
+   "changed": [
+    "Marinas: PLRs 202651009 and 202651010 on floating docks, slip and storage fees, services and TRS rent, per the IRS",
+    "Federal (awaiting signature): H.R. 11373 §2905 would move the e-filing deadline for Form 1099-DIV to January 31 for calendar years after 2027, per the House bill text"
+   ],
+   "changesFound": 2,
+   "date": "2026-12-19",
+   "summary": "Checked federal, state and international sources since Dec 18. Recorded two parallel IRS marina rulings released Dec 18 and a Form 1099-DIV filing deadline change in H.R. 11373, which awaits signature; no new state or international REIT tax change was found.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: the House-passed text was searched for REIT provisions; none was found apart from the information return deadline in §2905",
+    "IRS Dec 18 release: written determinations 202651002 through 202651016 checked by subject or text; only 202651009 and 202651010 concern REITs. 202651001 could not be opened",
+    "Alaska: the 2025 Form 6000 instructions were located but could not be opened; flags stay false",
+    "Michigan: the Treasury's corporate income tax FAQ and an older (2019) Form 4891 do not mention REITs; flag stays false",
+    "Nebraska: the Department of Revenue's business income tax FAQ does not mention REITs; flag stays false",
+    "Vermont: the unitary combined reporting regulation (Reg. §1.5862(d)) covers dividends between group members but does not mention REITs; flag stays false",
+    "Kansas and Montana: searches found no state guidance on a REIT's dividends-paid deduction; flags stay false"
    ]
   }
  }
