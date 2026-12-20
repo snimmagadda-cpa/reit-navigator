@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-19",
-   "nextCheck": "2026-12-20"
+   "lastChecked": "2026-12-20",
+   "nextCheck": "2026-12-21"
   }
  },
  "federal": {
@@ -43,12 +43,12 @@
    "threshold": 95
   },
   "iss10": {
-   "citation": "§856(c)(4)(B)(iii)(II)–(III)",
+   "citation": "§856(c)(4)(B)(iv)(II)–(III)",
    "label": "10% vote and value tests",
    "threshold": 10
   },
   "iss5": {
-   "citation": "§856(c)(4)(B)(iii)(I)",
+   "citation": "§856(c)(4)(B)(iv)(I)",
    "label": "5% single-issuer test",
    "threshold": 5
   },
@@ -837,7 +837,7 @@
     }
    ],
    "formsVerified": true,
-   "lastVerified": "2026-10-28",
+   "lastVerified": "2026-12-20",
    "name": "Illinois",
    "rate": 9.5,
    "rateNote": "7% income tax plus 2.5% personal property replacement tax.",
@@ -1166,8 +1166,8 @@
    "wholeIncome": false
   },
   "MI": {
-   "captive": "No captive REIT addback found in MCL 206.623 or the Form 4891 instructions; not otherwise confirmed.",
-   "citation": "MCL 206.623; Michigan Income Tax Act Part 2 (Corporate Income Tax)",
+   "captive": "No captive REIT addback found in MCL 206.623 or the Form 4891 instructions. A majority-owned REIT can instead be pulled into its owner's unitary business group (RAB 2022-23); the bulletin does not say how the REIT's dividends-paid deduction is treated there.",
+   "citation": "MCL 206.607, 206.611(6), 206.623; RAB 2022-23; Michigan Income Tax Act Part 2 (Corporate Income Tax)",
    "code": "MI",
    "forms": [
     {
@@ -1207,7 +1207,7 @@
    "rateYear": 2026,
    "sourceName": "Michigan Department of Treasury, 2025 CIT forms (standard taxpayers), CIT filing requirements and 2025 Form 4891 instructions; MCL 206.623",
    "sourceUrl": "https://www.michigan.gov/taxes/business-taxes/cit/detail/michigan-corporate-income-tax-cit/filing-requirements",
-   "summary": "Michigan's 6% corporate income tax starts from a taxpayer's business income (federal taxable income) with the adjustments in MCL 206.623, none of which mention REITs or the dividends-paid deduction, so a REIT's federal dividends-paid deduction appears to flow through. No captive REIT addback was found. Whether a corporate-owned REIT must be included in its owner's unitary business group return is not confirmed.",
+   "summary": "Michigan's 6% corporate income tax starts from a taxpayer's business income (federal taxable income) with the adjustments in MCL 206.623, none of which mention REITs or the dividends-paid deduction, so a REIT's federal dividends-paid deduction appears to flow through; that point is not confirmed by explicit guidance. Treasury's Revenue Administrative Bulletin 2022-23 says a REIT may have to be included in its owner's unitary business group when the more-than-50% control test and one of the relationship tests are met, even though federal rules keep it out of the consolidated return.",
    "treatment": "conf",
    "verified": false
   },
@@ -1992,10 +1992,10 @@
    ],
    "formsSource": "https://comptroller.texas.gov/taxes/franchise/filing-requirements.php",
    "formsVerified": true,
-   "lastVerified": "2026-10-28",
+   "lastVerified": "2026-12-20",
    "name": "Texas",
    "rate": 0.75,
-   "rateNote": "0.375% for retail or wholesale entities.",
+   "rateNote": "0.375% for retail or wholesale entities. The Comptroller lists the same rates and $2,650,000 no-tax-due threshold for report years 2026 and 2027.",
    "rateSource": "https://comptroller.texas.gov/taxes/franchise/",
    "rateYear": 2026,
    "sourceName": "34 Tex. Admin. Code §3.581",
@@ -2592,7 +2592,7 @@
    ],
    "order": 12,
    "ownership": "Trust registered with SEBI whose units are offered only by public issue and listed: REIT assets of at least ₹500 crore, an offer of at least ₹250 crore, at least 200 unitholders besides the sponsor group, no outside investor above 25% in the offer, and minimum public holding rules (Reg. 14).",
-   "recent": "Taxation and Other Laws (Amendment) Act, 2026 (assent 18 Aug 2026, generally effective 1 Apr 2026): unitholders' dividends are exempt whether or not the SPV chose the concessional tax regime, while the surcharge on such SPVs rises from 10% to 25%. CBDT Notification 157/2026 (Gazette 30 Nov 2026): for tax year 2026-27, no TDS under section 393(1) on dividends a business trust passes to unitholders from an SPV that has exercised the section 200 option; interest and rent components are unaffected. SEBI circular of 3 Dec 2026: on a change of sponsor, exit offers go only to unitholders who voted against the resolution, and public unitholding must be restored within one year if an exit offer pushes it below the minimum.",
+   "recent": "SEBI (REIT) (Second Amendment) Regulations, 2026 (effective 15 Oct 2026): common infrastructure is no longer limited to composite projects, industrial parks and SEZs, depository receipts may be issued on REIT units, and certain unitholder approvals need 75% of votes cast. Taxation and Other Laws (Amendment) Act, 2026 (assent 18 Aug 2026, generally effective 1 Apr 2026): unitholders' dividends are exempt whether or not the SPV chose the concessional tax regime, while the surcharge on such SPVs rises from 10% to 25%. CBDT Notification 157/2026 (Gazette 30 Nov 2026): for tax year 2026-27, no TDS under section 393(1) on dividends a business trust passes to unitholders from an SPV that has exercised the section 200 option; interest and rent components are unaffected. SEBI circular of 3 Dec 2026: on a change of sponsor, exit offers go only to unitholders who voted against the resolution, and public unitholding must be restored within one year if an exit offer pushes it below the minimum.",
    "regime": "InvIT / REIT (SEBI)",
    "sourceName": "SEBI (Real Estate Investment Trusts) Regulations, 2014, amended to 15 Oct 2026; Income Tax Department note on Form 76",
    "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792669152772.pdf",
@@ -2888,14 +2888,14 @@
   },
   "us": {
    "country": "United States",
-   "distribution": "At least 90% of REIT taxable income (excluding net capital gain); 4% excise tax if calendar-year distributions fall short of 85% of ordinary income.",
-   "lastVerified": "2026-10-28",
+   "distribution": "At least 90% of REIT taxable income, figured before the dividends-paid deduction and excluding net capital gain (§857(a)(1)); 4% excise tax if calendar-year distributions fall short of 85% of ordinary income plus 95% of capital gain net income (§4981).",
+   "lastVerified": "2026-12-20",
    "order": 1,
    "ownership": "At least 100 shareholders; five or fewer individuals may not own more than 50%. Listing not required.",
    "recent": "OBBBA (July 2025) raised the TRS limit to 25% and made the §199A deduction on REIT dividends permanent.",
    "regime": "REIT",
-   "sourceName": "NETSTREIT prospectus supplement (SEC)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001798100/000110465926046145/tm2612014-2_424b5.htm",
+   "sourceName": "26 U.S.C. §§856, 857 and 4981 (Cornell LII)",
+   "sourceUrl": "https://www.law.cornell.edu/uscode/text/26/856",
    "tests": "75% and 95% gross income tests; 75% real estate asset test; TRS securities limited to 25% of assets from 2026 (20% before).",
    "verified": true
   },
@@ -3076,6 +3076,16 @@
    "summary": "A reintroduced Senate bill would roll back the RIDEA rules that let health care REITs lease senior housing and care facilities to TRSs operated by independent contractors. Its prospects are uncertain.",
    "title": "Senate bill would repeal parts of RIDEA for health care REITs"
   },
+  "2026-02-15-us-1120reit-efile": {
+   "date": "2026-02-15",
+   "effective": "Mid-February 2026 (2025 Form 1120-REIT)",
+   "jurisdiction": "United States",
+   "sourceName": "IRS, Instructions for Form 1120-REIT (2025); Treas. Reg. §301.6011-5",
+   "sourceUrl": "https://www.irs.gov/instructions/i1120rei",
+   "status": "enacted",
+   "summary": "The IRS began accepting Form 1120-REIT electronically in mid-February 2026 (the exact day is not stated; the 15th is used here as a placeholder). A REIT that files 10 or more returns of any type in a calendar year, counting information, employment and excise returns, must e-file it unless the IRS grants a waiver. For returns due in 2026, the minimum penalty for filing more than 60 days late is the smaller of the tax due or $525.",
+   "title": "Form 1120-REIT can be filed electronically, and many REITs must e-file"
+  },
   "2026-03-18-us-revproc-2026-17": {
    "date": "2026-03-18",
    "effective": "Withdrawals due by Oct 15, 2026 (now closed)",
@@ -3184,6 +3194,16 @@
    "status": "ruling",
    "summary": "In a pending precedential opinion, the Office of Tax Appeals required a REIT to add back the dividends-paid deduction attributable to unitary intercompany dividends it had eliminated under R&TC §25106.",
    "title": "OTA denies double benefit on REIT intercompany dividends"
+  },
+  "2026-10-15-in-sebi-reit-second-amendment": {
+   "date": "2026-10-15",
+   "effective": "15 October 2026",
+   "jurisdiction": "India",
+   "sourceName": "SEBI (Real Estate Investment Trusts) Regulations, 2014, amended to 15 Oct 2026",
+   "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792669152772.pdf",
+   "status": "enacted",
+   "summary": "The SEBI (REIT) (Second Amendment) Regulations, 2026 stop limiting common infrastructure to composite projects, industrial parks and SEZs, and remove the separate clause for shareholdings in common-infrastructure companies (Reg. 18(5)(k)). Depository receipts may now be issued on REIT units, and the approvals in Reg. 22(6A) and 22(8)(a) need 75% of votes cast, excluding related parties, rather than 75% of unitholders by value. This is a regulatory change and does not alter REIT taxation.",
+   "title": "SEBI widens common infrastructure, allows depository receipts and changes voting tests for REITs"
   },
   "2026-10-23-us-plr-trs-election-extension": {
    "date": "2026-10-23",
@@ -4428,6 +4448,36 @@
     "Nebraska: the Department of Revenue's business income tax FAQ does not mention REITs; flag stays false",
     "Vermont: the unitary combined reporting regulation (Reg. §1.5862(d)) covers dividends between group members but does not mention REITs; flag stays false",
     "Kansas and Montana: searches found no state guidance on a REIT's dividends-paid deduction; flags stay false"
+   ]
+  },
+  "2026-12-20": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: no record of the President's signature was found as of today; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "REITs filing 10 or more returns of any type a year should confirm they can e-file Form 1120-REIT or request a waiver.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "South Carolina: the state manual does not name the dividends-paid deduction; confirm before relying on it for a large distribution.",
+    "Alaska, Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "Federal: Form 1120-REIT electronic filing, with mandatory e-filing for REITs filing 10 or more returns a year, per the IRS instructions",
+    "India: SEBI (REIT) (Second Amendment) Regulations, 2026, effective Oct 15, 2026, per SEBI"
+   ],
+   "changesFound": 2,
+   "date": "2026-12-20",
+   "summary": "Checked federal, state and international sources since Dec 19; no REIT tax change dated since the last review was found. Two earlier items missing from the log were added (electronic filing of Form 1120-REIT and India's October REIT regulation amendments), and two federal citations were corrected.",
+   "title": "Daily rule review",
+   "verified": [
+    "United States regime: 90% distribution, 4% excise tax, income and asset tests and the 25% taxable REIT subsidiary limit checked against 26 U.S.C. §§856, 857 and 4981",
+    "Federal 5% and 10% issuer tests: citations corrected to §856(c)(4)(B)(iv); thresholds unchanged",
+    "Illinois: captive REIT addback and exceptions confirmed against the 2025 Schedule M instructions; 9.5% rate against the Tax Foundation",
+    "Texas: REIT exclusion confirmed against 34 TAC §3.581; rates and the $2,650,000 threshold against the Comptroller",
+    "Michigan: RAB 2022-23 confirms a REIT may have to join its owner's unitary business group; the dividends-paid deduction is still not addressed, so the flag stays false",
+    "Alaska: the state's corporate income tax regulations (15 AAC 20) do not mention REITs, and the 2025 Form 6000 instructions could not be opened; flags stay false",
+    "Montana: the water's-edge dividend rule (ARM 42.26.312) does not mention REITs; flag stays false",
+    "Kansas and Nebraska: searches found no state guidance on a REIT's dividends-paid deduction; flags stay false"
    ]
   }
  }
