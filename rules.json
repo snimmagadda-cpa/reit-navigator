@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-20",
-   "nextCheck": "2026-12-21"
+   "lastChecked": "2026-12-21",
+   "nextCheck": "2026-12-22"
   }
  },
  "federal": {
@@ -273,40 +273,51 @@
      "rate": 9.4
     }
    ],
-   "captive": "No separate captive REIT addback found; instead a REIT meeting the 50% ownership test is included in the water's-edge combined group (per Form 6000 instructions, 2023 instructions; not confirmed for the current year).",
-   "citation": "AS 43.20.011(e) (rate schedule); Alaska Form 6000 Instructions",
+   "captive": "No separate captive REIT addback found. Instead, a REIT that meets the 50% ownership test must be included in the water's-edge combined group (2025 Form 6000 instructions).",
+   "citation": "AS 43.20.011(e) (rate schedule); 2025 Alaska Form 6000 Instructions",
    "code": "AK",
    "exemption": 0,
    "forms": [
     {
-     "due": "Within 30 days after the federal due date (generally the 15th day of the 5th month after year end); tax is due the 15th day of the 4th month",
+     "due": "15th day of the 5th month after year end for C corporations (October 15 for a June 30 year end); a federal extension also extends the Alaska filing date. Tax is due the 15th day of the 4th month (September 15 for a June 30 year end)",
      "form": "Form 6000",
-     "name": "Alaska Corporation Net Income Tax Return"
+     "name": "Alaska Corporation Net Income Tax Return",
+     "note": "The instructions list Form 1120-REIT among the federal returns that go with a state-only electronic filing"
     },
     {
      "form": "Form 6220",
      "name": "Underpayment of Estimated Tax by Corporations",
-     "note": "Estimated payments follow IRC §6655; Form 6220 is needed only for the annualized or adjusted seasonal installment methods"
+     "note": "Estimated payments follow IRC §6655; attach Form 6220 only for the annualized income or adjusted seasonal installment methods"
     },
     {
      "form": "Form 6230",
      "name": "Application for Quick Refund of Overpayment of Estimated Tax",
      "note": "Overpayment must be at least 10% of expected liability and at least $500"
+    },
+    {
+     "form": "Form 6240",
+     "name": "Payment voucher",
+     "note": "For payments by check or wire; estimated payments of $100,000 or more must be made electronically"
+    },
+    {
+     "form": "Form 6385",
+     "name": "Tax Attribute Carryovers",
+     "note": "Needed to claim carryforwards such as net operating and capital losses"
     }
    ],
-   "formsVerified": false,
-   "lastVerified": "2026-11-14",
+   "formsVerified": true,
+   "lastVerified": "2026-12-21",
    "minTax": 0,
    "name": "Alaska",
    "rate": 9.4,
-   "rateNote": "Graduated rates under AS 43.20.011(e): 0% on the first $25,000 rising to 9.4% on income over $222,000 (marginal brackets). Tax Foundation's 2026 table shows the same schedule.",
+   "rateNote": "Graduated rates under AS 43.20.011(e): 0% on the first $25,000 rising to 9.4% on income over $222,000 (marginal brackets). The 2025 Form 6000 instructions and Tax Foundation's 2026 table show the same schedule.",
    "rateSource": "https://taxfoundation.org/data/all/state/state-corporate-income-tax-rates-brackets/",
    "rateYear": 2026,
-   "sourceName": "Alaska Statutes AS 43.20.011 (FindLaw); Alaska Form 6000 Instructions",
-   "sourceUrl": "https://codes.findlaw.com/ak/title-43-revenue-and-taxation/ak-st-sect-43-20-011/",
-   "summary": "Alaska taxes corporations on federal-based taxable income using water's-edge combined reporting. According to the Form 6000 instructions, a REIT that meets the 50% ownership test must be included in the combined group, and when REIT income enters the combined report net of the dividends-paid deduction the group cannot also take Alaska's dividends-received deduction for those REIT dividends. The 2023 Form 6000 instructions (rev. 01/23/23) still say this; the 2025 instructions could not be retrieved, so it is not confirmed for the current year.",
+   "sourceName": "Alaska Department of Revenue, 2025 Form 6000 instructions (copy hosted by ZillionForms)",
+   "sourceUrl": "https://www.zillionforms.com/2025/I8584000026.PDF",
+   "summary": "Alaska taxes corporations on federal-based taxable income using mandatory water's-edge combined reporting. Under the 2025 Form 6000 instructions, a REIT that meets the 50% ownership test must be included in the combined group. When its income enters the combined report net of the dividends-paid deduction, the group cannot also take Alaska's dividends-received deduction for that REIT's dividends.",
    "treatment": "mod",
-   "verified": false,
+   "verified": true,
    "wholeIncome": false
   },
   "AL": {
@@ -1332,8 +1343,8 @@
    "verified": true
   },
   "MT": {
-   "captive": "No captive REIT provision found in the 2025 Form CIT instructions; not otherwise confirmed.",
-   "citation": "MCA Title 15, ch. 31; MCA §15-31-502 (estimated tax); 2025 Form CIT Instructions",
+   "captive": "No captive REIT provision found. A 2007 bill (HB 833) to disallow a REIT's dividends-paid deduction would have amended §§15-31-113 and 15-31-114; the current §15-31-114 contains no REIT language.",
+   "citation": "MCA §§15-31-113, 15-31-114(3), 15-31-502 (estimated tax); 2025 Form CIT Instructions",
    "code": "MT",
    "exemption": 0,
    "forms": [
@@ -1358,17 +1369,17 @@
     }
    ],
    "formsVerified": true,
-   "lastVerified": "2026-11-12",
+   "lastVerified": "2026-12-21",
    "minTax": 50,
    "name": "Montana",
    "rate": 6.75,
    "rateNote": "Flat 6.75% of Montana net income (7% with a water's-edge election); $50 minimum tax. A 0.5% alternative gross sales tax applies only to small sales-only corporations.",
    "rateSource": "https://revenue.mt.gov/taxes/corporate-income-tax",
    "rateYear": 2026,
-   "sourceName": "Montana Department of Revenue, 2025 Form CIT Instructions",
-   "sourceUrl": "https://revenuefiles.mt.gov/files/Forms/Montana-Form-CIT-Instructions/2025_Montana_Form_CIT_Instructions.pdf",
-   "summary": "Montana's corporate income tax (Form CIT) starts from federal taxable income. Neither the 2025 Form CIT instructions nor the Department of Revenue's corporate income tax page mentions REITs or a captive REIT addback, so the federal dividends-paid deduction appears to flow through; this has not been confirmed against the statute or explicit guidance.",
-   "treatment": "conf",
+   "sourceName": "Montana Code Annotated 2025, §15-31-114 (Montana Legislature)",
+   "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0310/part_0010/section_0140/0150-0310-0010-0140.html",
+   "summary": "Unsettled: do not assume the federal dividends-paid deduction carries through. Montana defines net income as federal gross income less the deductions listed in MCA §15-31-114. That section expressly allows a dividends-paid deduction to regulated investment companies but does not mention REITs, and neither the 2025 Form CIT instructions nor the Department of Revenue's corporate tax page addresses them. Confirm the treatment with the Department or a Montana adviser before estimating a REIT's Montana tax.",
+   "treatment": "pend",
    "verified": false,
    "wholeIncome": true
   },
@@ -1745,6 +1756,39 @@
    "treatment": "strict",
    "verified": true,
    "wholeIncome": true
+  },
+  "OH": {
+   "captive": "No captive REIT rule. Commonly owned entities (over 50%) report as a combined taxpayer group or elect consolidated treatment, which excludes receipts between members. Dividends from corporations are excluded from gross receipts. Entities owned by a financial institution that pays Ohio's financial institutions tax can be excluded from CAT.",
+   "citation": "Ohio Rev. Code §§5751.01(A), (E), (F), 5751.02, 5751.03",
+   "code": "OH",
+   "forms": [
+    {
+     "due": "May 10, August 10, November 10 and February 10 (10th day of the second month after each quarter)",
+     "form": "CAT return",
+     "name": "Commercial Activity Tax quarterly return",
+     "note": "Filed and paid electronically through the Ohio Business Gateway; only if taxable gross receipts exceed $6 million"
+    },
+    {
+     "due": "Within 30 days of becoming subject to the tax",
+     "form": "CAT registration",
+     "name": "Commercial Activity Tax registration",
+     "note": "Filed electronically through the Ohio Business Gateway"
+    }
+   ],
+   "formsVerified": true,
+   "lastVerified": "2026-12-21",
+   "minTax": 0,
+   "name": "Ohio",
+   "rate": 0.26,
+   "rateNote": "0.26% of taxable Ohio GROSS RECEIPTS above a $6 million annual exclusion, not of income; do not multiply this rate by taxable income. The annual minimum tax ended January 1, 2024. Commonly owned groups should confirm how the exclusion is shared.",
+   "rateSource": "https://codes.ohio.gov/ohio-revised-code/section-5751.03",
+   "rateYear": 2026,
+   "sourceName": "Ohio Rev. Code §5751.01 (FindLaw, current as of Jan 1, 2026); Ohio Department of Taxation Small Business Tax Guide 2026 and 2025 Annual Report",
+   "sourceUrl": "https://codes.findlaw.com/oh/title-lvii-taxation/oh-rev-code-sect-5751-01/",
+   "summary": "Ohio has no general corporate income tax. It levies the commercial activity tax (CAT) on Ohio gross receipts. The statute does not mention REITs: \"person\" covers corporations, business trusts and other entities, and REITs are not on the excluded-person list. Rent for the use of property is a gross receipt, so a REIT with more than $6 million of taxable Ohio receipts pays CAT whether or not it distributes its income. The dividends-paid deduction has no effect.",
+   "threshold": 6000000,
+   "treatment": "mod",
+   "verified": true
   },
   "OK": {
    "captive": "Captive REIT: a REIT whose shares or beneficial interests are not regularly traded on an established securities market and more than 50% of whose voting power or value is owned or controlled, directly or indirectly, by a single non-exempt entity taxed as a corporation. Non-captive REITs and most qualified REIT subsidiaries are not counted as that entity.",
@@ -3005,6 +3049,16 @@
    "status": "ruling",
    "summary": "Using its §856(c)(5)(J)(ii) authority, the IRS treated a timberland REIT's income from issuing carbon offset credits, and grants reimbursing actual reforestation costs, as qualifying income for the 75% and 95% tests. PLR 202536024 also treated a wildfire damage settlement as qualifying and excluded the reimbursed legal fees from gross income. Selling offsets was not ruled on, and each ruling binds only the taxpayer that requested it.",
    "title": "PLRs 202536023 and 202536024: timberland carbon offset, reforestation grant and wildfire settlement income"
+  },
+  "2025-10-21-us-domestic-control-proposed": {
+   "date": "2025-10-21",
+   "effective": "Once finalized, transactions on or after October 20, 2025 (taxpayers may elect to go back to April 25, 2024); reliance allowed now",
+   "jurisdiction": "United States",
+   "sourceName": "Federal Register, October 21, 2025 (REG-109742-25); Sidley; 2026–2027 Priority Guidance Plan",
+   "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2025-10-21/html/2025-19625.htm",
+   "status": "proposed",
+   "summary": "Proposed regulations (REG-109742-25) would remove the 2024 rule that looks through certain foreign-owned domestic C corporations when testing whether a REIT is domestically controlled under §897(h), a status that lets foreign investors sell REIT shares free of FIRPTA tax. Taxpayers may rely on them until final rules are issued. Final regulations are on the Treasury and IRS 2026–2027 priority guidance plan; no final version was found as of December 21, 2026.",
+   "title": "Proposed regulations would drop the domestic corporation look-through for domestically controlled REITs"
   },
   "2025-12-15-us-892-proposed": {
    "date": "2025-12-15",
@@ -4478,6 +4532,35 @@
     "Alaska: the state's corporate income tax regulations (15 AAC 20) do not mention REITs, and the 2025 Form 6000 instructions could not be opened; flags stay false",
     "Montana: the water's-edge dividend rule (ARM 42.26.312) does not mention REITs; flag stays false",
     "Kansas and Nebraska: searches found no state guidance on a REIT's dividends-paid deduction; flags stay false"
+   ]
+  },
+  "2026-12-21": {
+   "added": [
+    "Ohio state rules (commercial activity tax)"
+   ],
+   "attention": [
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid. The statute names only regulated investment companies, so earlier Montana estimates that assumed the deduction should be rechecked.",
+    "Ohio: the 0.26% commercial activity tax applies to gross receipts above $6 million, not income. The statute does not name REITs; the treatment follows from its general definitions.",
+    "H.R. 11373: if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "South Korea: promulgation of the Art. 87-7 amendment is still unconfirmed.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "Federal (proposed): REG-109742-25 would end the domestic corporation look-through for domestically controlled REITs, per the Federal Register of October 21, 2025"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-21",
+   "summary": "Checked federal, state and international sources since Dec 20; no REIT tax change dated since the last review was found. One earlier federal proposal missing from the log was added, Ohio was added to the state rules, and Montana was downgraded to needs verification after its statute was read.",
+   "title": "Daily rule review",
+   "verified": [
+    "Alaska: REIT combined-group rule, dividends-received deduction limit, rate table, forms and due dates confirmed against the 2025 Form 6000 instructions (read from a copy hosted by ZillionForms); flags set to verified",
+    "Montana: MCA §§15-31-113 and 15-31-114 (2025) allow a dividends-paid deduction to regulated investment companies but do not mention REITs; the earlier statement that a REIT's deduction appears to flow through was removed and the flag stays false",
+    "Mexico: tax authority pages on trust information returns were found but could not be opened; filings flag stays false",
+    "Kansas, Nebraska and Vermont: searches found no state guidance on a REIT's dividends-paid deduction; flags stay false",
+    "H.R. 11373: still reported as awaiting signature in coverage dated Dec 19",
+    "IRS Dec 18 release: a daily tax digest lists PLRs 202651009 and 202651010 as its only REIT rulings, both already recorded"
    ]
   }
  }
