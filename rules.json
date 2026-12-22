@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-21",
-   "nextCheck": "2026-12-22"
+   "lastChecked": "2026-12-22",
+   "nextCheck": "2026-12-23"
   }
  },
  "federal": {
@@ -4561,6 +4561,30 @@
     "Kansas, Nebraska and Vermont: searches found no state guidance on a REIT's dividends-paid deduction; flags stay false",
     "H.R. 11373: still reported as awaiting signature in coverage dated Dec 19",
     "IRS Dec 18 release: a daily tax digest lists PLRs 202651009 and 202651010 as its only REIT rulings, both already recorded"
+   ]
+  },
+  "2026-12-22": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: still awaiting signature; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-22",
+   "summary": "Checked federal, state and international sources since Dec 21; no new REIT rule changes found. The verification backlog (Montana, Kansas, Michigan, Nebraska, Vermont, Mexico filings) was searched again without a source that settles it, and state and country coverage is complete.",
+   "title": "Daily rule review",
+   "verified": [
+    "Montana: MCA §15-31-114 re-read; it still lists a dividends-paid deduction only for regulated investment companies, so the flag stays false",
+    "Kansas: 2025 corporate tax booklet re-read; no mention of REITs or the dividends-paid deduction, flag stays false",
+    "Michigan: Revenue Administrative Bulletin 2022-23 re-read; it confirms a REIT can be a unitary business group member but is silent on the dividends-paid deduction, flag stays false",
+    "Nebraska: Department of Revenue business income tax FAQs re-read; no REIT guidance, flag stays false",
+    "Vermont: Form CO-411 instructions and statute could not be opened today; flag stays false",
+    "H.R. 11373: Bloomberg Government (Dec 17) and later coverage still report the bill as awaiting the President's signature"
    ]
   }
  }
