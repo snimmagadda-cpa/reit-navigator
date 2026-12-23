@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-22",
-   "nextCheck": "2026-12-23"
+   "lastChecked": "2026-12-23",
+   "nextCheck": "2026-12-24"
   }
  },
  "federal": {
@@ -4585,6 +4585,29 @@
     "Nebraska: Department of Revenue business income tax FAQs re-read; no REIT guidance, flag stays false",
     "Vermont: Form CO-411 instructions and statute could not be opened today; flag stays false",
     "H.R. 11373: Bloomberg Government (Dec 17) and later coverage still report the bill as awaiting the President's signature"
+   ]
+  },
+  "2026-12-23": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: still awaiting signature; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-23",
+   "summary": "Checked federal, state and international sources since Dec 22; no new REIT rule changes found. H.R. 11373 is still awaiting signature, the latest IRS ruling batches were already logged, and the state verification backlog was searched again without a source that settles it.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: the White House signing list of Dec 9 does not include it, and later coverage (CNBC, Dec 17) still reports it as awaiting the President's signature",
+    "IRS letter rulings: the Dec 4 and Dec 18 batches (202649xxx, 202651xxx) and PLR 202648003 were already recorded; no newer batch has been released",
+    "Vermont: 32 V.S.A. §5811 (2025-2026 session) re-read; Vermont net income starts from federal taxable income, but the section does not mention REITs or the dividends-paid deduction, so the flag stays false",
+    "Nebraska: Department of Revenue Reg. Chapter 24 (corporate income tax) re-read; it does not mention REITs or a dividends-paid deduction, so the flag stays false",
+    "Kansas: K.S.A. 79-32,138 search found no REIT-specific provision; flag stays false"
    ]
   }
  }
