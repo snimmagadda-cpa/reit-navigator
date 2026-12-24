@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-23",
-   "nextCheck": "2026-12-24"
+   "lastChecked": "2026-12-24",
+   "nextCheck": "2026-12-25"
   }
  },
  "federal": {
@@ -4608,6 +4608,30 @@
     "Vermont: 32 V.S.A. §5811 (2025-2026 session) re-read; Vermont net income starts from federal taxable income, but the section does not mention REITs or the dividends-paid deduction, so the flag stays false",
     "Nebraska: Department of Revenue Reg. Chapter 24 (corporate income tax) re-read; it does not mention REITs or a dividends-paid deduction, so the flag stays false",
     "Kansas: K.S.A. 79-32,138 search found no REIT-specific provision; flag stays false"
+   ]
+  },
+  "2026-12-24": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: still awaiting signature; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-24",
+   "summary": "Checked federal, state and international sources since Dec 23; no new REIT rule changes found. H.R. 11373 is still not on the White House signed-bills lists, and the state verification backlog was searched again without a source that settles it.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: the latest White House signing statements (Dec 9 list of six bills, and H.R. 2347) do not include it, so it is still treated as awaiting signature",
+    "Montana: current MCA §15-31-113 (last amended by Ch. 675, L. 2025) has no REIT language, confirming that the 2007 SB 120 proposal to disallow a REIT's dividends-paid deduction was not enacted; the treatment is still unsettled, so the flag stays false",
+    "Kansas: 2026 corporate tax booklet (KDOR) confirms the 3.5% normal tax, 3% surtax over $50,000, the $500 estimated tax threshold and the Schedule K-121 combined-report rules, but does not mention REITs; flag stays false",
+    "Michigan: Treasury's corporate tax base page re-read; it starts from federal taxable income and does not mention REITs or the dividends-paid deduction, so the flag stays false",
+    "Nebraska: 316 NAC ch. 23 §003 says trusts taxed as corporations federally are taxed as corporations in Nebraska, but neither it nor other guidance addresses a REIT's dividends-paid deduction; flag stays false",
+    "Vermont: no 2025 Form CO-411 instructions are posted yet (only the 2024 version); flag stays false"
    ]
   }
  }
