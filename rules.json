@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-24",
-   "nextCheck": "2026-12-25"
+   "lastChecked": "2026-12-25",
+   "nextCheck": "2026-12-26"
   }
  },
  "federal": {
@@ -2338,7 +2338,7 @@
    ],
    "order": 14,
    "ownership": "Belgian public limited company (SA/NV) licensed by the FSMA, minimum capital EUR 1.2 million, all shares listed with at least 30% free float. Unlisted institutional BE-REIT subsidiaries are allowed.",
-   "recent": "No regime changes identified for 2026. The specialised real estate investment fund (FIIS/GVBF) remains the main unlisted alternative.",
+   "recent": "Proposed (not enacted): a bill submitted to the Chamber on 3 Dec 2026 would modernise the BE-REIT Act of 12 May 2014, including dropping FSMA prior approval of articles amendments and the three-independent-directors rule, raising the non-preemptive authorised capital limit from 10% to 30%, and moving derogations from the 20% single-asset limit to the general meeting. No enacted regime changes in 2026. The specialised real estate investment fund (FIIS/GVBF) remains the main unlisted alternative.",
    "regime": "BE-REIT (SIR/GVV, Law of 12 May 2014)",
    "sourceName": "SPF Finances notice on new withholding tax forms 273A-Div, 273S and 273 (2026)",
    "sourceUrl": "https://blog.forumforthefuture.be/fr/article/declarations-au-precompte-mobilier-nouveaux-modeles-disponibles-formulaires-273a-div-273s-et-273/31603",
@@ -3388,6 +3388,16 @@
    "status": "enacted",
    "summary": "The National Assembly passed an amendment to Article 87-7 of the Restriction of Special Taxation Act on December 2, 2026. Individuals investing up to KRW 50 million in public REITs through a dedicated account keep the 9% separate tax rate (9.9% with local tax) without the old three-year holding requirement, for dividends through 2029, but REITs with more than 30% overseas real estate (exact ratio set by decree) no longer qualify. Promulgation and decree details should be confirmed.",
    "title": "South Korea: public-offering REIT dividend separate-taxation account revised and extended to 2029"
+  },
+  "2026-12-03-be-reit-act-reform-bill": {
+   "date": "2026-12-03",
+   "effective": "Not enacted; pending in the Chamber of Representatives",
+   "jurisdiction": "Belgium",
+   "sourceName": "Lexgo.be, \"Long-awaited reform of the BE-REIT Act on the horizon\" (16 Dec 2026)",
+   "sourceUrl": "https://www.lexgo.be/en/news-and-articles/15312-long-awaited-reform-of-the-be-reit-act-on-the-horizon",
+   "status": "proposed",
+   "summary": "A government bill submitted to the Chamber of Representatives on 3 December 2026, alongside EU Listing Act implementation, would drop FSMA prior approval of articles amendments and the BE-REIT three-independent-directors rule, raise the non-preemptive authorised capital limit from 10% to 30%, and let the general meeting rather than the FSMA grant derogations from the 20% single-asset limit. It has not been enacted; tax treatment is not changed by the bill as described.",
+   "title": "Bill to modernise the BE-REIT Act of 12 May 2014 submitted to Parliament"
   },
   "2026-12-03-in-sebi-sponsor-exit-offer": {
    "date": "2026-12-03",
@@ -4632,6 +4642,31 @@
     "Michigan: Treasury's corporate tax base page re-read; it starts from federal taxable income and does not mention REITs or the dividends-paid deduction, so the flag stays false",
     "Nebraska: 316 NAC ch. 23 §003 says trusts taxed as corporations federally are taxed as corporations in Nebraska, but neither it nor other guidance addresses a REIT's dividends-paid deduction; flag stays false",
     "Vermont: no 2025 Form CO-411 instructions are posted yet (only the 2024 version); flag stays false"
+   ]
+  },
+  "2026-12-25": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: still awaiting signature; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "Belgium: bill to modernise the BE-REIT Act submitted 3 Dec 2026 (proposed) — Lexgo.be"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-25",
+   "summary": "Checked federal, state and international sources since Dec 24; the only new item is a proposed Belgian bill to modernise the BE-REIT Act, logged as a proposal. H.R. 11373 is still not reported as signed, no new IRS letter-ruling batch has been released, and the state verification backlog was searched again without a source that settles it.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: White House signed-bill lists and latest coverage (CNBC, Dec 17) still show it awaiting the President's signature",
+    "IRS letter rulings: no batch newer than Dec 18 (202651xxx) found",
+    "Belgium regime: 'recent' updated to note the pending BE-REIT Act reform bill (Lexgo.be, Dec 16)",
+    "Vermont: House Ways and Means corporate income tax testimony (Jan 8, 2026) does not address REITs; flag stays false",
+    "Montana: search of Department of Revenue CIT and older CLT-4 materials found no REIT dividends-paid deduction guidance; flag stays false"
    ]
   }
  }
