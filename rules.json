@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-25",
-   "nextCheck": "2026-12-26"
+   "lastChecked": "2026-12-26",
+   "nextCheck": "2026-12-27"
   }
  },
  "federal": {
@@ -2690,6 +2690,7 @@
    ],
    "order": 9,
    "ownership": "Investment corporation under the Investment Trust Law; listing is optional. For the dividend deduction, the J-REIT needs at least 50 holders (or only qualified institutional investors) at period end, and no shareholder with its affiliates may hold more than 50% of shares or voting rights.",
+   "recent": "Proposed: the FY2027 tax reform outline (Dec 18, 2026) would extend the reduced real estate acquisition tax base for qualifying J-REIT acquisitions to March 31, 2030, and TMK acquisition and registration tax reliefs to March 31, 2029; a Diet bill is expected in 2027. No change to the dividend deduction or distribution test.",
    "regime": "J-REIT",
    "sourceName": "EPRA Global REIT Survey 2025",
    "sourceUrl": "https://www.epra.com/application/files/8117/5759/1469/EPRA_Global_REIT_Survey_2025_ONLINE_v1.3.pdf",
@@ -3438,6 +3439,16 @@
    "status": "proposed",
    "summary": "Congress cleared H.R. 11373 on December 16, 2026, and no record of the President's signature was found as of December 19. Section 2905 would require electronically filed information returns under several Code sections, including §6042 (dividends, reported on Form 1099-DIV), to reach the IRS by January 31 instead of March 31. A review of the House-passed text found no change to the REIT qualification rules.",
    "title": "H.R. 11373 (awaiting signature) would move the IRS e-filing deadline for Form 1099-DIV to January 31"
+  },
+  "2026-12-18-jp-2027-tax-reform-outline": {
+   "date": "2026-12-18",
+   "effective": "If enacted, acquisitions through March 31, 2030 (J-REITs) and March 31, 2029 (TMKs)",
+   "jurisdiction": "Japan",
+   "sourceName": "PwC Japan, Financial Services Tax News (Dec 21, 2026) on the FY2027 tax reform outline",
+   "sourceUrl": "https://www.pwc.com/jp/ja/taxnews-financial-services/assets/fs-20261221-jp.pdf",
+   "status": "proposed",
+   "summary": "The governing parties' FY2027 tax reform outline, published December 18, 2026, would extend for three years (to March 31, 2030) the reduced real estate acquisition tax base for certain property bought by J-REITs, and for two years (to March 31, 2029) the TMK acquisition and registration tax reliefs. It does not change the J-REIT dividend deduction or the 90% distribution test; the measures still need a Diet amendment bill.",
+   "title": "FY2027 tax reform outline would extend the J-REIT real estate acquisition tax relief to March 2030"
   },
   "2026-12-18-us-plr-marina-docks-slips": {
    "date": "2026-12-18",
@@ -4667,6 +4678,32 @@
     "Belgium regime: 'recent' updated to note the pending BE-REIT Act reform bill (Lexgo.be, Dec 16)",
     "Vermont: House Ways and Means corporate income tax testimony (Jan 8, 2026) does not address REITs; flag stays false",
     "Montana: search of Department of Revenue CIT and older CLT-4 materials found no REIT dividends-paid deduction guidance; flag stays false"
+   ]
+  },
+  "2026-12-26": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: still awaiting signature; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; confirm the status of the legal challenge.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "Japan: FY2027 tax reform outline would extend J-REIT real estate acquisition tax relief to March 31, 2030 (proposed) — PwC Japan Financial Services Tax News, Dec 21, 2026"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-26",
+   "summary": "Checked federal, state and international sources since Dec 25; the only new item is Japan's FY2027 tax reform outline, logged as a proposal extending J-REIT acquisition tax relief. H.R. 11373 is still reported as awaiting signature, no new IRS REIT letter rulings were found, and the state verification backlog was searched again without a settling source.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: latest coverage still describes it as sent to the President and awaiting signature; no signing record found",
+    "IRS letter rulings: no REIT ruling newer than the Dec 18 batch (202651xxx) found",
+    "KPMG This Week in State Tax (Dec 14 and Dec 21): no REIT, captive REIT, rate or form changes beyond Colorado's already-recorded Amendment 87 brackets",
+    "Nebraska: 316 NAC ch. 24 (Department of Revenue) mentions only RIC dividends for the U.S. government interest exclusion, not REITs or the dividends-paid deduction; flag stays false",
+    "Mexico: LISR art. 188 confirms the trustee files information returns on distributions and withholding but gives no form names or dates; filings flag stays false",
+    "Japan regime: 'recent' updated with the FY2027 outline's proposed J-REIT acquisition tax extension (PwC Japan, Dec 21)"
    ]
   }
  }
