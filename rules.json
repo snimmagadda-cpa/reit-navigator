@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-27",
-   "nextCheck": "2026-12-28"
+   "lastChecked": "2026-12-28",
+   "nextCheck": "2026-12-29"
   }
  },
  "federal": {
@@ -1499,7 +1499,7 @@
   },
   "NE": {
    "captive": "No captive REIT addback found in the 2025 Nebraska corporation booklet; not otherwise confirmed.",
-   "citation": "Neb. Rev. Stat. §77-2734.02 (rates); 2025 Nebraska Corporation Income Tax Booklet (Form 1120N)",
+   "citation": "Neb. Rev. Stat. §§77-2734.02 (rates), 77-2734.04(23), (27); 316 Neb. Admin. Code ch. 24, §185.04C; IRC §857(c); 2025 Nebraska Corporation Income Tax Booklet (Form 1120N)",
    "code": "NE",
    "exemption": 0,
    "forms": [
@@ -1533,7 +1533,7 @@
    "rateYear": 2026,
    "sourceName": "Nebraska Department of Revenue, 2025 Corporation Income Tax Booklet; Neb. Rev. Stat. §77-2734.02",
    "sourceUrl": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2025/f_Corp_Booklet.pdf",
-   "summary": "Nebraska's corporation income tax starts from federal taxable income (Form 1120N line 2) and applies to every corporation subject to federal income tax with Nebraska income. The 2025 corporation booklet does not mention REITs or the dividends-paid deduction, so a REIT's federal deduction appears to flow through to Nebraska taxable income. Nebraska requires combined returns for unitary groups; whether a corporate-owned REIT belongs in its owner's unitary return is not confirmed.",
+   "summary": "Nebraska's corporation income tax starts from federal taxable income (Form 1120N line 2) and applies to every corporation subject to federal income tax with Nebraska income. The 2025 corporation booklet does not mention REITs or the dividends-paid deduction, so a REIT's federal deduction appears to flow through to Nebraska taxable income; no explicit guidance confirms this. Nebraska requires combined returns for unitary groups, but its unitary business regulation (316 NAC 24-185.04C) leaves out of the unitary group a REIT whose distributions do not qualify for the federal dividends-received deduction under IRC §243; because §857(c) bars that deduction for REIT dividends, a corporate-owned REIT is generally kept out of its owner's combined return.",
    "treatment": "conf",
    "verified": false,
    "wholeIncome": true
@@ -4728,6 +4728,36 @@
     "International: UK Autumn Budget 2026 items already recorded; no newly enacted REIT regimes found",
     "Kansas: Schedule K-121 (Rev. 7-13-26, Kansas Department of Revenue) does not mention REITs or the dividends-paid deduction; flag stays false",
     "Vermont: still only the 2024 Form CO-411 instructions are posted; flag stays false"
+   ]
+  },
+  "2026-12-28": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: still awaiting signature; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Nebraska: confirm that a REIT's federal dividends-paid deduction carries through to Nebraska taxable income.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; the Nov 20 legal challenge is still pending.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "Nebraska state rules: unitary group treatment of REITs updated (316 NAC 24-185.04C, via Cornell LII)"
+   ],
+   "changesFound": 0,
+   "date": "2026-12-28",
+   "summary": "Checked federal, state and international sources since Dec 27; no new REIT rule changes found. H.R. 11373 is still not reported as signed, and Nebraska's REIT treatment was clarified on the unitary-group question but its verification flag stays open.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: no signing record found (latest White House signing notice, Dec 9, lists other bills); still treated as awaiting signature",
+    "IRS letter rulings: no REIT ruling newer than the Dec 18 batch (202651xxx) found",
+    "State developments: KPMG This Week in State Tax (Dec 21) has no REIT, rate, conformity or form items; no new captive REIT legislation found",
+    "Colorado Amendment 87: lawsuit filed Nov 20 still pending; no ruling found",
+    "International: no newly enacted REIT changes beyond those already recorded (Hong Kong stamp duty waiver and REIT bill already logged)",
+    "Nebraska: 316 NAC 24-185.04C (Nebraska unitary business regulation) excludes from the unitary group a REIT whose dividends do not qualify for the IRC §243 deduction; summary and citation updated. The dividends-paid deduction flow-through is still not stated explicitly, so the flag stays false",
+    "Michigan: RAB 2022-23 re-read; it covers REIT inclusion in a unitary business group but not the dividends-paid deduction; flag stays false",
+    "Kansas, Montana and Vermont: searched again, no settling source; Vermont still posts only 2024 CO-411 instructions",
+    "Mexico: no authoritative SAT source naming FIBRA trustee information returns found; filings flag stays false"
    ]
   }
  }
