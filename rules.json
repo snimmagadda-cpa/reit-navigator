@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-28",
-   "nextCheck": "2026-12-29"
+   "lastChecked": "2026-12-29",
+   "nextCheck": "2026-12-30"
   }
  },
  "federal": {
@@ -4758,6 +4758,33 @@
     "Michigan: RAB 2022-23 re-read; it covers REIT inclusion in a unitary business group but not the dividends-paid deduction; flag stays false",
     "Kansas, Montana and Vermont: searched again, no settling source; Vermont still posts only 2024 CO-411 instructions",
     "Mexico: no authoritative SAT source naming FIBRA trustee information returns found; filings flag stays false"
+   ]
+  },
+  "2026-12-29": {
+   "added": [],
+   "attention": [
+    "H.R. 11373: presented to the President on Dec 22; if signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Nebraska: confirm that a REIT's federal dividends-paid deduction carries through to Nebraska taxable income.",
+    "Colorado: Amendment 87 graduated rates apply from 2027; the November legal challenge is still pending.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; Mexico local filings still unverified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2026-12-29",
+   "summary": "Checked federal, state and international sources since Dec 28; no new REIT rule changes found. H.R. 11373 was presented to the President on Dec 22 and is still not reported as signed, and the state verification backlog was searched again without a settling source.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: congressional tracking shows 'Presented to President' on Dec 22, 2026, with no public law number yet; still treated as awaiting signature",
+    "IRS letter rulings: no REIT ruling newer than the Dec 18 batch (202651xxx) found",
+    "State developments: no KPMG This Week in State Tax issue after Dec 21 yet; no new captive REIT, conformity, rate or form changes found",
+    "Colorado Amendment 87: no court ruling found on the November legal challenge; still pending",
+    "International: Hong Kong's REIT scheme-of-arrangement bill (gazetted Oct 30) still not reported as passed; Belgium's BE-REIT reform bill still pending; no newly enacted REIT regimes found",
+    "Kansas: 2026 Corporate Income Tax booklet (Kansas Department of Revenue) confirms the 3.5% normal tax and 3% surtax over $50,000 already stored, but does not mention REITs or the dividends-paid deduction; REIT verification flag stays false",
+    "Michigan, Montana and Vermont: searched again, no settling source; Vermont still posts only 2024 Form CO-411 instructions",
+    "Nebraska and Mexico: no new authoritative source found; flags stay false"
    ]
   }
  }
