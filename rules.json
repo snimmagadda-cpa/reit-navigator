@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-29",
-   "nextCheck": "2026-12-30"
+   "lastChecked": "2026-12-30",
+   "nextCheck": "2026-12-31"
   }
  },
  "federal": {
@@ -2751,27 +2751,33 @@
   "mx": {
    "country": "Mexico",
    "distribution": "At least 95% of the trust's fiscal result must be distributed each year, no later than March 15 of the following year (LISR art. 187 fr. VI). The trustee withholds 30% on distributions to Mexican holders (creditable for Mexican companies); foreign holders are taxed under the non-resident rules of Title V (LISR art. 188). For 2027, LIF 2027 art. 25 fr. XXI scales the 95% minimum by the ratio of the fiscal result computed without LISR art. 78-B to the result computed with it, so the minimum falls where art. 78-B inflates the fiscal result; SAT may issue rules applying it.",
-   "filingsVerified": false,
-   "lastVerified": "2026-11-26",
+   "filingsVerified": true,
+   "lastVerified": "2026-12-30",
    "leverage": "CNBV issuer rules adopted in June 2014 cap FIBRA leverage at 50% of asset value and require a debt-service coverage ratio of at least 1.0x (Funds Society, June 2014); later CNBV amendments were not checked in this run.",
    "localFilings": [
+    {
+     "due": "February 15 each year",
+     "form": "Declaración informativa del fiduciario (LISR art. 187, fr. IX)",
+     "name": "Annual information filing by the FIBRA trustee on settlors, property contributions and each property held or sold",
+     "note": "Filed under SAT general rules"
+    },
+    {
+     "form": "Retención sobre el resultado fiscal distribuido (LISR art. 188, fr. IV)",
+     "name": "Income tax withholding on distributions at the article 9 rate",
+     "note": "Withheld by the trustee, or by the financial intermediary holding the certificates when they are placed with the general investing public; exempt holders are excluded"
+    },
     {
      "form": "Declaración anual de personas morales",
      "name": "Annual income tax return for Mexican companies holding property outside a FIBRA",
      "note": "Confirm forms with a Mexican adviser"
-    },
-    {
-     "form": "Trustee information returns",
-     "name": "Informational returns filed by the FIBRA trustee on distributions and withholding",
-     "note": "Required under LISR art. 188; confirm form names and dates"
     }
    ],
    "order": 20,
    "ownership": "Real estate trust certificates (CBFIs) must be placed publicly with the investing public on a Mexican stock exchange and registered with the CNBV.",
    "recent": "LIF 2027 was published in the DOF on 13 Nov 2026 and takes effect 1 Jan 2027. Its art. 25 fr. XXI adjusts the FIBRA 95% minimum distribution under LISR art. 187 fr. VI for the effect of the new art. 78-B deduction and loss controls.",
    "regime": "FIBRA (LISR arts. 187–188)",
-   "sourceName": "DOF 13 Nov 2026, Ley de Ingresos de la Federación 2027 (art. 25 fr. XXI); LISR arts. 187–188 (SDV Asesores compendium, verified 2026); Funds Society (CNBV leverage rules, 2014)",
-   "sourceUrl": "https://sidof.segob.gob.mx/notas/5803757",
+   "sourceName": "Ley del Impuesto sobre la Renta, arts. 187-188 (Cámara de Diputados, última reforma DOF 13-11-2026)",
+   "sourceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
    "tests": "The trust must be dedicated to acquiring or building real estate for lease, with at least 70% of its patrimony invested in that real estate. The trust itself is not an income tax payer; income is taxed to certificate holders. Contributors of property can defer gain until the certificates or the property are sold. FIBRA-E is a related vehicle for energy and infrastructure companies (at least 90% of income from qualifying activities).",
    "verified": true
   },
@@ -3459,6 +3465,16 @@
    "status": "ruling",
    "summary": "In two parallel letters about a marina joint venture, the IRS ruled that floating docks held by pilings or by embedded winch-and-cable anchors are real estate assets, and that wet slip, dry slip, trailer storage, RV storage and RV site fees are rents from real property. Customary utilities, security, cleaning and unattended tenant parking did not create impermissible tenant service income, and qualifying rent from the REIT's own TRS counts under the 90% limited rental exception. The letters rest on the taxpayers' representations and treat pool-pass income as non-qualifying.",
    "title": "PLRs 202651009 and 202651010: marina floating docks are real property, and slip and storage fees are rents"
+  },
+  "2026-12-29-us-td10063-cfc-dividend-transition": {
+   "date": "2026-12-29",
+   "effective": "Published Dec 29, 2026; applies to CFC taxable years that include or begin after June 28, 2025 and end before the CFC's first taxable year beginning after Dec 31, 2025",
+   "jurisdiction": "US",
+   "sourceName": "Federal Register public inspection, FR Doc. 2026-26494 (T.D. 10063)",
+   "sourceUrl": "https://public-inspection.federalregister.gov/2026-26494.pdf",
+   "status": "enacted",
+   "summary": "Final regulations (new Treas. Reg. §1.951-4) limit when a CFC dividend paid around the OBBBA change can reduce a U.S. shareholder's pro rata share of subpart F or tested income: the dividend must not increase a U.S. taxpayer's taxable income. A REIT can be that taxpayer; for a REIT that qualifies under §857(a), taxable income means REIT taxable income, ignoring the dividends-paid deduction. Shareholders claiming the reduction attach a 'Pro Rata Share Transition Rule Statement' to Form 5471.",
+   "title": "T.D. 10063: final transition rule for CFC dividends under former §951(a)(2)(B)"
   }
  },
  "reviews": {
@@ -4785,6 +4801,36 @@
     "Kansas: 2026 Corporate Income Tax booklet (Kansas Department of Revenue) confirms the 3.5% normal tax and 3% surtax over $50,000 already stored, but does not mention REITs or the dividends-paid deduction; REIT verification flag stays false",
     "Michigan, Montana and Vermont: searched again, no settling source; Vermont still posts only 2024 Form CO-411 instructions",
     "Nebraska and Mexico: no new authoritative source found; flags stay false"
+   ]
+  },
+  "2026-12-30": {
+   "added": [],
+   "attention": [
+    "T.D. 10063: REITs that own CFCs and reduced their 2025 subpart F or tested income for a CFC dividend should check the new no-increase-in-taxable-income test and the Form 5471 statement it requires.",
+    "H.R. 11373: presented to the President on Dec 22 and still not signed. If it is signed, Forms 1099-DIV would be due to the IRS by January 31 for calendar years after 2027.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Nebraska: confirm that a REIT's federal dividends-paid deduction carries through to Nebraska taxable income.",
+    "Colorado: Amendment 87 graduated rates apply from 2027, and the November legal challenge is still pending.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "T.D. 10063, CFC dividend transition rule under former §951(a)(2)(B), which uses REIT taxable income for REITs (Federal Register FR Doc. 2026-26494)",
+    "Mexico regime: local filings corrected (LISR arts. 187-188, Cámara de Diputados)"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-30",
+   "summary": "Checked federal, state and international sources since Dec 29. One new item: final regulations (T.D. 10063) on a CFC dividend transition rule that define a REIT's taxable income for the test. Mexico's FIBRA filing list was corrected and verified against the Income Tax Law.",
+   "title": "Daily rule review",
+   "verified": [
+    "IRS letter rulings: the Dec 24 written-determination index (202652) lists no new REIT rulings beyond PLRs 202651009 and 202651010, which are already recorded",
+    "H.R. 11373: still not signed; the Dec 23 and Dec 28 White House signing notices list other bills",
+    "Colorado Amendment 87: no court ruling found on the November legal challenge; still pending",
+    "State developments: no KPMG This Week in State Tax issue after Dec 21; no new captive REIT, conformity, rate or form changes found",
+    "International: no newly enacted REIT regimes or regime changes found; Hong Kong REIT bill and Belgium BE-REIT reform still pending",
+    "Mexico: FIBRA trustee filings confirmed against LISR arts. 187 fr. IX (annual information filing due Feb 15) and 188 fr. IV (withholding on distributions) in the Chamber of Deputies text (last reform DOF 13-11-2026); the filing was wrongly cited to art. 188 before; filings flag set to true",
+    "Vermont: still only the 2024 Form CO-411 instructions are posted; flag stays false"
    ]
   }
  }
