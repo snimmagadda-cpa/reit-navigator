@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-30",
-   "nextCheck": "2026-12-31"
+   "lastChecked": "2026-12-31",
+   "nextCheck": "2027-01-01"
   }
  },
  "federal": {
@@ -3475,6 +3475,16 @@
    "status": "enacted",
    "summary": "Final regulations (new Treas. Reg. §1.951-4) limit when a CFC dividend paid around the OBBBA change can reduce a U.S. shareholder's pro rata share of subpart F or tested income: the dividend must not increase a U.S. taxpayer's taxable income. A REIT can be that taxpayer; for a REIT that qualifies under §857(a), taxable income means REIT taxable income, ignoring the dividends-paid deduction. Shareholders claiming the reduction attach a 'Pro Rata Share Transition Rule Statement' to Form 5471.",
    "title": "T.D. 10063: final transition rule for CFC dividends under former §951(a)(2)(B)"
+  },
+  "2026-12-31-us-hr11373-enacted-1099-div-deadline": {
+   "date": "2026-12-31",
+   "effective": "Returns for calendar years beginning after December 31, 2027 (first affected filings due January 31, 2029)",
+   "jurisdiction": "United States",
+   "sourceName": "The White House, President Trump Signed 65 Congressional Bills Into Law (Dec 30, 2026); Current Federal Tax Developments (Dec 30, 2026)",
+   "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+   "status": "enacted",
+   "summary": "The President signed H.R. 11373 (SECURE 2.0 technical corrections, Taxpayer Assistance and Service Act) on December 28, 2026, per the White House list of signed bills dated December 30. Section 2905 moves the IRS deadline for electronically filed Forms 1099-DIV (and 1099-MISC, INT, OID, K, R and SSA-1099) from March 31 to January 31. Today's 1099-DIV dates for REITs are unchanged; no change to the REIT qualification rules was found in the bill. No public law number had been published yet.",
+   "title": "H.R. 11373 signed: IRS e-filing deadline for Form 1099-DIV moves to January 31"
   }
  },
  "reviews": {
@@ -4831,6 +4841,33 @@
     "International: no newly enacted REIT regimes or regime changes found; Hong Kong REIT bill and Belgium BE-REIT reform still pending",
     "Mexico: FIBRA trustee filings confirmed against LISR arts. 187 fr. IX (annual information filing due Feb 15) and 188 fr. IV (withholding on distributions) in the Chamber of Deputies text (last reform DOF 13-11-2026); the filing was wrongly cited to art. 188 before; filings flag set to true",
     "Vermont: still only the 2024 Form CO-411 instructions are posted; flag stays false"
+   ]
+  },
+  "2026-12-31": {
+   "added": [],
+   "attention": [
+    "H.R. 11373 is now law: plan for Forms 1099-DIV to be e-filed with the IRS by January 31 starting with 2028 returns (due January 31, 2029).",
+    "Arkansas: the top corporate rate drops from 4.3% to 4.1% for tax years beginning January 1, 2027; the page's Arkansas estimate fields still show the 2026 rate.",
+    "T.D. 10063: REITs that own CFCs and reduced their 2025 subpart F or tested income for a CFC dividend should check the new no-increase-in-taxable-income test and the Form 5471 statement it requires.",
+    "Montana: confirm with the Department of Revenue whether a REIT may deduct dividends paid.",
+    "Michigan: confirm how a majority-owned REIT's dividends-paid deduction is treated inside a unitary business group.",
+    "Nebraska: confirm that a REIT's federal dividends-paid deduction carries through to Nebraska taxable income.",
+    "Colorado: Amendment 87 graduated rates apply from 2027, and the November legal challenge is still pending.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "H.R. 11373 enacted: Form 1099-DIV IRS e-filing deadline moves to January 31 for calendar years after 2027 (The White House, Dec 30, 2026)"
+   ],
+   "changesFound": 1,
+   "date": "2026-12-31",
+   "summary": "Checked federal, state and international sources since Dec 30. H.R. 11373 was signed on December 28, moving the IRS e-filing deadline for Form 1099-DIV to January 31 starting with calendar year 2028 returns; no other new REIT rule changes were found.",
+   "title": "Daily rule review",
+   "verified": [
+    "H.R. 11373: signing on Dec 28, 2026 confirmed by the White House list of signed bills (Dec 30) and Current Federal Tax Developments; public law number not yet assigned",
+    "Arkansas: top corporate rate cut to 4.1% from Jan 1, 2027 (Acts 1 and 2 of 2026) confirmed by NEA Report; already recorded on May 12, so no new change",
+    "Vermont: Reg. §1.5862(d) on unitary combined reporting checked (Cornell LII); it does not address REITs, so REIT treatment stays unconfirmed",
+    "Kansas: searched again for REIT combined-report treatment; no settling source found"
    ]
   }
  }
