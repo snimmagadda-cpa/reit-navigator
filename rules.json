@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2026-12-31",
-   "nextCheck": "2027-01-01"
+   "lastChecked": "2027-01-01",
+   "nextCheck": "2027-01-02"
   }
  },
  "federal": {
@@ -373,7 +373,7 @@
     },
     {
      "over": 11000,
-     "rate": 4.3
+     "rate": 4.1
     }
    ],
    "captive": "Captive REIT: shares or beneficial interests not regularly traded on an established securities market and more than 50% of voting power or value owned or controlled, directly, indirectly or constructively, by a single non-exempt entity taxed as a corporation. Non-captive REITs, most QRSs, listed Australian property trusts and qualified foreign entities are not counted as that entity.",
@@ -402,10 +402,10 @@
    "lastVerified": "2026-11-15",
    "minTax": 0,
    "name": "Arkansas",
-   "rate": 4.3,
-   "rateNote": "Graduated rates for 2026 (top 4.3% over $11,000). The top rate falls to 4.1% for tax years beginning Jan 1, 2027 (2026 First Extraordinary Session).",
+   "rate": 4.1,
+   "rateNote": "Graduated rates for tax years beginning on or after Jan 1, 2027: 1% on the first $3,000, 2% on the next $3,000, 3% on the next $5,000 and 4.1% over $11,000 (top rate cut from 4.3% by the 2026 First Extraordinary Session, Acts 1 and 2).",
    "rateSource": "https://tax.thomsonreuters.com/news/arkansas-cuts-individual-and-corporate-income-tax-rates/",
-   "rateYear": 2026,
+   "rateYear": 2027,
    "sourceName": "Ark. Code Ann. §26-51-440 (FindLaw statute text)",
    "sourceUrl": "https://codes.findlaw.com/ar/title-26-taxation/ar-code-sect-26-51-440/",
    "summary": "Arkansas adopts federal Subchapter M (as of Jan 1, 2019), so REITs generally keep the dividends-paid deduction. For tax years beginning on or after Jan 1, 2009, a captive REIT must add back its federal dividends-paid deduction. A REIT that does not become regularly traded within a year of becoming a REIT is treated as never regularly traded.",
@@ -4868,6 +4868,31 @@
     "Arkansas: top corporate rate cut to 4.1% from Jan 1, 2027 (Acts 1 and 2 of 2026) confirmed by NEA Report; already recorded on May 12, so no new change",
     "Vermont: Reg. §1.5862(d) on unitary combined reporting checked (Cornell LII); it does not address REITs, so REIT treatment stays unconfirmed",
     "Kansas: searched again for REIT combined-report treatment; no settling source found"
+   ]
+  },
+  "2027-01-01": {
+   "added": [],
+   "attention": [
+    "Colorado: Amendment 87 graduated rates apply from Jan 1, 2027 and the lawsuit is still pending; the page's Colorado estimate still uses the 2026 flat 4.4% rate until the 2027 brackets are modeled.",
+    "H.R. 11373 is now law: plan for Forms 1099-DIV to be e-filed with the IRS by January 31 starting with 2028 returns.",
+    "T.D. 10063: REITs that own CFCs should check the new no-increase-in-taxable-income test and the Form 5471 statement it requires.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not fully verified; confirm with each state before relying on the estimate.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [
+    "Arkansas estimate fields updated to the 2027 rates (already recorded as a change on May 12, 2026; Thomson Reuters)"
+   ],
+   "changesFound": 0,
+   "date": "2027-01-01",
+   "summary": "Checked federal, state and international sources since Dec 31; no new REIT rule changes found. Arkansas's 2027 rates took effect today, so the page's Arkansas estimate now uses the 4.1% top rate.",
+   "title": "Daily rule review",
+   "verified": [
+    "Arkansas: 2027 corporate brackets (1%, 2%, 3%, top 4.1% over $11,000) confirmed against Thomson Reuters and NEA Report; estimate fields moved to 2027",
+    "IRS letter rulings: no REIT rulings released since the Dec 2026 batches already recorded",
+    "Colorado: Amendment 87 lawsuit (filed Nov 20, 2026 in Denver District Court) still shows no ruling or injunction",
+    "Montana: 2007 SB 120 (REIT income definitions) is introduced text only and does not appear in current MCA §15-31-114, so REIT treatment stays unconfirmed",
+    "Michigan: Treasury's unitary business group tax base FAQ checked; it does not address REITs, so treatment stays unconfirmed",
+    "Nebraska: 2025 corporation booklet checked; it does not address REITs, so treatment stays unconfirmed"
    ]
   }
  }
