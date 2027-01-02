@@ -2,8 +2,8 @@
  "meta": {
   "status": {
    "checkedBy": "Claude scheduled review",
-   "lastChecked": "2027-01-01",
-   "nextCheck": "2027-01-02"
+   "lastChecked": "2027-01-02",
+   "nextCheck": "2027-01-03"
   }
  },
  "federal": {
@@ -4893,6 +4893,27 @@
     "Montana: 2007 SB 120 (REIT income definitions) is introduced text only and does not appear in current MCA §15-31-114, so REIT treatment stays unconfirmed",
     "Michigan: Treasury's unitary business group tax base FAQ checked; it does not address REITs, so treatment stays unconfirmed",
     "Nebraska: 2025 corporation booklet checked; it does not address REITs, so treatment stays unconfirmed"
+   ]
+  },
+  "2027-01-02": {
+   "added": [],
+   "attention": [
+    "Colorado: Amendment 87 graduated rates apply from Jan 1, 2027 and the lawsuit is still pending; the page's Colorado estimate still uses the 2026 flat 4.4% rate until the 2027 brackets are modeled.",
+    "H.R. 11373: plan for Forms 1099-DIV to be e-filed with the IRS by January 31 starting with 2028 returns.",
+    "T.D. 10063: REITs that own CFCs should check the new no-increase-in-taxable-income test and the Form 5471 statement it requires.",
+    "Kansas, Michigan, Montana, Nebraska and Vermont: REIT treatment is still not verified; confirm with each state before relying on the estimate.",
+    "GitHub: today's rules.json could not be pushed to snimmagadda-cpa/reit-navigator because this scheduled task is not authorized for that repository, so the user's own websites were not updated by this run."
+   ],
+   "changed": [],
+   "changesFound": 0,
+   "date": "2027-01-02",
+   "summary": "Checked federal, state and international sources since Jan 1; no new REIT rule changes found. State and country coverage is complete, and the remaining unverified states still have no settling source.",
+   "title": "Daily rule review",
+   "verified": [
+    "IRS letter rulings: no new REIT rulings beyond the batches already recorded (202648003, 202649005, 202649007)",
+    "Colorado: Amendment 87 lawsuit (filed Nov 20, 2026) still shows no ruling or injunction",
+    "Montana: searched MCA and Department of Revenue materials again; no current source settles a REIT's dividends-paid deduction, so REIT treatment stays unconfirmed",
+    "UK: Autumn Budget 2026 REIT measures already recorded; no later enactment found"
    ]
   }
  }
